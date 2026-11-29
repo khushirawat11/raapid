@@ -1,0 +1,23 @@
+---
+doc_id: DOC-005
+doc_type: progress_note
+patient_id: P-1002
+date: 2025-04-02
+title: Primary care progress note - cough and low mood
+encounter_type: office_visit
+provider_type: physician
+facility: Synthetic General Hospital
+---
+SUBJECTIVE:
+64-year-old synthetic patient with a long smoking history presents with chronic cough and breathlessness. Reports low mood and poor sleep for the past two months.
+
+OBJECTIVE:
+Oxygen saturation 93% on room air. Diffuse expiratory wheeze. PHQ-9 score 14.
+
+ASSESSMENT:
+1. Chronic obstructive pulmonary disease, moderate severity, ongoing symptoms.
+2. Major depressive disorder, single episode, moderate.
+3. Hypertension, stable.
+
+MEDICATIONS:
+Tiotropium inhaled daily. Sertraline 50 mg daily. Lisinopril 10 mg daily.

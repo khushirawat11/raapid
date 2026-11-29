@@ -1,0 +1,103 @@
+{
+  "_notice": "P2D subset rules for the official ICD-10-CM FY2027 snapshot. These rules are a project-authored, deliberately narrow reading of the official code set and Tabular instructions. They are not a complete coding guideline. Every code listed here must exist in icd10cm-codes-2027.txt (checked by the test suite). A result from these rules is a coding SUGGESTION for a human coder. It is never a validated or approved code.",
+  "rules_version": "p2d-subset-1",
+  "release": "FY2027",
+  "snapshot": "manifest.json",
+  "reviewed_by": null,
+  "review_status": "Not clinically or coder reviewed. Prepared by the project for the synthetic prototype.",
+  "selection": {
+    "approach": "A small, documented subset of the 13 registry concepts. Expansion to other concepts waits until this subset passes its frozen benchmark.",
+    "selected_concepts": ["diabetic_ckd", "ckd", "heart_failure", "copd", "acute_mi"]
+  },
+  "concepts": {
+    "diabetic_ckd": {
+      "why_selected": "Common combined condition. The official instructions are explicit (code first, then an additional stage code), so the specificity gap is easy to check.",
+      "elements": {
+        "diabetes_type": "The text must state type 2 diabetes (for example 'type 2 diabetes' or 'T2DM'). The official E11 category also includes 'diabetes NOS', but this subset does not default the type. It asks a human reviewer instead.",
+        "stage": "CKD stage (1, 2, 3a, 3b, 4, 5 or ESRD). Needed for the additional N18 code."
+      },
+      "official_notes": [
+        {"code": "E11.22", "title": "Type 2 diabetes mellitus with diabetic chronic kidney disease", "tabular_note": "useAdditionalCode: code to identify stage of chronic kidney disease (N18.1-N18.6)"},
+        {"code": "N18", "title": "Chronic kidney disease (CKD)", "tabular_note": "codeFirst: any associated diabetic chronic kidney disease (E08.22, E09.22, E10.22, E11.22, E13.22); hypertensive chronic kidney disease (I12.-, I13.-)"}
+      ],
+      "codes": {"primary": "E11.22", "stage_additional_unspecified": "N18.9"}
+    },
+    "ckd": {
+      "why_selected": "The stage axis is the most frequent specificity gap in chronic kidney disease notes. The table of stage codes is explicit.",
+      "elements": {
+        "stage": "CKD stage: 1, 2, 3 (with or without a or b), 4, 5, or end-stage renal disease / ESRD."
+      },
+      "official_notes": [
+        {"code": "N18.3", "title": "Chronic kidney disease, stage 3 (moderate)", "tabular_note": "N18.30 stage 3 unspecified; N18.31 stage 3a; N18.32 stage 3b"}
+      ],
+      "codes": {
+        "unspecified": "N18.9",
+        "stage_codes": {"1": "N18.1", "2": "N18.2", "3": "N18.30", "3a": "N18.31", "3b": "N18.32", "4": "N18.4", "5": "N18.5", "esrd": "N18.6"}
+      }
+    },
+    "heart_failure": {
+      "why_selected": "Two independent specificity axes (type and acuity), with official inclusion terms for HFrEF and HFpEF. Hypertension combination rules are the main risk, so they are guarded.",
+      "elements": {
+        "type": "Type of heart failure: systolic (includes HFrEF), diastolic (includes HFpEF), or combined systolic and diastolic.",
+        "acuity": "Acuity: acute, chronic, or acute on chronic."
+      },
+      "official_notes": [
+        {"code": "I50.2", "title": "Systolic (congestive) heart failure", "tabular_note": "inclusionTerm: Heart failure with reduced ejection fraction [HFrEF]"},
+        {"code": "I50.3", "title": "Diastolic (congestive) heart failure", "tabular_note": "inclusionTerm: Heart failure with preserved ejection fraction [HFpEF]"},
+        {"code": "I50.4", "title": "Combined systolic and diastolic heart failure", "tabular_note": "inclusionTerm: Heart failure with reduced ejection fraction and diastolic dysfunction"},
+        {"code": "I11.0", "title": "Hypertensive heart disease with heart failure", "tabular_note": "useAdditionalCode: code to identify type of heart failure (I50.-)"}
+      ],
+      "codes": {
+        "unspecified_type": "I50.9",
+        "by_type_and_acuity": {
+          "systolic": {"unspecified": "I50.20", "acute": "I50.21", "chronic": "I50.22", "acute_on_chronic": "I50.23"},
+          "diastolic": {"unspecified": "I50.30", "acute": "I50.31", "chronic": "I50.32", "acute_on_chronic": "I50.33"},
+          "combined": {"unspecified": "I50.40", "acute": "I50.41", "chronic": "I50.42", "acute_on_chronic": "I50.43"}
+        }
+      }
+    },
+    "copd": {
+      "why_selected": "Exacerbation is the main specificity axis, with an explicit official inclusion term ('Decompensated COPD'). Infection with COPD changes the code family, so it is guarded.",
+      "elements": {
+        "exacerbation_status": "Whether an acute exacerbation is present ('with exacerbation', 'decompensated') or documented absent ('stable', 'no exacerbation')."
+      },
+      "official_notes": [
+        {"code": "J44.1", "title": "Chronic obstructive pulmonary disease with (acute) exacerbation", "tabular_note": "inclusionTerm: Decompensated COPD"},
+        {"code": "J44.9", "title": "Chronic obstructive pulmonary disease, unspecified", "tabular_note": "inclusionTerm: Chronic obstructive airway disease NOS"},
+        {"code": "J44.0", "title": "Chronic obstructive pulmonary disease with (acute) lower respiratory infection", "tabular_note": "J44.0 title; this subset does not assign it and asks a human reviewer when infection is documented"}
+      ],
+      "codes": {"unspecified": "J44.9", "exacerbation": "J44.1"}
+    },
+    "acute_mi": {
+      "why_selected": "Clinically high relevance. Type and site are separate axes, and old or past MI codes sit outside the acute family (I25.2).",
+      "elements": {
+        "type": "NSTEMI or STEMI. Plain 'myocardial infarction' without a type is unspecified.",
+        "site": "For STEMI: the wall or coronary artery. The site-specific codes (I21.0x to I21.2x) are not assigned by this subset."
+      },
+      "official_notes": [
+        {"code": "I21.3", "title": "ST elevation (STEMI) myocardial infarction of unspecified site", "tabular_note": "inclusionTerm: Type 1 ST elevation myocardial infarction of unspecified site"},
+        {"code": "I21.4", "title": "Non-ST elevation (NSTEMI) myocardial infarction", "tabular_note": "inclusionTerm: Type 1 non-ST elevation myocardial infarction"},
+        {"code": "I21.9", "title": "Acute myocardial infarction, unspecified", "tabular_note": "inclusionTerm: Myocardial infarction (acute) NOS"},
+        {"code": "I21", "title": "Acute myocardial infarction", "tabular_note": "excludes2: old myocardial infarction (I25.2)"}
+      ],
+      "codes": {"nstemi": "I21.4", "stemi_unspecified_site": "I21.3", "unspecified": "I21.9"}
+    }
+  },
+  "excluded_concepts": {
+    "type2_diabetes": "E11.9 ('without complications') needs the absence of complications, which is a negative inference. Complication codes need their own rules.",
+    "hypertension": "I10 is only correct when no heart or kidney combination rule applies (I11, I12, I13). Those rules are guarded by human review here. I10 is not assigned by the subset.",
+    "depression": "F32 and F33 need episode, severity and remission status. Not in this first subset.",
+    "obesity": "E66 and Z68 depend on a recorded BMI value that the system does not extract.",
+    "angioedema": "T78.3XXA needs a 7th character (encounter). Drug causation needs a separate adverse-effect rule.",
+    "pulmonary_hypertension": "I27.2x needs the etiology classification. Not in this first subset.",
+    "lisinopril": "A medication reference, not a condition.",
+    "problem_list_policy": "A documentation policy, not a diagnosis."
+  },
+  "policies": {
+    "no_inference": "A code is assigned only from wording in the verified evidence. A missing element is never assumed.",
+    "most_specific_supported": "The result is the most specific code the documentation supports. If a more specific code exists and its element is missing, the status is SPECIFICITY_INSUFFICIENT and the missing element is named.",
+    "uncertain_wording": "Uncertain, suspected or possible diagnoses are not assigned. They give HUMAN_REVIEW_REQUIRED with a reason.",
+    "combination_guard": "If hypertension is documented anywhere in the case, the heart failure and CKD rules return HUMAN_REVIEW_REQUIRED, because ICD-10-CM combination codes (I11, I12, I13) may apply. The subset does not apply them.",
+    "conflict": "Conflicting elements (for example systolic and diastolic, or two CKD stages) give HUMAN_REVIEW_REQUIRED."
+  }
+}

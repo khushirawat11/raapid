@@ -1,0 +1,22 @@
+---
+doc_id: DOC-003
+doc_type: discharge_summary
+patient_id: P-1001
+date: 2025-06-18
+title: Discharge summary - decompensated heart failure admission
+encounter_type: inpatient_stay
+provider_type: physician
+facility: Synthetic General Hospital
+---
+DISCHARGE SUMMARY:
+Admitted 2025-06-14 and discharged 2025-06-18 from Synthetic General Hospital.
+
+DISCHARGE DIAGNOSES:
+1. Acute on chronic systolic heart failure.
+2. Type 2 diabetes mellitus with diabetic chronic kidney disease, stage 3b.
+
+HOSPITAL COURSE:
+Patient presented with orthopnea and leg edema. Treated with intravenous furosemide with a net negative fluid balance of 3.2 litres. Creatinine peaked at 2.0 mg/dL and returned to 1.8 mg/dL at discharge. Heart failure therapy was continued unchanged.
+
+DISCHARGE MEDICATIONS:
+Carvedilol, sacubitril/valsartan and furosemide 40 mg daily. Metformin was held during admission and resumed at 500 mg twice daily.

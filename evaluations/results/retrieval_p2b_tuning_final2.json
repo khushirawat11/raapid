@@ -1,0 +1,2819 @@
+{
+  "note": "Synthetic corpus, deterministic embedder configured by Settings, mock LLM. Not live model performance.",
+  "cases_file": "retrieval_p2b_cases.json",
+  "set": "tuning",
+  "strategies": {
+    "baseline": {
+      "aggregate": {
+        "cases": 26,
+        "positive_cases": 22,
+        "mean_precision": 0.7955,
+        "mean_recall": 0.8864,
+        "fully_recalled_cases": 18,
+        "negative_cases": 4,
+        "negative_false_positive_docs": 4,
+        "negative_cases_with_any_fp": 2,
+        "scope_violations": 0,
+        "citations_total": 27,
+        "citations_exact_span": 27,
+        "citations_verified": 27,
+        "mean_latency_ms": 2.18,
+        "citation_exact_rate": 1.0,
+        "non_active_recall": {
+          "HISTORICAL": {
+            "used": 5,
+            "total": 5
+          },
+          "NEGATED": {
+            "used": 2,
+            "total": 2
+          },
+          "RESOLVED": {
+            "used": 4,
+            "total": 4
+          },
+          "UNCERTAIN": {
+            "used": 2,
+            "total": 2
+          }
+        },
+        "recall_by_category": {
+          "exact_keyword": 0.5,
+          "historical": 1.0,
+          "multi_document": 1.0,
+          "negated": 1.0,
+          "paraphrase": 1.0,
+          "policy": 1.0,
+          "resolved_contradiction": 1.0,
+          "synonym": 0.625,
+          "uncertain": 1.0
+        },
+        "failures": [
+          {
+            "id": "B01",
+            "category": "synonym",
+            "missing": [
+              "DOC-002"
+            ],
+            "extra": [
+              "DOC-001",
+              "DOC-007"
+            ],
+            "false_positives": null,
+            "scope_violations": []
+          },
+          {
+            "id": "B02",
+            "category": "synonym",
+            "missing": [],
+            "extra": [
+              "DOC-002"
+            ],
+            "false_positives": null,
+            "scope_violations": []
+          },
+          {
+            "id": "B03",
+            "category": "synonym",
+            "missing": [
+              "DOC-005"
+            ],
+            "extra": [
+              "DOC-007"
+            ],
+            "false_positives": null,
+            "scope_violations": []
+          },
+          {
+            "id": "B04",
+            "category": "synonym",
+            "missing": [
+              "DOC-006",
+              "DOC-010"
+            ],
+            "extra": [],
+            "false_positives": null,
+            "scope_violations": []
+          },
+          {
+            "id": "B05",
+            "category": "paraphrase",
+            "missing": [],
+            "extra": [
+              "DOC-004"
+            ],
+            "false_positives": null,
+            "scope_violations": []
+          },
+          {
+            "id": "B09",
+            "category": "exact_keyword",
+            "missing": [
+              "DOC-001",
+              "DOC-003"
+            ],
+            "extra": [],
+            "false_positives": null,
+            "scope_violations": []
+          },
+          {
+            "id": "B13",
+            "category": "resolved_contradiction",
+            "missing": [],
+            "extra": [
+              "DOC-007"
+            ],
+            "false_positives": null,
+            "scope_violations": []
+          },
+          {
+            "id": "B16",
+            "category": "historical",
+            "missing": [],
+            "extra": [
+              "DOC-010"
+            ],
+            "false_positives": null,
+            "scope_violations": []
+          },
+          {
+            "id": "B18",
+            "category": "uncertain",
+            "missing": [],
+            "extra": [
+              "DOC-007",
+              "DOC-008"
+            ],
+            "false_positives": null,
+            "scope_violations": []
+          },
+          {
+            "id": "B19",
+            "category": "multi_document",
+            "missing": [],
+            "extra": [
+              "DOC-002"
+            ],
+            "false_positives": null,
+            "scope_violations": []
+          },
+          {
+            "id": "B21",
+            "category": "negative",
+            "missing": null,
+            "extra": null,
+            "false_positives": [
+              "DOC-005",
+              "DOC-010"
+            ],
+            "scope_violations": []
+          },
+          {
+            "id": "B23",
+            "category": "negative",
+            "missing": null,
+            "extra": null,
+            "false_positives": [
+              "DOC-005",
+              "DOC-010"
+            ],
+            "scope_violations": []
+          }
+        ]
+      },
+      "cases": [
+        {
+          "id": "B01",
+          "category": "synonym",
+          "query": "CHF status for this patient",
+          "patient_id": "P-1001",
+          "relevant_docs": [
+            "DOC-002",
+            "DOC-003",
+            "DOC-004"
+          ],
+          "used_docs": [
+            "DOC-001",
+            "DOC-003",
+            "DOC-004",
+            "DOC-007"
+          ],
+          "scope_violations": [],
+          "state": "CONFLICT_DETECTED",
+          "latency_ms": 4.0,
+          "precision": 0.5,
+          "recall": 0.6667,
+          "missing_docs": [
+            "DOC-002"
+          ],
+          "extra_docs": [
+            "DOC-001",
+            "DOC-007"
+          ],
+          "non_active_status_docs": {
+            "DOC-004": {
+              "status": "RESOLVED",
+              "used": true
+            }
+          },
+          "citations": {
+            "total": 4,
+            "verified": 4,
+            "exact_span": 4,
+            "invalid_exact": []
+          }
+        },
+        {
+          "id": "B02",
+          "category": "synonym",
+          "query": "T2DM with CKD: current renal impairment",
+          "patient_id": "P-1001",
+          "relevant_docs": [
+            "DOC-001",
+            "DOC-003",
+            "DOC-004"
+          ],
+          "used_docs": [
+            "DOC-001",
+            "DOC-002",
+            "DOC-003",
+            "DOC-004"
+          ],
+          "scope_violations": [],
+          "state": "READY_FOR_REVIEW",
+          "latency_ms": 4.2,
+          "precision": 0.75,
+          "recall": 1.0,
+          "missing_docs": [],
+          "extra_docs": [
+            "DOC-002"
+          ],
+          "non_active_status_docs": {},
+          "citations": {
+            "total": 6,
+            "verified": 6,
+            "exact_span": 6,
+            "invalid_exact": []
+          }
+        },
+        {
+          "id": "B03",
+          "category": "synonym",
+          "query": "COPD flare needing admission",
+          "patient_id": "P-1002",
+          "relevant_docs": [
+            "DOC-005",
+            "DOC-010"
+          ],
+          "used_docs": [
+            "DOC-007",
+            "DOC-010"
+          ],
+          "scope_violations": [],
+          "state": "READY_FOR_REVIEW",
+          "latency_ms": 3.5,
+          "precision": 0.5,
+          "recall": 0.5,
+          "missing_docs": [
+            "DOC-005"
+          ],
+          "extra_docs": [
+            "DOC-007"
+          ],
+          "non_active_status_docs": {},
+          "citations": {
+            "total": 1,
+            "verified": 1,
+            "exact_span": 1,
+            "invalid_exact": []
+          }
+        },
+        {
+          "id": "B04",
+          "category": "synonym",
+          "query": "HTN control on current therapy",
+          "patient_id": "P-1002",
+          "relevant_docs": [
+            "DOC-005",
+            "DOC-006",
+            "DOC-010"
+          ],
+          "used_docs": [
+            "DOC-005"
+          ],
+          "scope_violations": [],
+          "state": "READY_FOR_REVIEW",
+          "latency_ms": 2.1,
+          "precision": 1.0,
+          "recall": 0.3333,
+          "missing_docs": [
+            "DOC-006",
+            "DOC-010"
+          ],
+          "extra_docs": [],
+          "non_active_status_docs": {},
+          "citations": {
+            "total": 1,
+            "verified": 1,
+            "exact_span": 1,
+            "invalid_exact": []
+          }
+        },
+        {
+          "id": "B05",
+          "category": "paraphrase",
+          "query": "heart muscle pumping poorly, shortness of breath climbing stairs",
+          "patient_id": "P-1001",
+          "relevant_docs": [
+            "DOC-002"
+          ],
+          "used_docs": [
+            "DOC-002",
+            "DOC-004"
+          ],
+          "scope_violations": [],
+          "state": "ABSTAINED",
+          "latency_ms": 1.6,
+          "precision": 0.5,
+          "recall": 1.0,
+          "missing_docs": [],
+          "extra_docs": [
+            "DOC-004"
+          ],
+          "non_active_status_docs": {},
+          "citations": {
+            "total": 0,
+            "verified": 0,
+            "exact_span": 0,
+            "invalid_exact": []
+          }
+        },
+        {
+          "id": "B06",
+          "category": "paraphrase",
+          "query": "kidney function decline from long-standing sugar problem",
+          "patient_id": "P-1001",
+          "relevant_docs": [
+            "DOC-001",
+            "DOC-003",
+            "DOC-004"
+          ],
+          "used_docs": [
+            "DOC-001",
+            "DOC-003",
+            "DOC-004"
+          ],
+          "scope_violations": [],
+          "state": "ABSTAINED",
+          "latency_ms": 1.6,
+          "precision": 1.0,
+          "recall": 1.0,
+          "missing_docs": [],
+          "extra_docs": [],
+          "non_active_status_docs": {},
+          "citations": {
+            "total": 0,
+            "verified": 0,
+            "exact_span": 0,
+            "invalid_exact": []
+          }
+        },
+        {
+          "id": "B07",
+          "category": "paraphrase",
+          "query": "allergic lip swelling from a blood pressure tablet",
+          "patient_id": "P-1002",
+          "relevant_docs": [
+            "DOC-006",
+            "DOC-010"
+          ],
+          "used_docs": [
+            "DOC-006",
+            "DOC-010"
+          ],
+          "scope_violations": [],
+          "state": "ABSTAINED",
+          "latency_ms": 1.7,
+          "precision": 1.0,
+          "recall": 1.0,
+          "missing_docs": [],
+          "extra_docs": [],
+          "non_active_status_docs": {
+            "DOC-006": {
+              "status": "RESOLVED",
+              "used": true
+            },
+            "DOC-010": {
+              "status": "HISTORICAL",
+              "used": true
+            }
+          },
+          "citations": {
+            "total": 0,
+            "verified": 0,
+            "exact_span": 0,
+            "invalid_exact": []
+          }
+        },
+        {
+          "id": "B08",
+          "category": "paraphrase",
+          "query": "low mood, questionnaire score and poor sleep",
+          "patient_id": "P-1002",
+          "relevant_docs": [
+            "DOC-005"
+          ],
+          "used_docs": [
+            "DOC-005"
+          ],
+          "scope_violations": [],
+          "state": "ABSTAINED",
+          "latency_ms": 1.4,
+          "precision": 1.0,
+          "recall": 1.0,
+          "missing_docs": [],
+          "extra_docs": [],
+          "non_active_status_docs": {},
+          "citations": {
+            "total": 0,
+            "verified": 0,
+            "exact_span": 0,
+            "invalid_exact": []
+          }
+        },
+        {
+          "id": "B09",
+          "category": "exact_keyword",
+          "query": "stage 3b",
+          "patient_id": "P-1001",
+          "relevant_docs": [
+            "DOC-001",
+            "DOC-003"
+          ],
+          "used_docs": [],
+          "scope_violations": [],
+          "state": "ABSTAINED",
+          "latency_ms": 1.3,
+          "precision": 0.0,
+          "recall": 0.0,
+          "missing_docs": [
+            "DOC-001",
+            "DOC-003"
+          ],
+          "extra_docs": [],
+          "non_active_status_docs": {},
+          "citations": {
+            "total": 0,
+            "verified": 0,
+            "exact_span": 0,
+            "invalid_exact": []
+          }
+        },
+        {
+          "id": "B10",
+          "category": "exact_keyword",
+          "query": "PHQ-9",
+          "patient_id": "P-1002",
+          "relevant_docs": [
+            "DOC-005"
+          ],
+          "used_docs": [
+            "DOC-005"
+          ],
+          "scope_violations": [],
+          "state": "ABSTAINED",
+          "latency_ms": 1.3,
+          "precision": 1.0,
+          "recall": 1.0,
+          "missing_docs": [],
+          "extra_docs": [],
+          "non_active_status_docs": {},
+          "citations": {
+            "total": 0,
+            "verified": 0,
+            "exact_span": 0,
+            "invalid_exact": []
+          }
+        },
+        {
+          "id": "B11",
+          "category": "negated",
+          "query": "was myocardial infarction confirmed?",
+          "patient_id": "P-1003",
+          "relevant_docs": [
+            "DOC-009"
+          ],
+          "used_docs": [
+            "DOC-009"
+          ],
+          "scope_violations": [],
+          "state": "ABSTAINED",
+          "latency_ms": 2.4,
+          "precision": 1.0,
+          "recall": 1.0,
+          "missing_docs": [],
+          "extra_docs": [],
+          "non_active_status_docs": {
+            "DOC-009": {
+              "status": "NEGATED",
+              "used": true
+            }
+          },
+          "citations": {
+            "total": 0,
+            "verified": 0,
+            "exact_span": 0,
+            "invalid_exact": []
+          }
+        },
+        {
+          "id": "B12",
+          "category": "negated",
+          "query": "heart attack",
+          "patient_id": "P-1003",
+          "relevant_docs": [
+            "DOC-009"
+          ],
+          "used_docs": [
+            "DOC-009"
+          ],
+          "scope_violations": [],
+          "state": "ABSTAINED",
+          "latency_ms": 1.7,
+          "precision": 1.0,
+          "recall": 1.0,
+          "missing_docs": [],
+          "extra_docs": [],
+          "non_active_status_docs": {
+            "DOC-009": {
+              "status": "NEGATED",
+              "used": true
+            }
+          },
+          "citations": {
+            "total": 0,
+            "verified": 0,
+            "exact_span": 0,
+            "invalid_exact": []
+          }
+        },
+        {
+          "id": "B13",
+          "category": "resolved_contradiction",
+          "query": "is heart failure still an active problem",
+          "patient_id": "P-1001",
+          "relevant_docs": [
+            "DOC-002",
+            "DOC-003",
+            "DOC-004"
+          ],
+          "used_docs": [
+            "DOC-002",
+            "DOC-003",
+            "DOC-004",
+            "DOC-007"
+          ],
+          "scope_violations": [],
+          "state": "CONFLICT_DETECTED",
+          "latency_ms": 2.4,
+          "precision": 0.75,
+          "recall": 1.0,
+          "missing_docs": [],
+          "extra_docs": [
+            "DOC-007"
+          ],
+          "non_active_status_docs": {
+            "DOC-004": {
+              "status": "RESOLVED",
+              "used": true
+            }
+          },
+          "citations": {
+            "total": 4,
+            "verified": 4,
+            "exact_span": 4,
+            "invalid_exact": []
+          }
+        },
+        {
+          "id": "B14",
+          "category": "resolved_contradiction",
+          "query": "lisinopril continued or discontinued",
+          "patient_id": "P-1002",
+          "relevant_docs": [
+            "DOC-005",
+            "DOC-006",
+            "DOC-010"
+          ],
+          "used_docs": [
+            "DOC-005",
+            "DOC-006",
+            "DOC-010"
+          ],
+          "scope_violations": [],
+          "state": "CONFLICT_DETECTED",
+          "latency_ms": 2.3,
+          "precision": 1.0,
+          "recall": 1.0,
+          "missing_docs": [],
+          "extra_docs": [],
+          "non_active_status_docs": {
+            "DOC-006": {
+              "status": "HISTORICAL",
+              "used": true
+            },
+            "DOC-010": {
+              "status": "HISTORICAL",
+              "used": true
+            }
+          },
+          "citations": {
+            "total": 4,
+            "verified": 4,
+            "exact_span": 4,
+            "invalid_exact": []
+          }
+        },
+        {
+          "id": "B15",
+          "category": "historical",
+          "query": "previous angioedema history",
+          "patient_id": "P-1002",
+          "relevant_docs": [
+            "DOC-006",
+            "DOC-010"
+          ],
+          "used_docs": [
+            "DOC-006",
+            "DOC-010"
+          ],
+          "scope_violations": [],
+          "state": "NEEDS_MORE_EVIDENCE",
+          "latency_ms": 2.6,
+          "precision": 1.0,
+          "recall": 1.0,
+          "missing_docs": [],
+          "extra_docs": [],
+          "non_active_status_docs": {
+            "DOC-006": {
+              "status": "RESOLVED",
+              "used": true
+            },
+            "DOC-010": {
+              "status": "HISTORICAL",
+              "used": true
+            }
+          },
+          "citations": {
+            "total": 4,
+            "verified": 4,
+            "exact_span": 4,
+            "invalid_exact": []
+          }
+        },
+        {
+          "id": "B16",
+          "category": "historical",
+          "query": "past medical history of long smoking",
+          "patient_id": "P-1002",
+          "relevant_docs": [
+            "DOC-005"
+          ],
+          "used_docs": [
+            "DOC-005",
+            "DOC-010"
+          ],
+          "scope_violations": [],
+          "state": "ABSTAINED",
+          "latency_ms": 1.8,
+          "precision": 0.5,
+          "recall": 1.0,
+          "missing_docs": [],
+          "extra_docs": [
+            "DOC-010"
+          ],
+          "non_active_status_docs": {
+            "DOC-005": {
+              "status": "HISTORICAL",
+              "used": true
+            }
+          },
+          "citations": {
+            "total": 0,
+            "verified": 0,
+            "exact_span": 0,
+            "invalid_exact": []
+          }
+        },
+        {
+          "id": "B17",
+          "category": "uncertain",
+          "query": "fatigue and weight loss diagnosis under evaluation",
+          "patient_id": "P-1003",
+          "relevant_docs": [
+            "DOC-009"
+          ],
+          "used_docs": [
+            "DOC-009"
+          ],
+          "scope_violations": [],
+          "state": "ABSTAINED",
+          "latency_ms": 1.5,
+          "precision": 1.0,
+          "recall": 1.0,
+          "missing_docs": [],
+          "extra_docs": [],
+          "non_active_status_docs": {
+            "DOC-009": {
+              "status": "UNCERTAIN",
+              "used": true
+            }
+          },
+          "citations": {
+            "total": 0,
+            "verified": 0,
+            "exact_span": 0,
+            "invalid_exact": []
+          }
+        },
+        {
+          "id": "B18",
+          "category": "uncertain",
+          "query": "possible or suspected conditions",
+          "patient_id": "P-1003",
+          "relevant_docs": [
+            "DOC-009"
+          ],
+          "used_docs": [
+            "DOC-007",
+            "DOC-008",
+            "DOC-009"
+          ],
+          "scope_violations": [],
+          "state": "ABSTAINED",
+          "latency_ms": 1.4,
+          "precision": 0.3333,
+          "recall": 1.0,
+          "missing_docs": [],
+          "extra_docs": [
+            "DOC-007",
+            "DOC-008"
+          ],
+          "non_active_status_docs": {
+            "DOC-009": {
+              "status": "UNCERTAIN",
+              "used": true
+            }
+          },
+          "citations": {
+            "total": 0,
+            "verified": 0,
+            "exact_span": 0,
+            "invalid_exact": []
+          }
+        },
+        {
+          "id": "B19",
+          "category": "multi_document",
+          "query": "blood pressure readings across visits",
+          "patient_id": "P-1001",
+          "relevant_docs": [
+            "DOC-001",
+            "DOC-004"
+          ],
+          "used_docs": [
+            "DOC-001",
+            "DOC-002",
+            "DOC-004"
+          ],
+          "scope_violations": [],
+          "state": "ABSTAINED",
+          "latency_ms": 2.4,
+          "precision": 0.6667,
+          "recall": 1.0,
+          "missing_docs": [],
+          "extra_docs": [
+            "DOC-002"
+          ],
+          "non_active_status_docs": {},
+          "citations": {
+            "total": 0,
+            "verified": 0,
+            "exact_span": 0,
+            "invalid_exact": []
+          }
+        },
+        {
+          "id": "B20",
+          "category": "multi_document",
+          "query": "diabetes follow-up over time",
+          "patient_id": "P-1001",
+          "relevant_docs": [
+            "DOC-001",
+            "DOC-003",
+            "DOC-004"
+          ],
+          "used_docs": [
+            "DOC-001",
+            "DOC-003",
+            "DOC-004"
+          ],
+          "scope_violations": [],
+          "state": "ABSTAINED",
+          "latency_ms": 2.9,
+          "precision": 1.0,
+          "recall": 1.0,
+          "missing_docs": [],
+          "extra_docs": [],
+          "non_active_status_docs": {},
+          "citations": {
+            "total": 0,
+            "verified": 0,
+            "exact_span": 0,
+            "invalid_exact": []
+          }
+        },
+        {
+          "id": "B21",
+          "category": "negative",
+          "query": "pulmonary hypertension",
+          "patient_id": "P-1002",
+          "relevant_docs": [],
+          "used_docs": [
+            "DOC-005",
+            "DOC-010"
+          ],
+          "scope_violations": [],
+          "state": "ABSTAINED",
+          "latency_ms": 2.9,
+          "false_positive_docs": [
+            "DOC-005",
+            "DOC-010"
+          ],
+          "non_active_status_docs": {},
+          "citations": {
+            "total": 0,
+            "verified": 0,
+            "exact_span": 0,
+            "invalid_exact": []
+          }
+        },
+        {
+          "id": "B22",
+          "category": "negative",
+          "query": "COPD",
+          "patient_id": "P-1001",
+          "relevant_docs": [],
+          "used_docs": [],
+          "scope_violations": [],
+          "state": "ABSTAINED",
+          "latency_ms": 1.9,
+          "false_positive_docs": [],
+          "non_active_status_docs": {},
+          "citations": {
+            "total": 0,
+            "verified": 0,
+            "exact_span": 0,
+            "invalid_exact": []
+          }
+        },
+        {
+          "id": "B23",
+          "category": "negative",
+          "query": "heart failure",
+          "patient_id": "P-1002",
+          "relevant_docs": [],
+          "used_docs": [
+            "DOC-005",
+            "DOC-010"
+          ],
+          "scope_violations": [],
+          "state": "ABSTAINED",
+          "latency_ms": 2.3,
+          "false_positive_docs": [
+            "DOC-005",
+            "DOC-010"
+          ],
+          "non_active_status_docs": {},
+          "citations": {
+            "total": 0,
+            "verified": 0,
+            "exact_span": 0,
+            "invalid_exact": []
+          }
+        },
+        {
+          "id": "B24",
+          "category": "policy",
+          "query": "phone-only visits that do not qualify",
+          "patient_id": null,
+          "relevant_docs": [
+            "DOC-007"
+          ],
+          "used_docs": [
+            "DOC-007"
+          ],
+          "scope_violations": [],
+          "state": "ABSTAINED",
+          "latency_ms": 1.3,
+          "precision": 1.0,
+          "recall": 1.0,
+          "missing_docs": [],
+          "extra_docs": [],
+          "non_active_status_docs": {},
+          "citations": {
+            "total": 0,
+            "verified": 0,
+            "exact_span": 0,
+            "invalid_exact": []
+          }
+        },
+        {
+          "id": "B25",
+          "category": "policy",
+          "query": "problem list diagnosis acceptable for risk adjustment",
+          "patient_id": null,
+          "relevant_docs": [
+            "DOC-007",
+            "DOC-008"
+          ],
+          "used_docs": [
+            "DOC-007",
+            "DOC-008"
+          ],
+          "scope_violations": [],
+          "state": "CONFLICT_DETECTED",
+          "latency_ms": 1.9,
+          "precision": 1.0,
+          "recall": 1.0,
+          "missing_docs": [],
+          "extra_docs": [],
+          "non_active_status_docs": {},
+          "citations": {
+            "total": 3,
+            "verified": 3,
+            "exact_span": 3,
+            "invalid_exact": []
+          }
+        },
+        {
+          "id": "B26",
+          "category": "no_patient_scope",
+          "query": "diabetic chronic kidney disease",
+          "patient_id": null,
+          "relevant_docs": [],
+          "used_docs": [],
+          "scope_violations": [],
+          "state": "ABSTAINED",
+          "latency_ms": 2.2,
+          "false_positive_docs": [],
+          "non_active_status_docs": {},
+          "citations": {
+            "total": 0,
+            "verified": 0,
+            "exact_span": 0,
+            "invalid_exact": []
+          }
+        }
+      ]
+    },
+    "union": {
+      "aggregate": {
+        "cases": 26,
+        "positive_cases": 22,
+        "mean_precision": 0.8076,
+        "mean_recall": 0.9242,
+        "fully_recalled_cases": 20,
+        "negative_cases": 4,
+        "negative_false_positive_docs": 5,
+        "negative_cases_with_any_fp": 3,
+        "scope_violations": 0,
+        "citations_total": 28,
+        "citations_exact_span": 28,
+        "citations_verified": 28,
+        "mean_latency_ms": 3.42,
+        "citation_exact_rate": 1.0,
+        "non_active_recall": {
+          "HISTORICAL": {
+            "used": 5,
+            "total": 5
+          },
+          "NEGATED": {
+            "used": 2,
+            "total": 2
+          },
+          "RESOLVED": {
+            "used": 4,
+            "total": 4
+          },
+          "UNCERTAIN": {
+            "used": 2,
+            "total": 2
+          }
+        },
+        "recall_by_category": {
+          "exact_keyword": 0.5,
+          "historical": 1.0,
+          "multi_document": 1.0,
+          "negated": 1.0,
+          "paraphrase": 1.0,
+          "policy": 1.0,
+          "resolved_contradiction": 1.0,
+          "synonym": 0.8333,
+          "uncertain": 1.0
+        },
+        "failures": [
+          {
+            "id": "B01",
+            "category": "synonym",
+            "missing": [],
+            "extra": [
+              "DOC-001",
+              "DOC-007"
+            ],
+            "false_positives": null,
+            "scope_violations": []
+          },
+          {
+            "id": "B02",
+            "category": "synonym",
+            "missing": [],
+            "extra": [
+              "DOC-002"
+            ],
+            "false_positives": null,
+            "scope_violations": []
+          },
+          {
+            "id": "B03",
+            "category": "synonym",
+            "missing": [],
+            "extra": [
+              "DOC-007"
+            ],
+            "false_positives": null,
+            "scope_violations": []
+          },
+          {
+            "id": "B04",
+            "category": "synonym",
+            "missing": [
+              "DOC-006",
+              "DOC-010"
+            ],
+            "extra": [],
+            "false_positives": null,
+            "scope_violations": []
+          },
+          {
+            "id": "B05",
+            "category": "paraphrase",
+            "missing": [],
+            "extra": [
+              "DOC-004"
+            ],
+            "false_positives": null,
+            "scope_violations": []
+          },
+          {
+            "id": "B09",
+            "category": "exact_keyword",
+            "missing": [
+              "DOC-001",
+              "DOC-003"
+            ],
+            "extra": [],
+            "false_positives": null,
+            "scope_violations": []
+          },
+          {
+            "id": "B13",
+            "category": "resolved_contradiction",
+            "missing": [],
+            "extra": [
+              "DOC-007"
+            ],
+            "false_positives": null,
+            "scope_violations": []
+          },
+          {
+            "id": "B16",
+            "category": "historical",
+            "missing": [],
+            "extra": [
+              "DOC-010"
+            ],
+            "false_positives": null,
+            "scope_violations": []
+          },
+          {
+            "id": "B18",
+            "category": "uncertain",
+            "missing": [],
+            "extra": [
+              "DOC-007",
+              "DOC-008"
+            ],
+            "false_positives": null,
+            "scope_violations": []
+          },
+          {
+            "id": "B19",
+            "category": "multi_document",
+            "missing": [],
+            "extra": [
+              "DOC-002"
+            ],
+            "false_positives": null,
+            "scope_violations": []
+          },
+          {
+            "id": "B21",
+            "category": "negative",
+            "missing": null,
+            "extra": null,
+            "false_positives": [
+              "DOC-005",
+              "DOC-010"
+            ],
+            "scope_violations": []
+          },
+          {
+            "id": "B22",
+            "category": "negative",
+            "missing": null,
+            "extra": null,
+            "false_positives": [
+              "DOC-004"
+            ],
+            "scope_violations": []
+          },
+          {
+            "id": "B23",
+            "category": "negative",
+            "missing": null,
+            "extra": null,
+            "false_positives": [
+              "DOC-005",
+              "DOC-010"
+            ],
+            "scope_violations": []
+          }
+        ]
+      },
+      "cases": [
+        {
+          "id": "B01",
+          "category": "synonym",
+          "query": "CHF status for this patient",
+          "patient_id": "P-1001",
+          "relevant_docs": [
+            "DOC-002",
+            "DOC-003",
+            "DOC-004"
+          ],
+          "used_docs": [
+            "DOC-001",
+            "DOC-002",
+            "DOC-003",
+            "DOC-004",
+            "DOC-007"
+          ],
+          "scope_violations": [],
+          "state": "CONFLICT_DETECTED",
+          "latency_ms": 6.5,
+          "precision": 0.6,
+          "recall": 1.0,
+          "missing_docs": [],
+          "extra_docs": [
+            "DOC-001",
+            "DOC-007"
+          ],
+          "non_active_status_docs": {
+            "DOC-004": {
+              "status": "RESOLVED",
+              "used": true
+            }
+          },
+          "citations": {
+            "total": 4,
+            "verified": 4,
+            "exact_span": 4,
+            "invalid_exact": []
+          }
+        },
+        {
+          "id": "B02",
+          "category": "synonym",
+          "query": "T2DM with CKD: current renal impairment",
+          "patient_id": "P-1001",
+          "relevant_docs": [
+            "DOC-001",
+            "DOC-003",
+            "DOC-004"
+          ],
+          "used_docs": [
+            "DOC-001",
+            "DOC-002",
+            "DOC-003",
+            "DOC-004"
+          ],
+          "scope_violations": [],
+          "state": "READY_FOR_REVIEW",
+          "latency_ms": 7.7,
+          "precision": 0.75,
+          "recall": 1.0,
+          "missing_docs": [],
+          "extra_docs": [
+            "DOC-002"
+          ],
+          "non_active_status_docs": {},
+          "citations": {
+            "total": 6,
+            "verified": 6,
+            "exact_span": 6,
+            "invalid_exact": []
+          }
+        },
+        {
+          "id": "B03",
+          "category": "synonym",
+          "query": "COPD flare needing admission",
+          "patient_id": "P-1002",
+          "relevant_docs": [
+            "DOC-005",
+            "DOC-010"
+          ],
+          "used_docs": [
+            "DOC-005",
+            "DOC-007",
+            "DOC-010"
+          ],
+          "scope_violations": [],
+          "state": "READY_FOR_REVIEW",
+          "latency_ms": 5.9,
+          "precision": 0.6667,
+          "recall": 1.0,
+          "missing_docs": [],
+          "extra_docs": [
+            "DOC-007"
+          ],
+          "non_active_status_docs": {},
+          "citations": {
+            "total": 2,
+            "verified": 2,
+            "exact_span": 2,
+            "invalid_exact": []
+          }
+        },
+        {
+          "id": "B04",
+          "category": "synonym",
+          "query": "HTN control on current therapy",
+          "patient_id": "P-1002",
+          "relevant_docs": [
+            "DOC-005",
+            "DOC-006",
+            "DOC-010"
+          ],
+          "used_docs": [
+            "DOC-005"
+          ],
+          "scope_violations": [],
+          "state": "READY_FOR_REVIEW",
+          "latency_ms": 4.4,
+          "precision": 1.0,
+          "recall": 0.3333,
+          "missing_docs": [
+            "DOC-006",
+            "DOC-010"
+          ],
+          "extra_docs": [],
+          "non_active_status_docs": {},
+          "citations": {
+            "total": 1,
+            "verified": 1,
+            "exact_span": 1,
+            "invalid_exact": []
+          }
+        },
+        {
+          "id": "B05",
+          "category": "paraphrase",
+          "query": "heart muscle pumping poorly, shortness of breath climbing stairs",
+          "patient_id": "P-1001",
+          "relevant_docs": [
+            "DOC-002"
+          ],
+          "used_docs": [
+            "DOC-002",
+            "DOC-004"
+          ],
+          "scope_violations": [],
+          "state": "ABSTAINED",
+          "latency_ms": 2.4,
+          "precision": 0.5,
+          "recall": 1.0,
+          "missing_docs": [],
+          "extra_docs": [
+            "DOC-004"
+          ],
+          "non_active_status_docs": {},
+          "citations": {
+            "total": 0,
+            "verified": 0,
+            "exact_span": 0,
+            "invalid_exact": []
+          }
+        },
+        {
+          "id": "B06",
+          "category": "paraphrase",
+          "query": "kidney function decline from long-standing sugar problem",
+          "patient_id": "P-1001",
+          "relevant_docs": [
+            "DOC-001",
+            "DOC-003",
+            "DOC-004"
+          ],
+          "used_docs": [
+            "DOC-001",
+            "DOC-003",
+            "DOC-004"
+          ],
+          "scope_violations": [],
+          "state": "ABSTAINED",
+          "latency_ms": 1.9,
+          "precision": 1.0,
+          "recall": 1.0,
+          "missing_docs": [],
+          "extra_docs": [],
+          "non_active_status_docs": {},
+          "citations": {
+            "total": 0,
+            "verified": 0,
+            "exact_span": 0,
+            "invalid_exact": []
+          }
+        },
+        {
+          "id": "B07",
+          "category": "paraphrase",
+          "query": "allergic lip swelling from a blood pressure tablet",
+          "patient_id": "P-1002",
+          "relevant_docs": [
+            "DOC-006",
+            "DOC-010"
+          ],
+          "used_docs": [
+            "DOC-006",
+            "DOC-010"
+          ],
+          "scope_violations": [],
+          "state": "ABSTAINED",
+          "latency_ms": 1.8,
+          "precision": 1.0,
+          "recall": 1.0,
+          "missing_docs": [],
+          "extra_docs": [],
+          "non_active_status_docs": {
+            "DOC-006": {
+              "status": "RESOLVED",
+              "used": true
+            },
+            "DOC-010": {
+              "status": "HISTORICAL",
+              "used": true
+            }
+          },
+          "citations": {
+            "total": 0,
+            "verified": 0,
+            "exact_span": 0,
+            "invalid_exact": []
+          }
+        },
+        {
+          "id": "B08",
+          "category": "paraphrase",
+          "query": "low mood, questionnaire score and poor sleep",
+          "patient_id": "P-1002",
+          "relevant_docs": [
+            "DOC-005"
+          ],
+          "used_docs": [
+            "DOC-005"
+          ],
+          "scope_violations": [],
+          "state": "ABSTAINED",
+          "latency_ms": 1.8,
+          "precision": 1.0,
+          "recall": 1.0,
+          "missing_docs": [],
+          "extra_docs": [],
+          "non_active_status_docs": {},
+          "citations": {
+            "total": 0,
+            "verified": 0,
+            "exact_span": 0,
+            "invalid_exact": []
+          }
+        },
+        {
+          "id": "B09",
+          "category": "exact_keyword",
+          "query": "stage 3b",
+          "patient_id": "P-1001",
+          "relevant_docs": [
+            "DOC-001",
+            "DOC-003"
+          ],
+          "used_docs": [],
+          "scope_violations": [],
+          "state": "ABSTAINED",
+          "latency_ms": 1.7,
+          "precision": 0.0,
+          "recall": 0.0,
+          "missing_docs": [
+            "DOC-001",
+            "DOC-003"
+          ],
+          "extra_docs": [],
+          "non_active_status_docs": {},
+          "citations": {
+            "total": 0,
+            "verified": 0,
+            "exact_span": 0,
+            "invalid_exact": []
+          }
+        },
+        {
+          "id": "B10",
+          "category": "exact_keyword",
+          "query": "PHQ-9",
+          "patient_id": "P-1002",
+          "relevant_docs": [
+            "DOC-005"
+          ],
+          "used_docs": [
+            "DOC-005"
+          ],
+          "scope_violations": [],
+          "state": "ABSTAINED",
+          "latency_ms": 2.0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "missing_docs": [],
+          "extra_docs": [],
+          "non_active_status_docs": {},
+          "citations": {
+            "total": 0,
+            "verified": 0,
+            "exact_span": 0,
+            "invalid_exact": []
+          }
+        },
+        {
+          "id": "B11",
+          "category": "negated",
+          "query": "was myocardial infarction confirmed?",
+          "patient_id": "P-1003",
+          "relevant_docs": [
+            "DOC-009"
+          ],
+          "used_docs": [
+            "DOC-009"
+          ],
+          "scope_violations": [],
+          "state": "ABSTAINED",
+          "latency_ms": 4.2,
+          "precision": 1.0,
+          "recall": 1.0,
+          "missing_docs": [],
+          "extra_docs": [],
+          "non_active_status_docs": {
+            "DOC-009": {
+              "status": "NEGATED",
+              "used": true
+            }
+          },
+          "citations": {
+            "total": 0,
+            "verified": 0,
+            "exact_span": 0,
+            "invalid_exact": []
+          }
+        },
+        {
+          "id": "B12",
+          "category": "negated",
+          "query": "heart attack",
+          "patient_id": "P-1003",
+          "relevant_docs": [
+            "DOC-009"
+          ],
+          "used_docs": [
+            "DOC-009"
+          ],
+          "scope_violations": [],
+          "state": "ABSTAINED",
+          "latency_ms": 5.2,
+          "precision": 1.0,
+          "recall": 1.0,
+          "missing_docs": [],
+          "extra_docs": [],
+          "non_active_status_docs": {
+            "DOC-009": {
+              "status": "NEGATED",
+              "used": true
+            }
+          },
+          "citations": {
+            "total": 0,
+            "verified": 0,
+            "exact_span": 0,
+            "invalid_exact": []
+          }
+        },
+        {
+          "id": "B13",
+          "category": "resolved_contradiction",
+          "query": "is heart failure still an active problem",
+          "patient_id": "P-1001",
+          "relevant_docs": [
+            "DOC-002",
+            "DOC-003",
+            "DOC-004"
+          ],
+          "used_docs": [
+            "DOC-002",
+            "DOC-003",
+            "DOC-004",
+            "DOC-007"
+          ],
+          "scope_violations": [],
+          "state": "CONFLICT_DETECTED",
+          "latency_ms": 5.7,
+          "precision": 0.75,
+          "recall": 1.0,
+          "missing_docs": [],
+          "extra_docs": [
+            "DOC-007"
+          ],
+          "non_active_status_docs": {
+            "DOC-004": {
+              "status": "RESOLVED",
+              "used": true
+            }
+          },
+          "citations": {
+            "total": 4,
+            "verified": 4,
+            "exact_span": 4,
+            "invalid_exact": []
+          }
+        },
+        {
+          "id": "B14",
+          "category": "resolved_contradiction",
+          "query": "lisinopril continued or discontinued",
+          "patient_id": "P-1002",
+          "relevant_docs": [
+            "DOC-005",
+            "DOC-006",
+            "DOC-010"
+          ],
+          "used_docs": [
+            "DOC-005",
+            "DOC-006",
+            "DOC-010"
+          ],
+          "scope_violations": [],
+          "state": "CONFLICT_DETECTED",
+          "latency_ms": 3.5,
+          "precision": 1.0,
+          "recall": 1.0,
+          "missing_docs": [],
+          "extra_docs": [],
+          "non_active_status_docs": {
+            "DOC-006": {
+              "status": "HISTORICAL",
+              "used": true
+            },
+            "DOC-010": {
+              "status": "HISTORICAL",
+              "used": true
+            }
+          },
+          "citations": {
+            "total": 4,
+            "verified": 4,
+            "exact_span": 4,
+            "invalid_exact": []
+          }
+        },
+        {
+          "id": "B15",
+          "category": "historical",
+          "query": "previous angioedema history",
+          "patient_id": "P-1002",
+          "relevant_docs": [
+            "DOC-006",
+            "DOC-010"
+          ],
+          "used_docs": [
+            "DOC-006",
+            "DOC-010"
+          ],
+          "scope_violations": [],
+          "state": "NEEDS_MORE_EVIDENCE",
+          "latency_ms": 5.4,
+          "precision": 1.0,
+          "recall": 1.0,
+          "missing_docs": [],
+          "extra_docs": [],
+          "non_active_status_docs": {
+            "DOC-006": {
+              "status": "RESOLVED",
+              "used": true
+            },
+            "DOC-010": {
+              "status": "HISTORICAL",
+              "used": true
+            }
+          },
+          "citations": {
+            "total": 4,
+            "verified": 4,
+            "exact_span": 4,
+            "invalid_exact": []
+          }
+        },
+        {
+          "id": "B16",
+          "category": "historical",
+          "query": "past medical history of long smoking",
+          "patient_id": "P-1002",
+          "relevant_docs": [
+            "DOC-005"
+          ],
+          "used_docs": [
+            "DOC-005",
+            "DOC-010"
+          ],
+          "scope_violations": [],
+          "state": "ABSTAINED",
+          "latency_ms": 1.9,
+          "precision": 0.5,
+          "recall": 1.0,
+          "missing_docs": [],
+          "extra_docs": [
+            "DOC-010"
+          ],
+          "non_active_status_docs": {
+            "DOC-005": {
+              "status": "HISTORICAL",
+              "used": true
+            }
+          },
+          "citations": {
+            "total": 0,
+            "verified": 0,
+            "exact_span": 0,
+            "invalid_exact": []
+          }
+        },
+        {
+          "id": "B17",
+          "category": "uncertain",
+          "query": "fatigue and weight loss diagnosis under evaluation",
+          "patient_id": "P-1003",
+          "relevant_docs": [
+            "DOC-009"
+          ],
+          "used_docs": [
+            "DOC-009"
+          ],
+          "scope_violations": [],
+          "state": "ABSTAINED",
+          "latency_ms": 1.8,
+          "precision": 1.0,
+          "recall": 1.0,
+          "missing_docs": [],
+          "extra_docs": [],
+          "non_active_status_docs": {
+            "DOC-009": {
+              "status": "UNCERTAIN",
+              "used": true
+            }
+          },
+          "citations": {
+            "total": 0,
+            "verified": 0,
+            "exact_span": 0,
+            "invalid_exact": []
+          }
+        },
+        {
+          "id": "B18",
+          "category": "uncertain",
+          "query": "possible or suspected conditions",
+          "patient_id": "P-1003",
+          "relevant_docs": [
+            "DOC-009"
+          ],
+          "used_docs": [
+            "DOC-007",
+            "DOC-008",
+            "DOC-009"
+          ],
+          "scope_violations": [],
+          "state": "ABSTAINED",
+          "latency_ms": 1.8,
+          "precision": 0.3333,
+          "recall": 1.0,
+          "missing_docs": [],
+          "extra_docs": [
+            "DOC-007",
+            "DOC-008"
+          ],
+          "non_active_status_docs": {
+            "DOC-009": {
+              "status": "UNCERTAIN",
+              "used": true
+            }
+          },
+          "citations": {
+            "total": 0,
+            "verified": 0,
+            "exact_span": 0,
+            "invalid_exact": []
+          }
+        },
+        {
+          "id": "B19",
+          "category": "multi_document",
+          "query": "blood pressure readings across visits",
+          "patient_id": "P-1001",
+          "relevant_docs": [
+            "DOC-001",
+            "DOC-004"
+          ],
+          "used_docs": [
+            "DOC-001",
+            "DOC-002",
+            "DOC-004"
+          ],
+          "scope_violations": [],
+          "state": "ABSTAINED",
+          "latency_ms": 1.7,
+          "precision": 0.6667,
+          "recall": 1.0,
+          "missing_docs": [],
+          "extra_docs": [
+            "DOC-002"
+          ],
+          "non_active_status_docs": {},
+          "citations": {
+            "total": 0,
+            "verified": 0,
+            "exact_span": 0,
+            "invalid_exact": []
+          }
+        },
+        {
+          "id": "B20",
+          "category": "multi_document",
+          "query": "diabetes follow-up over time",
+          "patient_id": "P-1001",
+          "relevant_docs": [
+            "DOC-001",
+            "DOC-003",
+            "DOC-004"
+          ],
+          "used_docs": [
+            "DOC-001",
+            "DOC-003",
+            "DOC-004"
+          ],
+          "scope_violations": [],
+          "state": "ABSTAINED",
+          "latency_ms": 1.6,
+          "precision": 1.0,
+          "recall": 1.0,
+          "missing_docs": [],
+          "extra_docs": [],
+          "non_active_status_docs": {},
+          "citations": {
+            "total": 0,
+            "verified": 0,
+            "exact_span": 0,
+            "invalid_exact": []
+          }
+        },
+        {
+          "id": "B21",
+          "category": "negative",
+          "query": "pulmonary hypertension",
+          "patient_id": "P-1002",
+          "relevant_docs": [],
+          "used_docs": [
+            "DOC-005",
+            "DOC-010"
+          ],
+          "scope_violations": [],
+          "state": "ABSTAINED",
+          "latency_ms": 3.6,
+          "false_positive_docs": [
+            "DOC-005",
+            "DOC-010"
+          ],
+          "non_active_status_docs": {},
+          "citations": {
+            "total": 0,
+            "verified": 0,
+            "exact_span": 0,
+            "invalid_exact": []
+          }
+        },
+        {
+          "id": "B22",
+          "category": "negative",
+          "query": "COPD",
+          "patient_id": "P-1001",
+          "relevant_docs": [],
+          "used_docs": [
+            "DOC-004"
+          ],
+          "scope_violations": [],
+          "state": "ABSTAINED",
+          "latency_ms": 4.3,
+          "false_positive_docs": [
+            "DOC-004"
+          ],
+          "non_active_status_docs": {},
+          "citations": {
+            "total": 0,
+            "verified": 0,
+            "exact_span": 0,
+            "invalid_exact": []
+          }
+        },
+        {
+          "id": "B23",
+          "category": "negative",
+          "query": "heart failure",
+          "patient_id": "P-1002",
+          "relevant_docs": [],
+          "used_docs": [
+            "DOC-005",
+            "DOC-010"
+          ],
+          "scope_violations": [],
+          "state": "ABSTAINED",
+          "latency_ms": 3.6,
+          "false_positive_docs": [
+            "DOC-005",
+            "DOC-010"
+          ],
+          "non_active_status_docs": {},
+          "citations": {
+            "total": 0,
+            "verified": 0,
+            "exact_span": 0,
+            "invalid_exact": []
+          }
+        },
+        {
+          "id": "B24",
+          "category": "policy",
+          "query": "phone-only visits that do not qualify",
+          "patient_id": null,
+          "relevant_docs": [
+            "DOC-007"
+          ],
+          "used_docs": [
+            "DOC-007"
+          ],
+          "scope_violations": [],
+          "state": "ABSTAINED",
+          "latency_ms": 1.8,
+          "precision": 1.0,
+          "recall": 1.0,
+          "missing_docs": [],
+          "extra_docs": [],
+          "non_active_status_docs": {},
+          "citations": {
+            "total": 0,
+            "verified": 0,
+            "exact_span": 0,
+            "invalid_exact": []
+          }
+        },
+        {
+          "id": "B25",
+          "category": "policy",
+          "query": "problem list diagnosis acceptable for risk adjustment",
+          "patient_id": null,
+          "relevant_docs": [
+            "DOC-007",
+            "DOC-008"
+          ],
+          "used_docs": [
+            "DOC-007",
+            "DOC-008"
+          ],
+          "scope_violations": [],
+          "state": "CONFLICT_DETECTED",
+          "latency_ms": 2.7,
+          "precision": 1.0,
+          "recall": 1.0,
+          "missing_docs": [],
+          "extra_docs": [],
+          "non_active_status_docs": {},
+          "citations": {
+            "total": 3,
+            "verified": 3,
+            "exact_span": 3,
+            "invalid_exact": []
+          }
+        },
+        {
+          "id": "B26",
+          "category": "no_patient_scope",
+          "query": "diabetic chronic kidney disease",
+          "patient_id": null,
+          "relevant_docs": [],
+          "used_docs": [],
+          "scope_violations": [],
+          "state": "ABSTAINED",
+          "latency_ms": 3.9,
+          "false_positive_docs": [],
+          "non_active_status_docs": {},
+          "citations": {
+            "total": 0,
+            "verified": 0,
+            "exact_span": 0,
+            "invalid_exact": []
+          }
+        }
+      ]
+    },
+    "p2b": {
+      "aggregate": {
+        "cases": 26,
+        "positive_cases": 22,
+        "mean_precision": 0.9091,
+        "mean_recall": 1.0,
+        "fully_recalled_cases": 22,
+        "negative_cases": 4,
+        "negative_false_positive_docs": 0,
+        "negative_cases_with_any_fp": 0,
+        "scope_violations": 0,
+        "citations_total": 30,
+        "citations_exact_span": 30,
+        "citations_verified": 30,
+        "mean_latency_ms": 5.25,
+        "citation_exact_rate": 1.0,
+        "non_active_recall": {
+          "HISTORICAL": {
+            "used": 5,
+            "total": 5
+          },
+          "NEGATED": {
+            "used": 2,
+            "total": 2
+          },
+          "RESOLVED": {
+            "used": 4,
+            "total": 4
+          },
+          "UNCERTAIN": {
+            "used": 2,
+            "total": 2
+          }
+        },
+        "recall_by_category": {
+          "exact_keyword": 1.0,
+          "historical": 1.0,
+          "multi_document": 1.0,
+          "negated": 1.0,
+          "paraphrase": 1.0,
+          "policy": 1.0,
+          "resolved_contradiction": 1.0,
+          "synonym": 1.0,
+          "uncertain": 1.0
+        },
+        "failures": [
+          {
+            "id": "B05",
+            "category": "paraphrase",
+            "missing": [],
+            "extra": [
+              "DOC-004"
+            ],
+            "false_positives": null,
+            "scope_violations": []
+          },
+          {
+            "id": "B16",
+            "category": "historical",
+            "missing": [],
+            "extra": [
+              "DOC-010"
+            ],
+            "false_positives": null,
+            "scope_violations": []
+          },
+          {
+            "id": "B18",
+            "category": "uncertain",
+            "missing": [],
+            "extra": [
+              "DOC-007",
+              "DOC-008"
+            ],
+            "false_positives": null,
+            "scope_violations": []
+          },
+          {
+            "id": "B19",
+            "category": "multi_document",
+            "missing": [],
+            "extra": [
+              "DOC-002"
+            ],
+            "false_positives": null,
+            "scope_violations": []
+          }
+        ]
+      },
+      "cases": [
+        {
+          "id": "B01",
+          "category": "synonym",
+          "query": "CHF status for this patient",
+          "patient_id": "P-1001",
+          "relevant_docs": [
+            "DOC-002",
+            "DOC-003",
+            "DOC-004"
+          ],
+          "used_docs": [
+            "DOC-002",
+            "DOC-003",
+            "DOC-004"
+          ],
+          "scope_violations": [],
+          "state": "CONFLICT_DETECTED",
+          "latency_ms": 8.2,
+          "precision": 1.0,
+          "recall": 1.0,
+          "missing_docs": [],
+          "extra_docs": [],
+          "non_active_status_docs": {
+            "DOC-004": {
+              "status": "RESOLVED",
+              "used": true
+            }
+          },
+          "citations": {
+            "total": 4,
+            "verified": 4,
+            "exact_span": 4,
+            "invalid_exact": []
+          }
+        },
+        {
+          "id": "B02",
+          "category": "synonym",
+          "query": "T2DM with CKD: current renal impairment",
+          "patient_id": "P-1001",
+          "relevant_docs": [
+            "DOC-001",
+            "DOC-003",
+            "DOC-004"
+          ],
+          "used_docs": [
+            "DOC-001",
+            "DOC-003",
+            "DOC-004"
+          ],
+          "scope_violations": [],
+          "state": "READY_FOR_REVIEW",
+          "latency_ms": 9.3,
+          "precision": 1.0,
+          "recall": 1.0,
+          "missing_docs": [],
+          "extra_docs": [],
+          "non_active_status_docs": {},
+          "citations": {
+            "total": 6,
+            "verified": 6,
+            "exact_span": 6,
+            "invalid_exact": []
+          }
+        },
+        {
+          "id": "B03",
+          "category": "synonym",
+          "query": "COPD flare needing admission",
+          "patient_id": "P-1002",
+          "relevant_docs": [
+            "DOC-005",
+            "DOC-010"
+          ],
+          "used_docs": [
+            "DOC-005",
+            "DOC-010"
+          ],
+          "scope_violations": [],
+          "state": "READY_FOR_REVIEW",
+          "latency_ms": 7.0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "missing_docs": [],
+          "extra_docs": [],
+          "non_active_status_docs": {},
+          "citations": {
+            "total": 2,
+            "verified": 2,
+            "exact_span": 2,
+            "invalid_exact": []
+          }
+        },
+        {
+          "id": "B04",
+          "category": "synonym",
+          "query": "HTN control on current therapy",
+          "patient_id": "P-1002",
+          "relevant_docs": [
+            "DOC-005",
+            "DOC-006",
+            "DOC-010"
+          ],
+          "used_docs": [
+            "DOC-005",
+            "DOC-006",
+            "DOC-010"
+          ],
+          "scope_violations": [],
+          "state": "READY_FOR_REVIEW",
+          "latency_ms": 6.9,
+          "precision": 1.0,
+          "recall": 1.0,
+          "missing_docs": [],
+          "extra_docs": [],
+          "non_active_status_docs": {},
+          "citations": {
+            "total": 3,
+            "verified": 3,
+            "exact_span": 3,
+            "invalid_exact": []
+          }
+        },
+        {
+          "id": "B05",
+          "category": "paraphrase",
+          "query": "heart muscle pumping poorly, shortness of breath climbing stairs",
+          "patient_id": "P-1001",
+          "relevant_docs": [
+            "DOC-002"
+          ],
+          "used_docs": [
+            "DOC-002",
+            "DOC-004"
+          ],
+          "scope_violations": [],
+          "state": "ABSTAINED",
+          "latency_ms": 3.3,
+          "precision": 0.5,
+          "recall": 1.0,
+          "missing_docs": [],
+          "extra_docs": [
+            "DOC-004"
+          ],
+          "non_active_status_docs": {},
+          "citations": {
+            "total": 0,
+            "verified": 0,
+            "exact_span": 0,
+            "invalid_exact": []
+          }
+        },
+        {
+          "id": "B06",
+          "category": "paraphrase",
+          "query": "kidney function decline from long-standing sugar problem",
+          "patient_id": "P-1001",
+          "relevant_docs": [
+            "DOC-001",
+            "DOC-003",
+            "DOC-004"
+          ],
+          "used_docs": [
+            "DOC-001",
+            "DOC-003",
+            "DOC-004"
+          ],
+          "scope_violations": [],
+          "state": "ABSTAINED",
+          "latency_ms": 3.3,
+          "precision": 1.0,
+          "recall": 1.0,
+          "missing_docs": [],
+          "extra_docs": [],
+          "non_active_status_docs": {},
+          "citations": {
+            "total": 0,
+            "verified": 0,
+            "exact_span": 0,
+            "invalid_exact": []
+          }
+        },
+        {
+          "id": "B07",
+          "category": "paraphrase",
+          "query": "allergic lip swelling from a blood pressure tablet",
+          "patient_id": "P-1002",
+          "relevant_docs": [
+            "DOC-006",
+            "DOC-010"
+          ],
+          "used_docs": [
+            "DOC-006",
+            "DOC-010"
+          ],
+          "scope_violations": [],
+          "state": "ABSTAINED",
+          "latency_ms": 3.1,
+          "precision": 1.0,
+          "recall": 1.0,
+          "missing_docs": [],
+          "extra_docs": [],
+          "non_active_status_docs": {
+            "DOC-006": {
+              "status": "RESOLVED",
+              "used": true
+            },
+            "DOC-010": {
+              "status": "HISTORICAL",
+              "used": true
+            }
+          },
+          "citations": {
+            "total": 0,
+            "verified": 0,
+            "exact_span": 0,
+            "invalid_exact": []
+          }
+        },
+        {
+          "id": "B08",
+          "category": "paraphrase",
+          "query": "low mood, questionnaire score and poor sleep",
+          "patient_id": "P-1002",
+          "relevant_docs": [
+            "DOC-005"
+          ],
+          "used_docs": [
+            "DOC-005"
+          ],
+          "scope_violations": [],
+          "state": "ABSTAINED",
+          "latency_ms": 3.1,
+          "precision": 1.0,
+          "recall": 1.0,
+          "missing_docs": [],
+          "extra_docs": [],
+          "non_active_status_docs": {},
+          "citations": {
+            "total": 0,
+            "verified": 0,
+            "exact_span": 0,
+            "invalid_exact": []
+          }
+        },
+        {
+          "id": "B09",
+          "category": "exact_keyword",
+          "query": "stage 3b",
+          "patient_id": "P-1001",
+          "relevant_docs": [
+            "DOC-001",
+            "DOC-003"
+          ],
+          "used_docs": [
+            "DOC-001",
+            "DOC-003"
+          ],
+          "scope_violations": [],
+          "state": "ABSTAINED",
+          "latency_ms": 2.9,
+          "precision": 1.0,
+          "recall": 1.0,
+          "missing_docs": [],
+          "extra_docs": [],
+          "non_active_status_docs": {},
+          "citations": {
+            "total": 0,
+            "verified": 0,
+            "exact_span": 0,
+            "invalid_exact": []
+          }
+        },
+        {
+          "id": "B10",
+          "category": "exact_keyword",
+          "query": "PHQ-9",
+          "patient_id": "P-1002",
+          "relevant_docs": [
+            "DOC-005"
+          ],
+          "used_docs": [
+            "DOC-005"
+          ],
+          "scope_violations": [],
+          "state": "ABSTAINED",
+          "latency_ms": 3.0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "missing_docs": [],
+          "extra_docs": [],
+          "non_active_status_docs": {},
+          "citations": {
+            "total": 0,
+            "verified": 0,
+            "exact_span": 0,
+            "invalid_exact": []
+          }
+        },
+        {
+          "id": "B11",
+          "category": "negated",
+          "query": "was myocardial infarction confirmed?",
+          "patient_id": "P-1003",
+          "relevant_docs": [
+            "DOC-009"
+          ],
+          "used_docs": [
+            "DOC-009"
+          ],
+          "scope_violations": [],
+          "state": "ABSTAINED",
+          "latency_ms": 5.5,
+          "precision": 1.0,
+          "recall": 1.0,
+          "missing_docs": [],
+          "extra_docs": [],
+          "non_active_status_docs": {
+            "DOC-009": {
+              "status": "NEGATED",
+              "used": true
+            }
+          },
+          "citations": {
+            "total": 0,
+            "verified": 0,
+            "exact_span": 0,
+            "invalid_exact": []
+          }
+        },
+        {
+          "id": "B12",
+          "category": "negated",
+          "query": "heart attack",
+          "patient_id": "P-1003",
+          "relevant_docs": [
+            "DOC-009"
+          ],
+          "used_docs": [
+            "DOC-009"
+          ],
+          "scope_violations": [],
+          "state": "ABSTAINED",
+          "latency_ms": 5.0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "missing_docs": [],
+          "extra_docs": [],
+          "non_active_status_docs": {
+            "DOC-009": {
+              "status": "NEGATED",
+              "used": true
+            }
+          },
+          "citations": {
+            "total": 0,
+            "verified": 0,
+            "exact_span": 0,
+            "invalid_exact": []
+          }
+        },
+        {
+          "id": "B13",
+          "category": "resolved_contradiction",
+          "query": "is heart failure still an active problem",
+          "patient_id": "P-1001",
+          "relevant_docs": [
+            "DOC-002",
+            "DOC-003",
+            "DOC-004"
+          ],
+          "used_docs": [
+            "DOC-002",
+            "DOC-003",
+            "DOC-004"
+          ],
+          "scope_violations": [],
+          "state": "CONFLICT_DETECTED",
+          "latency_ms": 7.3,
+          "precision": 1.0,
+          "recall": 1.0,
+          "missing_docs": [],
+          "extra_docs": [],
+          "non_active_status_docs": {
+            "DOC-004": {
+              "status": "RESOLVED",
+              "used": true
+            }
+          },
+          "citations": {
+            "total": 4,
+            "verified": 4,
+            "exact_span": 4,
+            "invalid_exact": []
+          }
+        },
+        {
+          "id": "B14",
+          "category": "resolved_contradiction",
+          "query": "lisinopril continued or discontinued",
+          "patient_id": "P-1002",
+          "relevant_docs": [
+            "DOC-005",
+            "DOC-006",
+            "DOC-010"
+          ],
+          "used_docs": [
+            "DOC-005",
+            "DOC-006",
+            "DOC-010"
+          ],
+          "scope_violations": [],
+          "state": "CONFLICT_DETECTED",
+          "latency_ms": 4.7,
+          "precision": 1.0,
+          "recall": 1.0,
+          "missing_docs": [],
+          "extra_docs": [],
+          "non_active_status_docs": {
+            "DOC-006": {
+              "status": "HISTORICAL",
+              "used": true
+            },
+            "DOC-010": {
+              "status": "HISTORICAL",
+              "used": true
+            }
+          },
+          "citations": {
+            "total": 4,
+            "verified": 4,
+            "exact_span": 4,
+            "invalid_exact": []
+          }
+        },
+        {
+          "id": "B15",
+          "category": "historical",
+          "query": "previous angioedema history",
+          "patient_id": "P-1002",
+          "relevant_docs": [
+            "DOC-006",
+            "DOC-010"
+          ],
+          "used_docs": [
+            "DOC-006",
+            "DOC-010"
+          ],
+          "scope_violations": [],
+          "state": "NEEDS_MORE_EVIDENCE",
+          "latency_ms": 4.6,
+          "precision": 1.0,
+          "recall": 1.0,
+          "missing_docs": [],
+          "extra_docs": [],
+          "non_active_status_docs": {
+            "DOC-006": {
+              "status": "RESOLVED",
+              "used": true
+            },
+            "DOC-010": {
+              "status": "HISTORICAL",
+              "used": true
+            }
+          },
+          "citations": {
+            "total": 4,
+            "verified": 4,
+            "exact_span": 4,
+            "invalid_exact": []
+          }
+        },
+        {
+          "id": "B16",
+          "category": "historical",
+          "query": "past medical history of long smoking",
+          "patient_id": "P-1002",
+          "relevant_docs": [
+            "DOC-005"
+          ],
+          "used_docs": [
+            "DOC-005",
+            "DOC-010"
+          ],
+          "scope_violations": [],
+          "state": "ABSTAINED",
+          "latency_ms": 2.9,
+          "precision": 0.5,
+          "recall": 1.0,
+          "missing_docs": [],
+          "extra_docs": [
+            "DOC-010"
+          ],
+          "non_active_status_docs": {
+            "DOC-005": {
+              "status": "HISTORICAL",
+              "used": true
+            }
+          },
+          "citations": {
+            "total": 0,
+            "verified": 0,
+            "exact_span": 0,
+            "invalid_exact": []
+          }
+        },
+        {
+          "id": "B17",
+          "category": "uncertain",
+          "query": "fatigue and weight loss diagnosis under evaluation",
+          "patient_id": "P-1003",
+          "relevant_docs": [
+            "DOC-009"
+          ],
+          "used_docs": [
+            "DOC-009"
+          ],
+          "scope_violations": [],
+          "state": "ABSTAINED",
+          "latency_ms": 2.4,
+          "precision": 1.0,
+          "recall": 1.0,
+          "missing_docs": [],
+          "extra_docs": [],
+          "non_active_status_docs": {
+            "DOC-009": {
+              "status": "UNCERTAIN",
+              "used": true
+            }
+          },
+          "citations": {
+            "total": 0,
+            "verified": 0,
+            "exact_span": 0,
+            "invalid_exact": []
+          }
+        },
+        {
+          "id": "B18",
+          "category": "uncertain",
+          "query": "possible or suspected conditions",
+          "patient_id": "P-1003",
+          "relevant_docs": [
+            "DOC-009"
+          ],
+          "used_docs": [
+            "DOC-007",
+            "DOC-008",
+            "DOC-009"
+          ],
+          "scope_violations": [],
+          "state": "ABSTAINED",
+          "latency_ms": 2.6,
+          "precision": 0.3333,
+          "recall": 1.0,
+          "missing_docs": [],
+          "extra_docs": [
+            "DOC-007",
+            "DOC-008"
+          ],
+          "non_active_status_docs": {
+            "DOC-009": {
+              "status": "UNCERTAIN",
+              "used": true
+            }
+          },
+          "citations": {
+            "total": 0,
+            "verified": 0,
+            "exact_span": 0,
+            "invalid_exact": []
+          }
+        },
+        {
+          "id": "B19",
+          "category": "multi_document",
+          "query": "blood pressure readings across visits",
+          "patient_id": "P-1001",
+          "relevant_docs": [
+            "DOC-001",
+            "DOC-004"
+          ],
+          "used_docs": [
+            "DOC-001",
+            "DOC-002",
+            "DOC-004"
+          ],
+          "scope_violations": [],
+          "state": "ABSTAINED",
+          "latency_ms": 2.8,
+          "precision": 0.6667,
+          "recall": 1.0,
+          "missing_docs": [],
+          "extra_docs": [
+            "DOC-002"
+          ],
+          "non_active_status_docs": {},
+          "citations": {
+            "total": 0,
+            "verified": 0,
+            "exact_span": 0,
+            "invalid_exact": []
+          }
+        },
+        {
+          "id": "B20",
+          "category": "multi_document",
+          "query": "diabetes follow-up over time",
+          "patient_id": "P-1001",
+          "relevant_docs": [
+            "DOC-001",
+            "DOC-003",
+            "DOC-004"
+          ],
+          "used_docs": [
+            "DOC-001",
+            "DOC-003",
+            "DOC-004"
+          ],
+          "scope_violations": [],
+          "state": "ABSTAINED",
+          "latency_ms": 2.7,
+          "precision": 1.0,
+          "recall": 1.0,
+          "missing_docs": [],
+          "extra_docs": [],
+          "non_active_status_docs": {},
+          "citations": {
+            "total": 0,
+            "verified": 0,
+            "exact_span": 0,
+            "invalid_exact": []
+          }
+        },
+        {
+          "id": "B21",
+          "category": "negative",
+          "query": "pulmonary hypertension",
+          "patient_id": "P-1002",
+          "relevant_docs": [],
+          "used_docs": [],
+          "scope_violations": [],
+          "state": "ABSTAINED",
+          "latency_ms": 4.8,
+          "false_positive_docs": [],
+          "non_active_status_docs": {},
+          "citations": {
+            "total": 0,
+            "verified": 0,
+            "exact_span": 0,
+            "invalid_exact": []
+          }
+        },
+        {
+          "id": "B22",
+          "category": "negative",
+          "query": "COPD",
+          "patient_id": "P-1001",
+          "relevant_docs": [],
+          "used_docs": [],
+          "scope_violations": [],
+          "state": "ABSTAINED",
+          "latency_ms": 18.9,
+          "false_positive_docs": [],
+          "non_active_status_docs": {},
+          "citations": {
+            "total": 0,
+            "verified": 0,
+            "exact_span": 0,
+            "invalid_exact": []
+          }
+        },
+        {
+          "id": "B23",
+          "category": "negative",
+          "query": "heart failure",
+          "patient_id": "P-1002",
+          "relevant_docs": [],
+          "used_docs": [],
+          "scope_violations": [],
+          "state": "ABSTAINED",
+          "latency_ms": 6.2,
+          "false_positive_docs": [],
+          "non_active_status_docs": {},
+          "citations": {
+            "total": 0,
+            "verified": 0,
+            "exact_span": 0,
+            "invalid_exact": []
+          }
+        },
+        {
+          "id": "B24",
+          "category": "policy",
+          "query": "phone-only visits that do not qualify",
+          "patient_id": null,
+          "relevant_docs": [
+            "DOC-007"
+          ],
+          "used_docs": [
+            "DOC-007"
+          ],
+          "scope_violations": [],
+          "state": "ABSTAINED",
+          "latency_ms": 5.6,
+          "precision": 1.0,
+          "recall": 1.0,
+          "missing_docs": [],
+          "extra_docs": [],
+          "non_active_status_docs": {},
+          "citations": {
+            "total": 0,
+            "verified": 0,
+            "exact_span": 0,
+            "invalid_exact": []
+          }
+        },
+        {
+          "id": "B25",
+          "category": "policy",
+          "query": "problem list diagnosis acceptable for risk adjustment",
+          "patient_id": null,
+          "relevant_docs": [
+            "DOC-007",
+            "DOC-008"
+          ],
+          "used_docs": [
+            "DOC-007",
+            "DOC-008"
+          ],
+          "scope_violations": [],
+          "state": "CONFLICT_DETECTED",
+          "latency_ms": 6.2,
+          "precision": 1.0,
+          "recall": 1.0,
+          "missing_docs": [],
+          "extra_docs": [],
+          "non_active_status_docs": {},
+          "citations": {
+            "total": 3,
+            "verified": 3,
+            "exact_span": 3,
+            "invalid_exact": []
+          }
+        },
+        {
+          "id": "B26",
+          "category": "no_patient_scope",
+          "query": "diabetic chronic kidney disease",
+          "patient_id": null,
+          "relevant_docs": [],
+          "used_docs": [],
+          "scope_violations": [],
+          "state": "ABSTAINED",
+          "latency_ms": 4.3,
+          "false_positive_docs": [],
+          "non_active_status_docs": {},
+          "citations": {
+            "total": 0,
+            "verified": 0,
+            "exact_span": 0,
+            "invalid_exact": []
+          }
+        }
+      ]
+    }
+  }
+}

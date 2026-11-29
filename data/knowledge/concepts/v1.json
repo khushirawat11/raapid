@@ -1,0 +1,306 @@
+{
+  "registry_id": "mednexa-concepts",
+  "version": "1.0.0",
+  "_notice": "Synthetic prototype lexicon. Each concept's patterns are the single matching rule. Synonyms are documentation and are tested to be matched by at least one pattern. reviewed_by stays null until a clinical reviewer signs off.",
+  "concepts": [
+    {
+      "key": "diabetic_ckd",
+      "label": "Type 2 diabetes with diabetic chronic kidney disease",
+      "kind": "CONDITION",
+      "synonyms": [
+        "diabetic kidney disease",
+        "diabetic nephropathy",
+        "diabetic CKD"
+      ],
+      "patterns": [
+        "diabetic (?:chronic )?kidney",
+        "diabetic nephropathy",
+        "diabetic ckd",
+        "diabetes[^.;]{0,40}chronic kidney"
+      ],
+      "exclusion_notes": "Concept covers the combined condition; the CKD and diabetes elements are required separately.",
+      "required_elements": {
+        "diabetes": [
+          "diabet"
+        ],
+        "chronic_kidney_disease": [
+          "chronic kidney|\\bckd\\b"
+        ]
+      },
+      "subsumes": [
+        "type2_diabetes",
+        "ckd"
+      ],
+      "source_ref": "Synthetic lexicon v1 (MedNexa P2A); definitions authored for this prototype, not taken from a clinical terminology.",
+      "reviewed_by": null
+    },
+    {
+      "key": "type2_diabetes",
+      "label": "Type 2 diabetes mellitus",
+      "kind": "CONDITION",
+      "synonyms": [
+        "type 2 diabetes",
+        "T2DM",
+        "diabetes mellitus"
+      ],
+      "patterns": [
+        "type 2 diabetes",
+        "\\bt2dm\\b",
+        "diabetes mellitus"
+      ],
+      "exclusion_notes": "Subsumed by diabetic_ckd when both are mentioned.",
+      "required_elements": {
+        "diabetes": [
+          "diabet|t2dm"
+        ]
+      },
+      "subsumes": [],
+      "source_ref": "Synthetic lexicon v1 (MedNexa P2A); definitions authored for this prototype, not taken from a clinical terminology.",
+      "reviewed_by": null
+    },
+    {
+      "key": "ckd",
+      "label": "Chronic kidney disease",
+      "kind": "CONDITION",
+      "synonyms": [
+        "chronic kidney disease",
+        "CKD"
+      ],
+      "patterns": [
+        "chronic kidney disease",
+        "\\bckd\\b"
+      ],
+      "exclusion_notes": "Subsumed by diabetic_ckd when both are mentioned.",
+      "required_elements": {
+        "chronic_kidney_disease": [
+          "chronic kidney|\\bckd\\b"
+        ]
+      },
+      "subsumes": [],
+      "source_ref": "Synthetic lexicon v1 (MedNexa P2A); definitions authored for this prototype, not taken from a clinical terminology.",
+      "reviewed_by": null
+    },
+    {
+      "key": "heart_failure",
+      "label": "Heart failure",
+      "kind": "CONDITION",
+      "synonyms": [
+        "heart failure",
+        "CHF",
+        "HFrEF"
+      ],
+      "patterns": [
+        "heart failure",
+        "\\bchf\\b",
+        "\\bhfref\\b"
+      ],
+      "exclusion_notes": "",
+      "required_elements": {
+        "heart_failure": [
+          "heart failure|\\bchf\\b|\\bhfref\\b"
+        ]
+      },
+      "subsumes": [],
+      "source_ref": "Synthetic lexicon v1 (MedNexa P2A); definitions authored for this prototype, not taken from a clinical terminology.",
+      "reviewed_by": null
+    },
+    {
+      "key": "copd",
+      "label": "Chronic obstructive pulmonary disease",
+      "kind": "CONDITION",
+      "synonyms": [
+        "chronic obstructive pulmonary disease",
+        "COPD"
+      ],
+      "patterns": [
+        "chronic obstructive pulmonary",
+        "\\bcopd\\b"
+      ],
+      "exclusion_notes": "",
+      "required_elements": {
+        "copd": [
+          "chronic obstructive pulmonary|\\bcopd\\b"
+        ]
+      },
+      "subsumes": [],
+      "source_ref": "Synthetic lexicon v1 (MedNexa P2A); definitions authored for this prototype, not taken from a clinical terminology.",
+      "reviewed_by": null
+    },
+    {
+      "key": "depression",
+      "label": "Major depressive disorder",
+      "kind": "CONDITION",
+      "synonyms": [
+        "major depressive disorder",
+        "depression",
+        "MDD"
+      ],
+      "patterns": [
+        "major depressive",
+        "\\bdepression\\b",
+        "\\bmdd\\b"
+      ],
+      "exclusion_notes": "",
+      "required_elements": {
+        "depression": [
+          "depress|\\bmdd\\b"
+        ]
+      },
+      "subsumes": [],
+      "source_ref": "Synthetic lexicon v1 (MedNexa P2A); definitions authored for this prototype, not taken from a clinical terminology.",
+      "reviewed_by": null
+    },
+    {
+      "key": "hypertension",
+      "label": "Hypertension",
+      "kind": "CONDITION",
+      "synonyms": [
+        "hypertension",
+        "HTN"
+      ],
+      "patterns": [
+        "(?<!pulmonary )(?<!portal )\\bhypertension\\b",
+        "\\bhtn\\b"
+      ],
+      "exclusion_notes": "Pulmonary and portal hypertension are excluded by lookbehinds in the patterns.",
+      "required_elements": {
+        "hypertension": [
+          "hypertension|\\bhtn\\b"
+        ]
+      },
+      "subsumes": [],
+      "source_ref": "Synthetic lexicon v1 (MedNexa P2A); definitions authored for this prototype, not taken from a clinical terminology.",
+      "reviewed_by": null
+    },
+    {
+      "key": "pulmonary_hypertension",
+      "label": "Pulmonary hypertension",
+      "kind": "CONDITION",
+      "synonyms": [
+        "pulmonary hypertension",
+        "pulmonary arterial hypertension"
+      ],
+      "patterns": [
+        "pulmonary (?:arterial )?hypertension"
+      ],
+      "exclusion_notes": "",
+      "required_elements": {
+        "pulmonary_hypertension": [
+          "pulmonary (arterial )?hypertension"
+        ]
+      },
+      "subsumes": [],
+      "source_ref": "Synthetic lexicon v1 (MedNexa P2A); definitions authored for this prototype, not taken from a clinical terminology.",
+      "reviewed_by": null
+    },
+    {
+      "key": "acute_mi",
+      "label": "Acute myocardial infarction",
+      "kind": "CONDITION",
+      "synonyms": [
+        "myocardial infarction",
+        "STEMI",
+        "NSTEMI",
+        "heart attack"
+      ],
+      "patterns": [
+        "myocardial infarction",
+        "\\bstemi\\b",
+        "\\bnstemi\\b",
+        "heart attack"
+      ],
+      "exclusion_notes": "",
+      "required_elements": {
+        "acute_mi": [
+          "myocardial infarction|stemi|heart attack"
+        ]
+      },
+      "subsumes": [],
+      "source_ref": "Synthetic lexicon v1 (MedNexa P2A); definitions authored for this prototype, not taken from a clinical terminology.",
+      "reviewed_by": null
+    },
+    {
+      "key": "obesity",
+      "label": "Obesity",
+      "kind": "CONDITION",
+      "synonyms": [
+        "obesity",
+        "obese"
+      ],
+      "patterns": [
+        "\\bobesity\\b",
+        "\\bobese\\b"
+      ],
+      "exclusion_notes": "",
+      "required_elements": {
+        "obesity": [
+          "obesity|obese"
+        ]
+      },
+      "subsumes": [],
+      "source_ref": "Synthetic lexicon v1 (MedNexa P2A); definitions authored for this prototype, not taken from a clinical terminology.",
+      "reviewed_by": null
+    },
+    {
+      "key": "angioedema",
+      "label": "Angioedema",
+      "kind": "CONDITION",
+      "synonyms": [
+        "angioedema"
+      ],
+      "patterns": [
+        "angioedema"
+      ],
+      "exclusion_notes": "",
+      "required_elements": {
+        "angioedema": [
+          "angioedema"
+        ]
+      },
+      "subsumes": [],
+      "source_ref": "Synthetic lexicon v1 (MedNexa P2A); definitions authored for this prototype, not taken from a clinical terminology.",
+      "reviewed_by": null
+    },
+    {
+      "key": "lisinopril",
+      "label": "Lisinopril",
+      "kind": "MEDICATION",
+      "synonyms": [
+        "lisinopril"
+      ],
+      "patterns": [
+        "lisinopril"
+      ],
+      "exclusion_notes": "Medication reference only; no medication extraction in P2A.",
+      "required_elements": {
+        "lisinopril": [
+          "lisinopril"
+        ]
+      },
+      "subsumes": [],
+      "source_ref": "Synthetic lexicon v1 (MedNexa P2A); definitions authored for this prototype, not taken from a clinical terminology.",
+      "reviewed_by": null
+    },
+    {
+      "key": "problem_list_policy",
+      "label": "Problem-list-only documentation policy",
+      "kind": "POLICY",
+      "synonyms": [
+        "problem list",
+        "problem-list"
+      ],
+      "patterns": [
+        "problem[- ]list"
+      ],
+      "exclusion_notes": "Policy concept: applies to DOC-008 section 3 (problem-list-only documentation).",
+      "required_elements": {
+        "problem_list": [
+          "problem[- ]list"
+        ]
+      },
+      "subsumes": [],
+      "source_ref": "Synthetic lexicon v1 (MedNexa P2A); definitions authored for this prototype, not taken from a clinical terminology.",
+      "reviewed_by": null
+    }
+  ]
+}

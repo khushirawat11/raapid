@@ -1,0 +1,99 @@
+{
+  "note": "Deterministic rule-based reasoning on the synthetic corpus, mock LLM. Not model performance.",
+  "frozen_cases": {
+    "cases": [
+      {
+        "id": "R1",
+        "passed": true,
+        "failures": [],
+        "state": "CONFLICT_DETECTED",
+        "reasoning": [
+          {
+            "concept": "heart_failure",
+            "strength": "CONFLICTING",
+            "temporal": "CHANGED_OVER_TIME",
+            "contradicting": 4,
+            "next": "REVIEW_CONFLICT"
+          }
+        ]
+      },
+      {
+        "id": "R2",
+        "passed": true,
+        "failures": [],
+        "state": "READY_FOR_REVIEW",
+        "reasoning": [
+          {
+            "concept": "diabetic_ckd",
+            "strength": "SUPPORTED",
+            "temporal": "CURRENT_ACTIVE",
+            "contradicting": 0,
+            "next": "CHECK_SOURCE_BEFORE_DECISION"
+          }
+        ]
+      },
+      {
+        "id": "R3",
+        "passed": true,
+        "failures": [],
+        "state": "READY_FOR_REVIEW",
+        "reasoning": [
+          {
+            "concept": "copd",
+            "strength": "SUPPORTED",
+            "temporal": "CURRENT_ACTIVE",
+            "contradicting": 0,
+            "next": "CHECK_SOURCE_BEFORE_DECISION"
+          }
+        ]
+      },
+      {
+        "id": "R4",
+        "passed": true,
+        "failures": [],
+        "state": "READY_FOR_REVIEW",
+        "reasoning": [
+          {
+            "concept": "hypertension",
+            "strength": "SUPPORTED",
+            "temporal": "CURRENT_ACTIVE",
+            "contradicting": 0,
+            "next": "CHECK_SOURCE_BEFORE_DECISION"
+          }
+        ]
+      },
+      {
+        "id": "R5",
+        "passed": true,
+        "failures": [],
+        "state": "NEEDS_MORE_EVIDENCE",
+        "reasoning": [
+          {
+            "concept": "angioedema",
+            "strength": "PARTIAL",
+            "temporal": "NOT_CURRENT",
+            "contradicting": 0,
+            "next": "REVIEW_HISTORICAL_STATUS"
+          }
+        ]
+      },
+      {
+        "id": "R6",
+        "passed": true,
+        "failures": [],
+        "state": "ABSTAINED",
+        "reasoning": []
+      },
+      {
+        "id": "R7",
+        "passed": true,
+        "failures": [],
+        "state": "ABSTAINED",
+        "reasoning": []
+      }
+    ],
+    "passed": 7,
+    "total": 7,
+    "invariant_violations": []
+  }
+}

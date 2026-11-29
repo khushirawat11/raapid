@@ -1,0 +1,11 @@
+# Production/runtime dependencies (installed on Render). Dev/test tools: requirements-dev.txt
+fastapi>=0.110,<1.0
+uvicorn>=0.27,<1.0
+pydantic>=2.6,<3.0
+numpy>=1.26
+python-dotenv>=1.0
+httpx>=0.27
+fastembed>=0.9,<1.0         # neural embeddings via ONNX Runtime (no PyTorch)
+google-genai>=3.6,<4.0      # Google Gen AI SDK: real LLM provider (only used when LLM_PROVIDER=gemini)
+pypdf>=5.0,<7.0             # PDF text extraction for uploads (pure Python; only parses user-uploaded files)
+python-multipart>=0.0.9,<1.0  # multipart/form-data parsing for the upload endpoint

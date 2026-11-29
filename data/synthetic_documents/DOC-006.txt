@@ -1,0 +1,18 @@
+---
+doc_id: DOC-006
+doc_type: medication_note
+patient_id: P-1002
+date: 2025-07-21
+title: Medication reconciliation note - ACE inhibitor reaction
+encounter_type: office_visit
+provider_type: physician
+facility: Synthetic General Hospital
+---
+MEDICATION RECONCILIATION:
+Patient developed lip and tongue swelling consistent with angioedema after several weeks of therapy.
+
+MEDICATION CHANGES:
+Lisinopril was discontinued on 2025-07-20 because of angioedema. Amlodipine 5 mg daily was started. Patient was counselled to avoid ACE inhibitors.
+
+ASSESSMENT:
+Hypertension, now controlled on amlodipine. Angioedema, resolved after stopping lisinopril.

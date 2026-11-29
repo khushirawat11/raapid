@@ -1,0 +1,22 @@
+---
+doc_id: DOC-004
+doc_type: progress_note
+patient_id: P-1001
+date: 2025-09-10
+title: Primary care progress note - routine follow-up
+encounter_type: office_visit
+provider_type: nurse_practitioner
+facility: Synthetic General Hospital
+---
+SUBJECTIVE:
+Routine primary care follow-up. Patient feels well and walks daily without dyspnea or edema.
+
+OBJECTIVE:
+Weight stable. Blood pressure 126/78 mmHg. Lungs clear. No peripheral edema.
+
+ASSESSMENT:
+Heart failure: resolved, no longer an active problem; removed from the problem list today.
+Type 2 diabetes mellitus with diabetic chronic kidney disease, stable, HbA1c 7.4%.
+
+PLAN:
+Continue current diabetes therapy. Return in 3 months.

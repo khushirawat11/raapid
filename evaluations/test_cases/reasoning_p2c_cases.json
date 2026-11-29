@@ -1,0 +1,23 @@
+{
+  "_notice": "P2C structured-reasoning expectations on the synthetic corpus. Written and frozen BEFORE the reasoning module was implemented. Each entry names the properties a finding's reasoning must show. Labels are from reading the corpus, not from the output. A case may expect no finding.",
+  "cases": [
+    {"id": "R1", "query": "Is heart failure an active condition for this patient?", "patient_id": "P-1001",
+     "expect": {"concept": "heart_failure", "evidence_strength": "CONFLICTING", "temporal_status": "CHANGED_OVER_TIME",
+                "min_contradicting_statements": 2, "next_action": "REVIEW_CONFLICT", "suspected_or_unverified_supported": false}},
+    {"id": "R2", "query": "Does the patient have type 2 diabetes with diabetic chronic kidney disease? Suggest ICD-10 codes.", "patient_id": "P-1001",
+     "expect": {"concept": "diabetic_ckd", "evidence_strength": "SUPPORTED", "temporal_status": "CURRENT_ACTIVE",
+                "min_contradicting_statements": 0, "next_action": "CHECK_SOURCE_BEFORE_DECISION", "suspected_or_unverified_supported": false}},
+    {"id": "R3", "query": "Does the patient have chronic obstructive pulmonary disease?", "patient_id": "P-1002",
+     "expect": {"concept": "copd", "evidence_strength": "SUPPORTED", "temporal_status": "CURRENT_ACTIVE",
+                "min_contradicting_statements": 0, "next_action": "CHECK_SOURCE_BEFORE_DECISION", "suspected_or_unverified_supported": false}},
+    {"id": "R4", "query": "Does the patient have hypertension?", "patient_id": "P-1002",
+     "expect": {"concept": "hypertension", "evidence_strength": "SUPPORTED", "temporal_status": "CURRENT_ACTIVE",
+                "min_contradicting_statements": 0, "next_action": "CHECK_SOURCE_BEFORE_DECISION", "suspected_or_unverified_supported": false}},
+    {"id": "R5", "query": "Is angioedema active?", "patient_id": "P-1002",
+     "expect": {"concept": "angioedema", "no_supported_current_finding": true}},
+    {"id": "R6", "query": "Is myocardial infarction present?", "patient_id": "P-1003",
+     "expect": {"no_finding": true}},
+    {"id": "R7", "query": "Is COPD documented?", "patient_id": "P-1001",
+     "expect": {"no_finding": true}}
+  ]
+}

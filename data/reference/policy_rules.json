@@ -1,0 +1,14 @@
+{
+  "_notice": "Machine-readable form of the rules stated in DOC-007 (synthetic payer policy). Each rule carries the verbatim policy sentence it was derived from; a unit test asserts every quote exists in DOC-007 so code and document cannot drift apart silently.",
+  "policy_doc_id": "DOC-007",
+  "service_period": {"start": "2025-01-01", "end": "2025-12-31"},
+  "eligible_encounter_types": ["office_visit", "inpatient_stay", "telehealth_audio_video"],
+  "ineligible_encounter_types": ["telehealth_audio_only", "lab_only", "radiology_only"],
+  "acceptable_provider_types": ["physician", "nurse_practitioner", "physician_assistant"],
+  "unacceptable_provider_types": ["registered_nurse", "medical_assistant"],
+  "rules": {
+    "service_date": {"quote": "with a service date between 2025-01-01 and 2025-12-31"},
+    "encounter_type": {"quote": "must come from a face-to-face encounter or an audio-video telehealth encounter"},
+    "provider_type": {"quote": "Documentation must be authored by a physician, nurse practitioner or physician assistant."}
+  }
+}

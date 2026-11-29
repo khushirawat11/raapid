@@ -1,0 +1,42 @@
+# Render Blueprint for the MedNexa backend (FastAPI). The frontend is deployed separately on Vercel.
+# Secrets are NOT stored here: values marked `sync: false` are entered in the Render dashboard.
+services:
+  - type: web
+    name: clinsure-ai-api
+    runtime: python
+    plan: free                      # 512 MB RAM; measured peak RSS ~260 MB with the MiniLM ONNX embedder
+    region: oregon
+    rootDir: backend
+    buildCommand: pip install --upgrade pip && pip install -r requirements.txt && python -m app.warmup
+    startCommand: uvicorn app.main:app --host 0.0.0.0 --port $PORT --workers 1 --proxy-headers --forwarded-allow-ips='*'
+    healthCheckPath: /api/health
+    autoDeploy: false               # deploy only when explicitly triggered
+    envVars:
+      - key: PYTHON_VERSION
+        value: "3.12.8"
+      - key: APP_ENV
+        value: production
+      - key: LOG_LEVEL
+        value: INFO
+      - key: LLM_PROVIDER
+        value: mock                 # public demo stays on the deterministic mock; see docs/deployment_backend.md
+      - key: EMBEDDING_PROVIDER
+        value: fastembed
+      - key: EMBEDDING_MODEL
+        value: sentence-transformers/all-MiniLM-L6-v2
+      - key: EMBEDDING_CACHE_DIR
+        value: /opt/render/project/src/backend/.cache/fastembed   # filled at build time by app.warmup
+      - key: ENABLE_FAULT_INJECTION
+        value: "false"              # fault injection is a local demonstration feature; startup refuses it in production.
+      - key: RATE_LIMIT_ENABLED
+        value: "true"
+      - key: TRUST_PROXY
+        value: "true"               # Render terminates TLS and sets X-Forwarded-For
+      - key: DB_PATH
+        value: /tmp/clinsure.db     # EPHEMERAL on the free plan: cases/reviews reset on restart or redeploy
+      - key: ALLOWED_ORIGINS
+        sync: false                 # e.g. https://clinsure-ai.vercel.app  (exact https origin, no trailing slash)
+      - key: ALLOWED_ORIGIN_REGEX
+        sync: false                 # optional, for Vercel previews, e.g. ^https://clinsure-ai-[a-z0-9-]+-<your-vercel-team>\.vercel\.app$
+      - key: GEMINI_API_KEY
+        sync: false                 # leave EMPTY for the public demo (mock); live LLM is refused in production without auth

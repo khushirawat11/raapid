@@ -1,0 +1,22 @@
+---
+doc_id: DOC-001
+doc_type: progress_note
+patient_id: P-1001
+date: 2025-03-04
+title: Primary care progress note - diabetes follow-up
+encounter_type: office_visit
+provider_type: physician
+facility: Synthetic General Hospital
+---
+SUBJECTIVE:
+58-year-old synthetic patient returns for routine follow-up of diabetes. Reports increased thirst and occasional foamy urine. Denies chest pain.
+
+OBJECTIVE:
+Blood pressure 138/84 mmHg. HbA1c 8.2%. Serum creatinine 1.7 mg/dL with eGFR 42 mL/min/1.73m2. Urine albumin-to-creatinine ratio 310 mg/g.
+
+ASSESSMENT:
+1. Type 2 diabetes mellitus with diabetic chronic kidney disease, stage 3b, poorly controlled.
+2. Hypertension, controlled on current regimen.
+
+PLAN:
+Continue metformin at a reduced dose of 500 mg twice daily given renal function. Start an SGLT2 inhibitor. Repeat renal panel in 3 months.

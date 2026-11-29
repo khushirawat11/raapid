@@ -1,0 +1,28 @@
+{
+  "_notice": "P2C clinical-status HOLDOUT set (synthetic sentences). Written and frozen before any P2C rule change; never used to tune the rules. Gold statuses assigned from the clinical wording; ambiguous sentences excluded.",
+  "rows": [
+    {"concept": "heart_failure", "sentence": "Heart failure with reduced ejection fraction is ongoing and treated with carvedilol.", "gold": "ACTIVE"},
+    {"concept": "heart_failure", "sentence": "Heart failure was resolved following diuresis.", "gold": "RESOLVED"},
+    {"concept": "heart_failure", "sentence": "There is no evidence of heart failure on the latest echocardiogram.", "gold": "NEGATED"},
+    {"concept": "heart_failure", "sentence": "Patient had heart failure previously, treated in 2018.", "gold": "HISTORICAL"},
+    {"concept": "heart_failure", "sentence": "Heart failure is suspected but not yet confirmed.", "gold": "SUSPECTED"},
+    {"concept": "copd", "sentence": "Chronic obstructive pulmonary disease persists with daily inhaler use.", "gold": "ACTIVE"},
+    {"concept": "copd", "sentence": "COPD was diagnosed in 2010 and is in remission.", "gold": "RESOLVED"},
+    {"concept": "copd", "sentence": "Probable COPD pending spirometry.", "gold": "SUSPECTED"},
+    {"concept": "copd", "sentence": "Previous COPD exacerbation requiring admission in 2023.", "gold": "HISTORICAL"},
+    {"concept": "hypertension", "sentence": "Hypertension is controlled on amlodipine.", "gold": "ACTIVE"},
+    {"concept": "hypertension", "sentence": "Past history of hypertension, no longer on medication.", "gold": "HISTORICAL"},
+    {"concept": "hypertension", "sentence": "Hypertension resolved after weight loss.", "gold": "RESOLVED"},
+    {"concept": "lisinopril", "sentence": "Lisinopril was stopped in July because of a reaction.", "gold": "HISTORICAL"},
+    {"concept": "lisinopril", "sentence": "Lisinopril 10 mg once daily continued.", "gold": "ACTIVE"},
+    {"concept": "angioedema", "sentence": "No history of angioedema.", "gold": "NEGATED"},
+    {"concept": "angioedema", "sentence": "Angioedema is suspected from the lip swelling.", "gold": "SUSPECTED"},
+    {"concept": "acute_mi", "sentence": "A myocardial infarction was ruled out.", "gold": "NEGATED"},
+    {"concept": "acute_mi", "sentence": "Previous myocardial infarction, no further events.", "gold": "HISTORICAL"},
+    {"concept": "ckd", "sentence": "Chronic kidney disease, stage 3b, ongoing.", "gold": "ACTIVE"},
+    {"concept": "depression", "sentence": "Major depressive disorder, single episode, moderate.", "gold": "UNSPECIFIED"},
+    {"concept": "type2_diabetes", "sentence": "Type 2 diabetes mellitus is controlled with metformin.", "gold": "ACTIVE"},
+    {"concept": "copd", "sentence": "History of COPD; no current inhaler use.", "gold": "HISTORICAL"},
+    {"concept": "heart_failure", "sentence": "Heart failure in 2019, now resolved.", "gold": "RESOLVED"}
+  ]
+}

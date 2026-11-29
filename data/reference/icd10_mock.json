@@ -1,0 +1,30 @@
+{
+  "_notice": "Small hand-written lookup table for a software prototype. Descriptions are paraphrased and the file is NOT an authoritative ICD-10-CM source. A hit here is a lookup result, not validated clinical coding.",
+  "entries": [
+    {"code": "E11.22", "description": "Type 2 diabetes mellitus with diabetic chronic kidney disease", "synonyms": ["t2dm with ckd", "diabetic nephropathy"], "requires": [["diabet"], ["chronic kidney", "ckd"]], "excluded_if": []},
+    {"code": "E11.9", "description": "Type 2 diabetes mellitus without complications", "synonyms": ["t2dm"], "requires": [["type 2 diabetes", "t2dm"]], "excluded_if": ["kidney", "nephropathy", "retinopathy", "neuropathy", "ckd"]},
+    {"code": "E11.65", "description": "Type 2 diabetes mellitus with hyperglycemia", "synonyms": [], "requires": [["type 2 diabetes", "t2dm"], ["hyperglycemia"]], "excluded_if": []},
+    {"code": "N18.30", "description": "Chronic kidney disease, stage 3 unspecified", "synonyms": ["ckd stage 3"], "requires": [["chronic kidney", "ckd"], ["stage 3"]], "excluded_if": ["stage 3a", "stage 3b"]},
+    {"code": "N18.31", "description": "Chronic kidney disease, stage 3a", "synonyms": ["ckd stage 3a"], "requires": [["chronic kidney", "ckd"], ["stage 3a"]], "excluded_if": []},
+    {"code": "N18.32", "description": "Chronic kidney disease, stage 3b", "synonyms": ["ckd stage 3b"], "requires": [["chronic kidney", "ckd"], ["stage 3b"]], "excluded_if": []},
+    {"code": "N18.9", "description": "Chronic kidney disease, unspecified", "synonyms": ["ckd"], "requires": [["chronic kidney", "ckd"]], "excluded_if": ["stage 3", "stage 4", "stage 5"]},
+    {"code": "I50.9", "description": "Heart failure, unspecified", "synonyms": ["chf", "congestive heart failure"], "requires": [["heart failure", "chf"]], "excluded_if": ["systolic", "diastolic"]},
+    {"code": "I50.20", "description": "Unspecified systolic (congestive) heart failure", "synonyms": ["hfref"], "requires": [["heart failure", "chf"], ["systolic"]], "excluded_if": ["acute", "chronic"]},
+    {"code": "I50.22", "description": "Chronic systolic (congestive) heart failure", "synonyms": ["chronic hfref"], "requires": [["heart failure", "chf"], ["systolic"], ["chronic"]], "excluded_if": ["acute on chronic"]},
+    {"code": "I50.23", "description": "Acute on chronic systolic (congestive) heart failure", "synonyms": [], "requires": [["heart failure", "chf"], ["systolic"], ["acute on chronic"]], "excluded_if": []},
+    {"code": "I10", "description": "Essential (primary) hypertension", "synonyms": ["htn", "high blood pressure"], "requires": [["hypertension", "htn"]], "excluded_if": ["pulmonary", "secondary"]},
+    {"code": "J44.9", "description": "Chronic obstructive pulmonary disease, unspecified", "synonyms": ["copd"], "requires": [["chronic obstructive pulmonary", "copd"]], "excluded_if": ["exacerbation"]},
+    {"code": "J44.1", "description": "Chronic obstructive pulmonary disease with acute exacerbation", "synonyms": ["copd exacerbation"], "requires": [["chronic obstructive pulmonary", "copd"], ["exacerbation"]], "excluded_if": []},
+    {"code": "F32.1", "description": "Major depressive disorder, single episode, moderate", "synonyms": ["mdd moderate"], "requires": [["major depressive"], ["single episode"], ["moderate"]], "excluded_if": []},
+    {"code": "F32.9", "description": "Major depressive disorder, single episode, unspecified", "synonyms": ["mdd"], "requires": [["major depressive"]], "excluded_if": ["moderate", "severe", "mild"]},
+    {"code": "F32.A", "description": "Depression, unspecified", "synonyms": ["depression"], "requires": [["depress"]], "excluded_if": ["major depressive"]},
+    {"code": "I21.9", "description": "Acute myocardial infarction, unspecified", "synonyms": ["heart attack", "mi", "stemi", "nstemi"], "requires": [["myocardial infarction", "stemi", "nstemi"]], "excluded_if": []},
+    {"code": "I27.20", "description": "Pulmonary hypertension, unspecified", "synonyms": ["pah"], "requires": [["pulmonary hypertension", "pulmonary arterial hypertension"]], "excluded_if": []},
+    {"code": "E66.9", "description": "Obesity, unspecified", "synonyms": ["obese"], "requires": [["obesity", "obese"]], "excluded_if": ["morbid", "severe"]},
+    {"code": "E66.01", "description": "Morbid (severe) obesity due to excess calories", "synonyms": ["morbid obesity", "severe obesity"], "requires": [["morbid obesity", "severe obesity"]], "excluded_if": []},
+    {"code": "T78.3XXA", "description": "Angioneurotic edema, initial encounter", "synonyms": ["angioedema"], "requires": [["angioedema", "angioneurotic"]], "excluded_if": []},
+    {"code": "R53.83", "description": "Other fatigue", "synonyms": ["fatigue", "tiredness"], "requires": [["fatigue"]], "excluded_if": []},
+    {"code": "R63.4", "description": "Abnormal weight loss", "synonyms": ["weight loss"], "requires": [["weight loss"]], "excluded_if": []},
+    {"code": "R07.9", "description": "Chest pain, unspecified", "synonyms": ["chest discomfort"], "requires": [["chest pain", "chest discomfort"]], "excluded_if": []}
+  ]
+}

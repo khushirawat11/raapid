@@ -1,0 +1,68 @@
+{
+  "frontend": "http://localhost:5180",
+  "ran_at": "2026-11-29T05:21:05.465Z",
+  "passed": 10,
+  "total": 10,
+  "checks": [
+    {
+      "check": "frontend loads + mock/embedder badges",
+      "passed": true,
+      "detail": "overview rendered",
+      "ms": 1396
+    },
+    {
+      "check": "document explorer lists 10 documents",
+      "passed": true,
+      "detail": "11 doc labels",
+      "ms": 48
+    },
+    {
+      "check": "supported case + traceability drawer shows verbatim quote",
+      "passed": true,
+      "detail": "READY_FOR_REVIEW; quote visible",
+      "ms": 793
+    },
+    {
+      "check": "contradiction case shows conflict + timeline",
+      "passed": true,
+      "detail": "conflict + both sources shown",
+      "ms": 241
+    },
+    {
+      "check": "irrelevant query abstains with explanation",
+      "passed": true,
+      "detail": "abstained; LLM not called",
+      "ms": 91
+    },
+    {
+      "check": "evidence ledger shows source excerpts",
+      "passed": true,
+      "detail": "ledger rows present",
+      "ms": 30
+    },
+    {
+      "check": "evaluation center runs suite + retrieval comparison",
+      "passed": true,
+      "detail": "suite ran; comparison shown",
+      "ms": 2911
+    },
+    {
+      "check": "review queue loads",
+      "passed": true,
+      "detail": "queue page rendered",
+      "ms": 5
+    },
+    {
+      "check": "no browser console errors (functional flows)",
+      "passed": true,
+      "detail": "none",
+      "ms": 0
+    },
+    {
+      "check": "no secrets in shipped JS",
+      "passed": true,
+      "detail": "0 bundle(s) clean",
+      "ms": 26
+    }
+  ]
+}

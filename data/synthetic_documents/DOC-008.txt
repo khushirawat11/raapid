@@ -1,0 +1,19 @@
+---
+doc_id: DOC-008
+doc_type: coding_guideline
+patient_id:
+date: 2025-01-01
+title: Synthetic coding guideline CG-2025-A (excerpt)
+facility: Synthetic Coding Reference
+---
+SYNTHETIC CODING GUIDELINE CG-2025-A (EXCERPT):
+This excerpt is synthetic and was written for a software prototype. It is not an official coding guideline.
+
+SECTION 3 - DOCUMENTATION REQUIREMENTS:
+A diagnosis should be supported by evidence that the condition was monitored, evaluated, assessed or treated at the encounter. A diagnosis that appears only on a problem list, without such evidence, is not acceptable support for code assignment.
+
+SECTION 5 - UNCERTAIN DIAGNOSES:
+Diagnoses documented as possible, suspected or probable are not acceptable for outpatient code assignment.
+
+SECTION 6 - SPECIFICITY:
+Code to the highest level of specificity supported by the documentation. Do not assign a more specific code than the documentation supports.

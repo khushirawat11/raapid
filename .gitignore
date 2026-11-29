@@ -1,0 +1,69 @@
+# --- secrets / local config (never commit) ---
+.env
+.env.*
+!.env.example
+!frontend/.env.example
+*.pem
+*.key
+*.p12
+secrets/
+.claude/
+
+# --- python ---
+.venv/
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.mypy_cache/
+.coverage
+htmlcov/
+
+# --- local databases, backups and runtime data ---
+*.db
+*.db-journal
+*.db-wal
+*.db-shm
+*.sqlite
+*.sqlite3
+*.bak
+*.backup
+data/clinsure.db
+data/uploads/
+.cache/
+models_cache/
+
+# --- node / frontend ---
+node_modules/
+frontend/dist/
+.vercel/
+coverage/
+playwright-report/
+test-results/
+
+# --- os / editors / logs ---
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.log
+
+# --- demo and submission media (provided separately, not in the repository) ---
+docs/demo/
+docs/screenshots/
+*.mp4
+*.mov
+*.m4a
+*.mp3
+*.wav
+docs/**/*.pdf
+
+# --- internal working notes (not part of the repository) ---
+docs/interview_prep.md
+docs/progress_checklist.md
+docs/walkthrough_checklist.md
+docs/task1_note.md
+docs/task2_answers.md
+docs/demo_script.md
+
+# uploaded documents and their retry copies: never committed (see data/uploads/ above)

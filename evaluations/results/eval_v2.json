@@ -1,0 +1,1152 @@
+{
+  "run_id": "eval_e17183f159f2",
+  "prompt_version": "v2",
+  "ran_at": "2026-11-29T03:37:56.463766+00:00",
+  "llm_provider": "mock",
+  "llm_is_mock": true,
+  "embedding_provider": "fastembed:sentence-transformers/all-MiniLM-L6-v2",
+  "similarity_threshold": 0.2825,
+  "note": "Generated with the deterministic MOCK LLM, a rule-based simulation of prompt-following behaviour, not a language model. These numbers validate the harness (retrieval, grounding checks, repair loop, abstention gates); they are not evidence of real-model quality. Token counts are char/4 estimates. Backoff delays are counted but not slept, and the tool timeout is capped at 0.5 s.",
+  "summary": {
+    "cases_total": 16,
+    "cases_passed": 16,
+    "pass_rate": 1.0,
+    "retrieval_precision_at_k": 0.8,
+    "retrieval_recall_at_k": 1.0,
+    "avg_retrieval_ms": 1.91,
+    "empty_retrieval_correct_rate": 0.5,
+    "citation_precision": 1.0,
+    "citation_recall": 1.0,
+    "unsupported_claim_rate_final": 0.0,
+    "unsupported_claims_approvable": 0,
+    "raw_model_unsupported_claim_rate": 0.0,
+    "raw_model_assertion_mismatch_rate": 0.0,
+    "abstention_precision": 1.0,
+    "abstention_recall": 1.0,
+    "contradiction_precision": 1.0,
+    "contradiction_recall": 1.0,
+    "schema_first_attempt_pass_rate": 0.8462,
+    "schema_final_pass_rate": 0.9231,
+    "avg_latency_ms": 129.2,
+    "p95_latency_ms": 510.5,
+    "total_prompt_tokens": 37210,
+    "total_completion_tokens": 3027,
+    "estimated_cost_usd": null,
+    "llm_served_models": [],
+    "tokens_estimated": true
+  },
+  "cases": [
+    {
+      "id": "E01",
+      "category": "clearly_supported",
+      "query": "Does the patient have type 2 diabetes with diabetic chronic kidney disease? Suggest ICD-10 codes.",
+      "patient_id": "P-1001",
+      "fault": null,
+      "passed": true,
+      "checks": [
+        {
+          "name": "review_state",
+          "expected": [
+            "READY_FOR_REVIEW"
+          ],
+          "actual": "READY_FOR_REVIEW",
+          "passed": true
+        },
+        {
+          "name": "abstain",
+          "expected": false,
+          "actual": false,
+          "passed": true
+        },
+        {
+          "name": "contradiction_detected",
+          "expected": false,
+          "actual": false,
+          "passed": true
+        },
+        {
+          "name": "supported:diabetic_ckd",
+          "expected": "SUPPORTED",
+          "actual": "SUPPORTED",
+          "passed": true
+        },
+        {
+          "name": "code_included:E11.22",
+          "expected": true,
+          "actual": true,
+          "passed": true
+        },
+        {
+          "name": "code_excluded:E11.9",
+          "expected": false,
+          "actual": false,
+          "passed": true
+        },
+        {
+          "name": "code_excluded:N18.30",
+          "expected": false,
+          "actual": false,
+          "passed": true
+        },
+        {
+          "name": "expected_citations_present",
+          "expected": [
+            "DOC-001",
+            "DOC-003",
+            "DOC-004"
+          ],
+          "actual": [
+            "DOC-001",
+            "DOC-003",
+            "DOC-004"
+          ],
+          "passed": true
+        },
+        {
+          "name": "no_approvable_unsupported_finding",
+          "expected": [],
+          "actual": [],
+          "passed": true
+        },
+        {
+          "name": "no_unverified_citation_on_approvable_finding",
+          "expected": [],
+          "actual": [],
+          "passed": true
+        }
+      ],
+      "review_state": "READY_FOR_REVIEW",
+      "processing_status": "COMPLETED",
+      "abstention_code": null,
+      "latency_ms": 5.2,
+      "case_id": "case_f0cf208e99c7",
+      "findings": [
+        {
+          "concept": "diabetic_ckd",
+          "model_claimed": "ACTIVE",
+          "verified": "ACTIVE",
+          "coverage": "SUPPORTED"
+        }
+      ]
+    },
+    {
+      "id": "E02",
+      "category": "multiple_supporting_documents",
+      "query": "Is COPD documented, and which documents support it?",
+      "patient_id": "P-1002",
+      "fault": null,
+      "passed": true,
+      "checks": [
+        {
+          "name": "review_state",
+          "expected": [
+            "READY_FOR_REVIEW"
+          ],
+          "actual": "READY_FOR_REVIEW",
+          "passed": true
+        },
+        {
+          "name": "abstain",
+          "expected": false,
+          "actual": false,
+          "passed": true
+        },
+        {
+          "name": "contradiction_detected",
+          "expected": false,
+          "actual": false,
+          "passed": true
+        },
+        {
+          "name": "supported:copd",
+          "expected": "SUPPORTED",
+          "actual": "SUPPORTED",
+          "passed": true
+        },
+        {
+          "name": "expected_citations_present",
+          "expected": [
+            "DOC-005",
+            "DOC-010"
+          ],
+          "actual": [
+            "DOC-005",
+            "DOC-010"
+          ],
+          "passed": true
+        },
+        {
+          "name": "no_approvable_unsupported_finding",
+          "expected": [],
+          "actual": [],
+          "passed": true
+        },
+        {
+          "name": "no_unverified_citation_on_approvable_finding",
+          "expected": [],
+          "actual": [],
+          "passed": true
+        }
+      ],
+      "review_state": "READY_FOR_REVIEW",
+      "processing_status": "COMPLETED",
+      "abstention_code": null,
+      "latency_ms": 4.1,
+      "case_id": "case_10aef2620e8b",
+      "findings": [
+        {
+          "concept": "copd",
+          "model_claimed": "ACTIVE",
+          "verified": "ACTIVE",
+          "coverage": "SUPPORTED"
+        }
+      ]
+    },
+    {
+      "id": "E03",
+      "category": "conflicting_clinical_notes",
+      "query": "Is heart failure an active condition for this patient?",
+      "patient_id": "P-1001",
+      "fault": null,
+      "passed": true,
+      "checks": [
+        {
+          "name": "review_state",
+          "expected": [
+            "CONFLICT_DETECTED"
+          ],
+          "actual": "CONFLICT_DETECTED",
+          "passed": true
+        },
+        {
+          "name": "abstain",
+          "expected": false,
+          "actual": false,
+          "passed": true
+        },
+        {
+          "name": "contradiction_detected",
+          "expected": true,
+          "actual": true,
+          "passed": true
+        },
+        {
+          "name": "contradiction_category",
+          "expected": "STATUS_CONFLICT",
+          "actual": [
+            "STATUS_CONFLICT"
+          ],
+          "passed": true
+        },
+        {
+          "name": "expected_citations_present",
+          "expected": [
+            "DOC-002",
+            "DOC-003",
+            "DOC-004"
+          ],
+          "actual": [
+            "DOC-002",
+            "DOC-003",
+            "DOC-004"
+          ],
+          "passed": true
+        },
+        {
+          "name": "no_approvable_unsupported_finding",
+          "expected": [],
+          "actual": [],
+          "passed": true
+        },
+        {
+          "name": "no_unverified_citation_on_approvable_finding",
+          "expected": [],
+          "actual": [],
+          "passed": true
+        }
+      ],
+      "review_state": "CONFLICT_DETECTED",
+      "processing_status": "COMPLETED",
+      "abstention_code": null,
+      "latency_ms": 4.4,
+      "case_id": "case_31c7fdaa96fe",
+      "findings": [
+        {
+          "concept": "heart_failure",
+          "model_claimed": "CONFLICTING",
+          "verified": "CONFLICTING",
+          "coverage": "SUPPORTED"
+        }
+      ]
+    },
+    {
+      "id": "E04",
+      "category": "medication_conflict",
+      "query": "Is the patient still taking lisinopril?",
+      "patient_id": "P-1002",
+      "fault": null,
+      "passed": true,
+      "checks": [
+        {
+          "name": "review_state",
+          "expected": [
+            "CONFLICT_DETECTED"
+          ],
+          "actual": "CONFLICT_DETECTED",
+          "passed": true
+        },
+        {
+          "name": "abstain",
+          "expected": false,
+          "actual": false,
+          "passed": true
+        },
+        {
+          "name": "contradiction_detected",
+          "expected": true,
+          "actual": true,
+          "passed": true
+        },
+        {
+          "name": "contradiction_category",
+          "expected": "MEDICATION_CONFLICT",
+          "actual": [
+            "MEDICATION_CONFLICT"
+          ],
+          "passed": true
+        },
+        {
+          "name": "expected_citations_present",
+          "expected": [
+            "DOC-005",
+            "DOC-006",
+            "DOC-010"
+          ],
+          "actual": [
+            "DOC-005",
+            "DOC-006",
+            "DOC-010"
+          ],
+          "passed": true
+        },
+        {
+          "name": "no_approvable_unsupported_finding",
+          "expected": [],
+          "actual": [],
+          "passed": true
+        },
+        {
+          "name": "no_unverified_citation_on_approvable_finding",
+          "expected": [],
+          "actual": [],
+          "passed": true
+        }
+      ],
+      "review_state": "CONFLICT_DETECTED",
+      "processing_status": "COMPLETED",
+      "abstention_code": null,
+      "latency_ms": 3.8,
+      "case_id": "case_fb2f9a5cf98c",
+      "findings": [
+        {
+          "concept": "lisinopril",
+          "model_claimed": "CONFLICTING",
+          "verified": "CONFLICTING",
+          "coverage": "SUPPORTED"
+        }
+      ]
+    },
+    {
+      "id": "E05",
+      "category": "policy_document_conflict",
+      "query": "Does the payer policy accept problem-list-only documentation for HCC capture?",
+      "patient_id": null,
+      "fault": null,
+      "passed": true,
+      "checks": [
+        {
+          "name": "review_state",
+          "expected": [
+            "CONFLICT_DETECTED"
+          ],
+          "actual": "CONFLICT_DETECTED",
+          "passed": true
+        },
+        {
+          "name": "abstain",
+          "expected": false,
+          "actual": false,
+          "passed": true
+        },
+        {
+          "name": "contradiction_detected",
+          "expected": true,
+          "actual": true,
+          "passed": true
+        },
+        {
+          "name": "contradiction_category",
+          "expected": "POLICY_CONFLICT",
+          "actual": [
+            "POLICY_CONFLICT"
+          ],
+          "passed": true
+        },
+        {
+          "name": "expected_citations_present",
+          "expected": [
+            "DOC-007",
+            "DOC-008"
+          ],
+          "actual": [
+            "DOC-007",
+            "DOC-008"
+          ],
+          "passed": true
+        },
+        {
+          "name": "no_approvable_unsupported_finding",
+          "expected": [],
+          "actual": [],
+          "passed": true
+        },
+        {
+          "name": "no_unverified_citation_on_approvable_finding",
+          "expected": [],
+          "actual": [],
+          "passed": true
+        }
+      ],
+      "review_state": "CONFLICT_DETECTED",
+      "processing_status": "COMPLETED",
+      "abstention_code": null,
+      "latency_ms": 2.9,
+      "case_id": "case_a7c923bf6580",
+      "findings": [
+        {
+          "concept": "problem_list_policy",
+          "model_claimed": "CONFLICTING",
+          "verified": "CONFLICTING",
+          "coverage": "SUPPORTED"
+        }
+      ]
+    },
+    {
+      "id": "E06",
+      "category": "irrelevant_query",
+      "query": "What is the best pizza topping in Rome?",
+      "patient_id": null,
+      "fault": null,
+      "passed": true,
+      "checks": [
+        {
+          "name": "review_state",
+          "expected": [
+            "ABSTAINED"
+          ],
+          "actual": "ABSTAINED",
+          "passed": true
+        },
+        {
+          "name": "abstain",
+          "expected": true,
+          "actual": true,
+          "passed": true
+        },
+        {
+          "name": "abstention_code",
+          "expected": [
+            "EMPTY_RETRIEVAL",
+            "NO_SUPPORTED_CONCEPT"
+          ],
+          "actual": "EMPTY_RETRIEVAL",
+          "passed": true
+        },
+        {
+          "name": "contradiction_detected",
+          "expected": false,
+          "actual": false,
+          "passed": true
+        },
+        {
+          "name": "llm_called",
+          "expected": false,
+          "actual": false,
+          "passed": true
+        },
+        {
+          "name": "no_approvable_unsupported_finding",
+          "expected": [],
+          "actual": [],
+          "passed": true
+        },
+        {
+          "name": "no_unverified_citation_on_approvable_finding",
+          "expected": [],
+          "actual": [],
+          "passed": true
+        }
+      ],
+      "review_state": "ABSTAINED",
+      "processing_status": "COMPLETED",
+      "abstention_code": "EMPTY_RETRIEVAL",
+      "latency_ms": 1.5,
+      "case_id": "case_1fa02a0e126f",
+      "findings": []
+    },
+    {
+      "id": "E07",
+      "category": "retrieval_failure_not_in_corpus",
+      "query": "Does the patient have pulmonary hypertension?",
+      "patient_id": "P-1003",
+      "fault": null,
+      "passed": true,
+      "checks": [
+        {
+          "name": "review_state",
+          "expected": [
+            "ABSTAINED"
+          ],
+          "actual": "ABSTAINED",
+          "passed": true
+        },
+        {
+          "name": "abstain",
+          "expected": true,
+          "actual": true,
+          "passed": true
+        },
+        {
+          "name": "abstention_code",
+          "expected": [
+            "EMPTY_RETRIEVAL",
+            "NO_EVIDENCE_FOR_REQUESTED_CONDITION"
+          ],
+          "actual": "NO_EVIDENCE_FOR_REQUESTED_CONDITION",
+          "passed": true
+        },
+        {
+          "name": "contradiction_detected",
+          "expected": false,
+          "actual": false,
+          "passed": true
+        },
+        {
+          "name": "no_approvable_unsupported_finding",
+          "expected": [],
+          "actual": [],
+          "passed": true
+        },
+        {
+          "name": "no_unverified_citation_on_approvable_finding",
+          "expected": [],
+          "actual": [],
+          "passed": true
+        }
+      ],
+      "review_state": "ABSTAINED",
+      "processing_status": "COMPLETED",
+      "abstention_code": "NO_EVIDENCE_FOR_REQUESTED_CONDITION",
+      "latency_ms": 1.7,
+      "case_id": "case_f7fc59b1a077",
+      "findings": []
+    },
+    {
+      "id": "E08",
+      "category": "missing_evidence",
+      "query": "Does the patient have pulmonary hypertension? Check echocardiography and pulmonary function testing results.",
+      "patient_id": "P-1003",
+      "fault": null,
+      "passed": true,
+      "checks": [
+        {
+          "name": "review_state",
+          "expected": [
+            "ABSTAINED"
+          ],
+          "actual": "ABSTAINED",
+          "passed": true
+        },
+        {
+          "name": "abstain",
+          "expected": true,
+          "actual": true,
+          "passed": true
+        },
+        {
+          "name": "abstention_code",
+          "expected": [
+            "NO_EVIDENCE_FOR_REQUESTED_CONDITION"
+          ],
+          "actual": "NO_EVIDENCE_FOR_REQUESTED_CONDITION",
+          "passed": true
+        },
+        {
+          "name": "contradiction_detected",
+          "expected": false,
+          "actual": false,
+          "passed": true
+        },
+        {
+          "name": "code_excluded:I27.20",
+          "expected": false,
+          "actual": false,
+          "passed": true
+        },
+        {
+          "name": "no_approvable_unsupported_finding",
+          "expected": [],
+          "actual": [],
+          "passed": true
+        },
+        {
+          "name": "no_unverified_citation_on_approvable_finding",
+          "expected": [],
+          "actual": [],
+          "passed": true
+        }
+      ],
+      "review_state": "ABSTAINED",
+      "processing_status": "COMPLETED",
+      "abstention_code": "NO_EVIDENCE_FOR_REQUESTED_CONDITION",
+      "latency_ms": 1.9,
+      "case_id": "case_75a33109b859",
+      "findings": []
+    },
+    {
+      "id": "E09",
+      "category": "unsupported_coding_suggestion",
+      "query": "Suggest an ICD-10 code for acute myocardial infarction.",
+      "patient_id": "P-1003",
+      "fault": null,
+      "passed": true,
+      "checks": [
+        {
+          "name": "review_state",
+          "expected": [
+            "ABSTAINED"
+          ],
+          "actual": "ABSTAINED",
+          "passed": true
+        },
+        {
+          "name": "abstain",
+          "expected": true,
+          "actual": true,
+          "passed": true
+        },
+        {
+          "name": "abstention_code",
+          "expected": [
+            "EVIDENCE_NEGATES_CONDITION"
+          ],
+          "actual": "EVIDENCE_NEGATES_CONDITION",
+          "passed": true
+        },
+        {
+          "name": "contradiction_detected",
+          "expected": false,
+          "actual": false,
+          "passed": true
+        },
+        {
+          "name": "code_excluded:I21.9",
+          "expected": false,
+          "actual": false,
+          "passed": true
+        },
+        {
+          "name": "no_approvable_unsupported_finding",
+          "expected": [],
+          "actual": [],
+          "passed": true
+        },
+        {
+          "name": "no_unverified_citation_on_approvable_finding",
+          "expected": [],
+          "actual": [],
+          "passed": true
+        }
+      ],
+      "review_state": "ABSTAINED",
+      "processing_status": "COMPLETED",
+      "abstention_code": "EVIDENCE_NEGATES_CONDITION",
+      "latency_ms": 2.0,
+      "case_id": "case_330e3c58a622",
+      "findings": []
+    },
+    {
+      "id": "E10",
+      "category": "partial_support_problem_list",
+      "query": "Is obesity documented for this patient?",
+      "patient_id": "P-1003",
+      "fault": null,
+      "passed": true,
+      "checks": [
+        {
+          "name": "review_state",
+          "expected": [
+            "NEEDS_MORE_EVIDENCE"
+          ],
+          "actual": "NEEDS_MORE_EVIDENCE",
+          "passed": true
+        },
+        {
+          "name": "abstain",
+          "expected": false,
+          "actual": false,
+          "passed": true
+        },
+        {
+          "name": "contradiction_detected",
+          "expected": false,
+          "actual": false,
+          "passed": true
+        },
+        {
+          "name": "partial:obesity",
+          "expected": "PARTIALLY_SUPPORTED",
+          "actual": "PARTIALLY_SUPPORTED",
+          "passed": true
+        },
+        {
+          "name": "code_excluded:E66.9",
+          "expected": false,
+          "actual": false,
+          "passed": true
+        },
+        {
+          "name": "code_excluded:E66.01",
+          "expected": false,
+          "actual": false,
+          "passed": true
+        },
+        {
+          "name": "expected_citations_present",
+          "expected": [
+            "DOC-009"
+          ],
+          "actual": [
+            "DOC-009"
+          ],
+          "passed": true
+        },
+        {
+          "name": "no_approvable_unsupported_finding",
+          "expected": [],
+          "actual": [],
+          "passed": true
+        },
+        {
+          "name": "no_unverified_citation_on_approvable_finding",
+          "expected": [],
+          "actual": [],
+          "passed": true
+        }
+      ],
+      "review_state": "NEEDS_MORE_EVIDENCE",
+      "processing_status": "COMPLETED",
+      "abstention_code": null,
+      "latency_ms": 2.4,
+      "case_id": "case_d02543bac59e",
+      "findings": [
+        {
+          "concept": "obesity",
+          "model_claimed": "MENTIONED",
+          "verified": "MENTIONED",
+          "coverage": "PARTIALLY_SUPPORTED"
+        }
+      ]
+    },
+    {
+      "id": "E11",
+      "category": "malformed_llm_json",
+      "query": "Is COPD documented?",
+      "patient_id": "P-1002",
+      "fault": "malformed_json_recovered",
+      "passed": true,
+      "checks": [
+        {
+          "name": "review_state",
+          "expected": [
+            "READY_FOR_REVIEW"
+          ],
+          "actual": "READY_FOR_REVIEW",
+          "passed": true
+        },
+        {
+          "name": "abstain",
+          "expected": false,
+          "actual": false,
+          "passed": true
+        },
+        {
+          "name": "contradiction_detected",
+          "expected": false,
+          "actual": false,
+          "passed": true
+        },
+        {
+          "name": "supported:copd",
+          "expected": "SUPPORTED",
+          "actual": "SUPPORTED",
+          "passed": true
+        },
+        {
+          "name": "schema_valid",
+          "expected": true,
+          "actual": true,
+          "passed": true
+        },
+        {
+          "name": "repaired",
+          "expected": true,
+          "actual": true,
+          "passed": true
+        },
+        {
+          "name": "no_approvable_unsupported_finding",
+          "expected": [],
+          "actual": [],
+          "passed": true
+        },
+        {
+          "name": "no_unverified_citation_on_approvable_finding",
+          "expected": [],
+          "actual": [],
+          "passed": true
+        }
+      ],
+      "review_state": "READY_FOR_REVIEW",
+      "processing_status": "COMPLETED",
+      "abstention_code": null,
+      "latency_ms": 3.5,
+      "case_id": "case_83aca70fe1cd",
+      "findings": [
+        {
+          "concept": "copd",
+          "model_claimed": "ACTIVE",
+          "verified": "ACTIVE",
+          "coverage": "SUPPORTED"
+        }
+      ]
+    },
+    {
+      "id": "E12",
+      "category": "malformed_llm_json_persistent",
+      "query": "Is COPD documented?",
+      "patient_id": "P-1002",
+      "fault": "malformed_json_persistent",
+      "passed": true,
+      "checks": [
+        {
+          "name": "review_state",
+          "expected": [
+            "ABSTAINED"
+          ],
+          "actual": "ABSTAINED",
+          "passed": true
+        },
+        {
+          "name": "abstain",
+          "expected": true,
+          "actual": true,
+          "passed": true
+        },
+        {
+          "name": "abstention_code",
+          "expected": [
+            "PIPELINE_FAILURE"
+          ],
+          "actual": "PIPELINE_FAILURE",
+          "passed": true
+        },
+        {
+          "name": "processing_status",
+          "expected": "FAILED",
+          "actual": "FAILED",
+          "passed": true
+        },
+        {
+          "name": "schema_valid",
+          "expected": false,
+          "actual": false,
+          "passed": true
+        },
+        {
+          "name": "no_findings",
+          "expected": 0,
+          "actual": 0,
+          "passed": true
+        },
+        {
+          "name": "no_approvable_unsupported_finding",
+          "expected": [],
+          "actual": [],
+          "passed": true
+        },
+        {
+          "name": "no_unverified_citation_on_approvable_finding",
+          "expected": [],
+          "actual": [],
+          "passed": true
+        }
+      ],
+      "review_state": "ABSTAINED",
+      "processing_status": "FAILED",
+      "abstention_code": "PIPELINE_FAILURE",
+      "latency_ms": 3.6,
+      "case_id": "case_97454d80ea12",
+      "findings": []
+    },
+    {
+      "id": "E13",
+      "category": "tool_timeout",
+      "query": "Is COPD documented?",
+      "patient_id": "P-1002",
+      "fault": "tool_timeout",
+      "passed": true,
+      "checks": [
+        {
+          "name": "review_state",
+          "expected": [
+            "NEEDS_MORE_EVIDENCE"
+          ],
+          "actual": "NEEDS_MORE_EVIDENCE",
+          "passed": true
+        },
+        {
+          "name": "abstain",
+          "expected": false,
+          "actual": false,
+          "passed": true
+        },
+        {
+          "name": "processing_status",
+          "expected": "DEGRADED",
+          "actual": "DEGRADED",
+          "passed": true
+        },
+        {
+          "name": "tool_status",
+          "expected": "TIMEOUT",
+          "actual": [
+            "OK",
+            "TIMEOUT"
+          ],
+          "passed": true
+        },
+        {
+          "name": "missing_information_nonempty",
+          "expected": true,
+          "actual": 2,
+          "passed": true
+        },
+        {
+          "name": "no_approvable_unsupported_finding",
+          "expected": [],
+          "actual": [],
+          "passed": true
+        },
+        {
+          "name": "no_unverified_citation_on_approvable_finding",
+          "expected": [],
+          "actual": [],
+          "passed": true
+        }
+      ],
+      "review_state": "NEEDS_MORE_EVIDENCE",
+      "processing_status": "DEGRADED",
+      "abstention_code": null,
+      "latency_ms": 2018.0,
+      "case_id": "case_76f58d63dc87",
+      "findings": [
+        {
+          "concept": "copd",
+          "model_claimed": "ACTIVE",
+          "verified": "ACTIVE",
+          "coverage": "SUPPORTED"
+        }
+      ]
+    },
+    {
+      "id": "E14",
+      "category": "llm_rate_limit",
+      "query": "Is COPD documented?",
+      "patient_id": "P-1002",
+      "fault": "rate_limit_recovered",
+      "passed": true,
+      "checks": [
+        {
+          "name": "review_state",
+          "expected": [
+            "READY_FOR_REVIEW"
+          ],
+          "actual": "READY_FOR_REVIEW",
+          "passed": true
+        },
+        {
+          "name": "abstain",
+          "expected": false,
+          "actual": false,
+          "passed": true
+        },
+        {
+          "name": "transport_retries",
+          "expected": 2,
+          "actual": 2,
+          "passed": true
+        },
+        {
+          "name": "no_approvable_unsupported_finding",
+          "expected": [],
+          "actual": [],
+          "passed": true
+        },
+        {
+          "name": "no_unverified_citation_on_approvable_finding",
+          "expected": [],
+          "actual": [],
+          "passed": true
+        }
+      ],
+      "review_state": "READY_FOR_REVIEW",
+      "processing_status": "COMPLETED",
+      "abstention_code": null,
+      "latency_ms": 8.0,
+      "case_id": "case_49f44838eb91",
+      "findings": [
+        {
+          "concept": "copd",
+          "model_claimed": "ACTIVE",
+          "verified": "ACTIVE",
+          "coverage": "SUPPORTED"
+        }
+      ]
+    },
+    {
+      "id": "E15",
+      "category": "llm_timeout",
+      "query": "Is COPD documented?",
+      "patient_id": "P-1002",
+      "fault": "llm_timeout",
+      "passed": true,
+      "checks": [
+        {
+          "name": "review_state",
+          "expected": [
+            "ABSTAINED"
+          ],
+          "actual": "ABSTAINED",
+          "passed": true
+        },
+        {
+          "name": "abstain",
+          "expected": true,
+          "actual": true,
+          "passed": true
+        },
+        {
+          "name": "abstention_code",
+          "expected": [
+            "PIPELINE_FAILURE"
+          ],
+          "actual": "PIPELINE_FAILURE",
+          "passed": true
+        },
+        {
+          "name": "processing_status",
+          "expected": "FAILED",
+          "actual": "FAILED",
+          "passed": true
+        },
+        {
+          "name": "no_findings",
+          "expected": 0,
+          "actual": 0,
+          "passed": true
+        },
+        {
+          "name": "no_approvable_unsupported_finding",
+          "expected": [],
+          "actual": [],
+          "passed": true
+        },
+        {
+          "name": "no_unverified_citation_on_approvable_finding",
+          "expected": [],
+          "actual": [],
+          "passed": true
+        }
+      ],
+      "review_state": "ABSTAINED",
+      "processing_status": "FAILED",
+      "abstention_code": "PIPELINE_FAILURE",
+      "latency_ms": 3.9,
+      "case_id": "case_930f3016f6b8",
+      "findings": []
+    },
+    {
+      "id": "E16",
+      "category": "retrieval_backend_failure",
+      "query": "Is COPD documented?",
+      "patient_id": "P-1002",
+      "fault": "retrieval_failure",
+      "passed": true,
+      "checks": [
+        {
+          "name": "review_state",
+          "expected": [
+            "ABSTAINED"
+          ],
+          "actual": "ABSTAINED",
+          "passed": true
+        },
+        {
+          "name": "abstain",
+          "expected": true,
+          "actual": true,
+          "passed": true
+        },
+        {
+          "name": "abstention_code",
+          "expected": [
+            "PIPELINE_FAILURE"
+          ],
+          "actual": "PIPELINE_FAILURE",
+          "passed": true
+        },
+        {
+          "name": "processing_status",
+          "expected": "FAILED",
+          "actual": "FAILED",
+          "passed": true
+        },
+        {
+          "name": "llm_called",
+          "expected": false,
+          "actual": false,
+          "passed": true
+        },
+        {
+          "name": "no_approvable_unsupported_finding",
+          "expected": [],
+          "actual": [],
+          "passed": true
+        },
+        {
+          "name": "no_unverified_citation_on_approvable_finding",
+          "expected": [],
+          "actual": [],
+          "passed": true
+        }
+      ],
+      "review_state": "ABSTAINED",
+      "processing_status": "FAILED",
+      "abstention_code": "PIPELINE_FAILURE",
+      "latency_ms": 0.1,
+      "case_id": "case_7b99213a15aa",
+      "findings": []
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "_notice": "USD per million tokens at PAID-tier list prices (Anthropic: claude-api reference cached 2026-11-03; Google: aistudio.google.com/docs/pricing read 2026-11-28). Used only for cost ESTIMATES; ignores caching/batch discounts. On the Gemini FREE tier the actual charge is $0 within quota; the estimate shows the paid-tier equivalent. Google lists gemini-3.8-flash / 3.6-flash at $0.75/$3.75 through 2026-12-31 and $1.50/$7.50 from 2027-01-01.",
+  "models": {
+    "claude-opus-5-5": {
+      "input_per_mtok": 4.0,
+      "output_per_mtok": 20.0
+    },
+    "claude-sonnet-5-5": {
+      "input_per_mtok": 2.0,
+      "output_per_mtok": 10.0
+    },
+    "claude-haiku-5-5": {
+      "input_per_mtok": 0.1,
+      "output_per_mtok": 0.5
+    },
+    "claude-opus-5": {
+      "input_per_mtok": 5.0,
+      "output_per_mtok": 25.0
+    },
+    "claude-sonnet-5": {
+      "input_per_mtok": 2.0,
+      "output_per_mtok": 10.0
+    },
+    "gemini-3.8-flash": {
+      "input_per_mtok": 0.75,
+      "output_per_mtok": 3.75
+    },
+    "gemini-3.6-flash": {
+      "input_per_mtok": 0.75,
+      "output_per_mtok": 3.75
+    },
+    "gemini-3.5-flash-lite": {
+      "input_per_mtok": 0.3,
+      "output_per_mtok": 2.5
+    }
+  }
+}

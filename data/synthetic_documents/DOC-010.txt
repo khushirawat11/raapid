@@ -1,0 +1,28 @@
+---
+doc_id: DOC-010
+doc_type: discharge_summary
+patient_id: P-1002
+date: 2025-10-03
+title: Discharge summary - COPD exacerbation admission
+encounter_type: inpatient_stay
+provider_type: physician
+facility: Synthetic General Hospital
+---
+DISCHARGE SUMMARY:
+Admitted 2025-09-27 and discharged 2025-10-03 from Synthetic General Hospital.
+
+DISCHARGE DIAGNOSES:
+1. Acute exacerbation of chronic obstructive pulmonary disease.
+2. Hypertension, controlled on amlodipine.
+
+HISTORY OF PRESENT ILLNESS:
+Patient presented with three days of worsening breathlessness, increased sputum volume and a productive cough. Symptoms began after a respiratory tract infection. He reported using his rescue inhaler six times daily before arrival. No chest pain or fever was reported at presentation.
+
+HOSPITAL COURSE:
+Chest radiograph showed hyperinflation without focal consolidation. Arterial blood gas on admission showed mild respiratory acidosis which improved with non-invasive ventilation during the first 24 hours. Treated with nebulised bronchodilators, a five day course of oral prednisolone and a course of antibiotics. Oxygen was weaned to room air by day four. Pulmonology was consulted and recommended continuing long-acting inhaled therapy and pulmonary rehabilitation. Smoking cessation counselling was delivered by the inpatient team and nicotine replacement was offered.
+
+DISCHARGE MEDICATIONS:
+Tiotropium inhaled daily, prednisolone to complete the course, amlodipine 5 mg daily and sertraline 50 mg daily. Lisinopril remains discontinued because of previous angioedema.
+
+FOLLOW-UP:
+Primary care review within one week and pulmonology clinic in six weeks. Patient was advised to return if breathlessness worsens.

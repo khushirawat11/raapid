@@ -1,0 +1,99 @@
+{
+  "api": "http://127.0.0.1:8011",
+  "origin": "http://localhost:5173",
+  "ran_at": "2026-11-29T05:02:39.943835+00:00",
+  "passed": 13,
+  "total": 15,
+  "checks": [
+    {
+      "check": "1 health + readiness",
+      "passed": false,
+      "detail": "assertion failed: {'status': 'ready', 'documents': 59, 'chunks': 70, 'embedding_provider': 'fastembed:sentence-transformers/all-MiniLM-L6-v2', 'llm_provider': 'mock', 'llm_is_mock': True}",
+      "ms": 3
+    },
+    {
+      "check": "2 document explorer data",
+      "passed": false,
+      "detail": "assertion failed: ",
+      "ms": 2
+    },
+    {
+      "check": "3 semantic retrieval",
+      "passed": true,
+      "detail": "synonym query hit ['DOC-002', 'DOC-003', 'DOC-004'] with fastembed:sentence-transformers/all-MiniLM-L6-v2 (threshold 0.2825)",
+      "ms": 5
+    },
+    {
+      "check": "4 supported case + schema validation",
+      "passed": true,
+      "detail": "case case_8b79e78ddfb8 validated against CaseResult schema",
+      "ms": 34
+    },
+    {
+      "check": "5 evidence ledger quotes match source",
+      "passed": true,
+      "detail": "3 quotes match source offsets; ledger rows=69",
+      "ms": 67
+    },
+    {
+      "check": "6 contradiction detection",
+      "passed": true,
+      "detail": "STATUS_CONFLICT flagged, not resolved",
+      "ms": 9
+    },
+    {
+      "check": "7 abstention (irrelevant / empty retrieval)",
+      "passed": true,
+      "detail": "abstained with EMPTY_RETRIEVAL; LLM not called",
+      "ms": 5
+    },
+    {
+      "check": "8 abstention (missing evidence)",
+      "passed": true,
+      "detail": "abstained with NO_EVIDENCE_FOR_REQUESTED_CONDITION",
+      "ms": 7
+    },
+    {
+      "check": "9 ICD-10 + policy tools",
+      "passed": true,
+      "detail": "tools OK; codes ['E11.22', 'N18.32']",
+      "ms": 0
+    },
+    {
+      "check": "10 human review rules",
+      "passed": true,
+      "detail": "409 on empty approval; approval recorded",
+      "ms": 7
+    },
+    {
+      "check": "11 error handling",
+      "passed": true,
+      "detail": "422 + 404 structured with request ids",
+      "ms": 2
+    },
+    {
+      "check": "12 failure modes (invalid JSON, timeout, 429 backoff, tool timeout, retrieval failure)",
+      "passed": true,
+      "detail": "malformed_json_persistent->FAILED; malformed_json_recovered->COMPLETED; llm_timeout->FAILED; rate_limit_recovered->COMPLETED; tool_timeout->DEGRADED; retrieval_failure->FAILED",
+      "ms": 12770
+    },
+    {
+      "check": "13 patient isolation",
+      "passed": true,
+      "detail": "no cross-patient evidence or hits (3 evidence items checked)",
+      "ms": 30
+    },
+    {
+      "check": "14 CORS policy",
+      "passed": true,
+      "detail": "allowed http://localhost:5173; rejected https://evil.example",
+      "ms": 2
+    },
+    {
+      "check": "15 no exposed secrets",
+      "passed": true,
+      "detail": "no key-like values in /api/config or OpenAPI",
+      "ms": 13
+    }
+  ]
+}

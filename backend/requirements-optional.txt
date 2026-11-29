@@ -1,0 +1,4 @@
+# Optional, heavy: NOT part of the default dev or runtime install.
+# sentence-transformers pulls in PyTorch (a multi-hundred-MB download). Install only to use EMBEDDING_PROVIDER=sentence-transformers:
+#   .venv/bin/pip install -r backend/requirements-optional.txt
+sentence-transformers>=2.7

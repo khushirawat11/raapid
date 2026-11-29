@@ -1,0 +1,24 @@
+---
+doc_id: DOC-009
+doc_type: progress_note
+patient_id: P-1003
+date: 2025-08-15
+title: Primary care progress note - fatigue and chest discomfort
+encounter_type: office_visit
+provider_type: physician
+facility: Synthetic General Hospital
+---
+SUBJECTIVE:
+47-year-old synthetic patient reports fatigue for six weeks and an unintentional weight loss of about 4 kg. Presented earlier this week with chest discomfort, now resolved.
+
+OBJECTIVE:
+Blood pressure 118/74 mmHg. Heart rate 78. Serial troponin values were normal and the electrocardiogram showed no acute changes.
+
+ASSESSMENT:
+Chest pain, non-cardiac. Myocardial infarction ruled out by serial troponin testing. Fatigue and weight loss under evaluation; no diagnosis established.
+
+PROBLEM LIST:
+Obesity (BMI 34.2).
+
+PLAN:
+Thyroid panel and complete blood count ordered. Pulmonary function testing is not yet scheduled and echocardiography has not been performed.

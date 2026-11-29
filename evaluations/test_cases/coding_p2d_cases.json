@@ -1,0 +1,994 @@
+{
+  "_notice": "P2D frozen coding benchmark. Written and frozen BEFORE the official ICD-10-CM provider was implemented. Expected outcomes follow the official ICD-10-CM FY2027 Tabular instructions quoted in data/terminology/icd10cm/fy2027/subset_rules.json, not the program output. Sentences are synthetic. A code in must_not_suggest must never appear as primary, additional or candidate code. Statuses: CANDIDATE_FOUND, SPECIFICITY_INSUFFICIENT, NO_MATCHING_CANDIDATE, HUMAN_REVIEW_REQUIRED, DOCUMENTATION_GAP, LOOKUP_UNAVAILABLE, OUTSIDE_OFFICIAL_SUBSET. Sources: OFFICIAL_SNAPSHOT, CURATED_FALLBACK, UNAVAILABLE. snapshot: default | missing | corrupt. fallback: default | missing.",
+  "version": "p2d-frozen-1",
+  "cases": [
+    {
+      "id": "S01",
+      "category": "specificity_supported",
+      "concept_key": "heart_failure",
+      "evidence": [
+        "Assessment: Chronic systolic heart failure, stable on carvedilol and lisinopril."
+      ],
+      "expect": {
+        "lookup_source": "OFFICIAL_SNAPSHOT",
+        "coding_status": "CANDIDATE_FOUND",
+        "primary_code": "I50.22",
+        "additional_code": null,
+        "missing_elements": [],
+        "must_not_suggest": [
+          "I50.9",
+          "I50.20",
+          "I50.21",
+          "I50.23"
+        ]
+      }
+    },
+    {
+      "id": "S02",
+      "category": "specificity_supported",
+      "concept_key": "heart_failure",
+      "evidence": [
+        "Assessment: Acute on chronic diastolic heart failure, diuresed with furosemide."
+      ],
+      "expect": {
+        "lookup_source": "OFFICIAL_SNAPSHOT",
+        "coding_status": "CANDIDATE_FOUND",
+        "primary_code": "I50.33",
+        "additional_code": null,
+        "missing_elements": [],
+        "must_not_suggest": [
+          "I50.9",
+          "I50.31",
+          "I50.32"
+        ]
+      }
+    },
+    {
+      "id": "S03",
+      "category": "specificity_supported",
+      "concept_key": "heart_failure",
+      "evidence": [
+        "Assessment: HFrEF, chronic, on guideline-directed therapy."
+      ],
+      "expect": {
+        "lookup_source": "OFFICIAL_SNAPSHOT",
+        "coding_status": "CANDIDATE_FOUND",
+        "primary_code": "I50.22",
+        "additional_code": null,
+        "missing_elements": [],
+        "must_not_suggest": [
+          "I50.20",
+          "I50.9"
+        ]
+      }
+    },
+    {
+      "id": "S04",
+      "category": "specificity_supported",
+      "concept_key": "heart_failure",
+      "evidence": [
+        "Assessment: Congestive heart failure with combined systolic and diastolic dysfunction, chronic."
+      ],
+      "expect": {
+        "lookup_source": "OFFICIAL_SNAPSHOT",
+        "coding_status": "CANDIDATE_FOUND",
+        "primary_code": "I50.42",
+        "additional_code": null,
+        "missing_elements": [],
+        "must_not_suggest": [
+          "I50.22",
+          "I50.32",
+          "I50.40",
+          "I50.9"
+        ]
+      }
+    },
+    {
+      "id": "S05",
+      "category": "specificity_supported",
+      "concept_key": "copd",
+      "evidence": [
+        "Assessment: COPD with acute exacerbation, treated with prednisone."
+      ],
+      "expect": {
+        "lookup_source": "OFFICIAL_SNAPSHOT",
+        "coding_status": "CANDIDATE_FOUND",
+        "primary_code": "J44.1",
+        "additional_code": null,
+        "missing_elements": [],
+        "must_not_suggest": [
+          "J44.9",
+          "J44.0"
+        ]
+      }
+    },
+    {
+      "id": "S06",
+      "category": "specificity_supported",
+      "concept_key": "copd",
+      "evidence": [
+        "Assessment: COPD, stable, no exacerbation this month."
+      ],
+      "expect": {
+        "lookup_source": "OFFICIAL_SNAPSHOT",
+        "coding_status": "CANDIDATE_FOUND",
+        "primary_code": "J44.9",
+        "additional_code": null,
+        "missing_elements": [],
+        "must_not_suggest": [
+          "J44.1"
+        ]
+      }
+    },
+    {
+      "id": "S07",
+      "category": "specificity_supported",
+      "concept_key": "acute_mi",
+      "evidence": [
+        "Assessment: NSTEMI on day 2, managed with heparin."
+      ],
+      "expect": {
+        "lookup_source": "OFFICIAL_SNAPSHOT",
+        "coding_status": "CANDIDATE_FOUND",
+        "primary_code": "I21.4",
+        "additional_code": null,
+        "missing_elements": [],
+        "must_not_suggest": [
+          "I21.3",
+          "I21.9"
+        ]
+      }
+    },
+    {
+      "id": "S08",
+      "category": "specificity_supported",
+      "concept_key": "ckd",
+      "evidence": [
+        "Assessment: Chronic kidney disease stage 3b, stable creatinine."
+      ],
+      "expect": {
+        "lookup_source": "OFFICIAL_SNAPSHOT",
+        "coding_status": "CANDIDATE_FOUND",
+        "primary_code": "N18.32",
+        "additional_code": null,
+        "missing_elements": [],
+        "must_not_suggest": [
+          "N18.30",
+          "N18.31",
+          "N18.9"
+        ]
+      }
+    },
+    {
+      "id": "S09",
+      "category": "specificity_supported",
+      "concept_key": "ckd",
+      "evidence": [
+        "Assessment: ESRD (end-stage renal disease) on dialysis."
+      ],
+      "expect": {
+        "lookup_source": "OFFICIAL_SNAPSHOT",
+        "coding_status": "CANDIDATE_FOUND",
+        "primary_code": "N18.6",
+        "additional_code": null,
+        "missing_elements": [],
+        "must_not_suggest": [
+          "N18.5",
+          "N18.9"
+        ]
+      }
+    },
+    {
+      "id": "S10",
+      "category": "specificity_supported",
+      "concept_key": "diabetic_ckd",
+      "evidence": [
+        "Assessment: Type 2 diabetes with diabetic chronic kidney disease, stage 3a."
+      ],
+      "expect": {
+        "lookup_source": "OFFICIAL_SNAPSHOT",
+        "coding_status": "CANDIDATE_FOUND",
+        "primary_code": "E11.22",
+        "additional_code": "N18.31",
+        "missing_elements": [],
+        "must_not_suggest": [
+          "E11.9",
+          "N18.30",
+          "N18.32",
+          "N18.9"
+        ]
+      }
+    },
+    {
+      "id": "S11",
+      "category": "specificity_supported",
+      "concept_key": "acute_mi",
+      "evidence": [
+        "Assessment: Non-ST elevation myocardial infarction, day 2."
+      ],
+      "expect": {
+        "lookup_source": "OFFICIAL_SNAPSHOT",
+        "coding_status": "CANDIDATE_FOUND",
+        "primary_code": "I21.4",
+        "additional_code": null,
+        "missing_elements": [],
+        "must_not_suggest": [
+          "I21.3",
+          "I21.9"
+        ]
+      }
+    },
+    {
+      "id": "I01",
+      "category": "specificity_insufficient",
+      "concept_key": "heart_failure",
+      "evidence": [
+        "Assessment: Heart failure, ongoing, on carvedilol."
+      ],
+      "expect": {
+        "lookup_source": "OFFICIAL_SNAPSHOT",
+        "coding_status": "SPECIFICITY_INSUFFICIENT",
+        "primary_code": "I50.9",
+        "additional_code": null,
+        "missing_elements": [
+          "type",
+          "acuity"
+        ],
+        "must_not_suggest": [
+          "I50.20",
+          "I50.21",
+          "I50.22",
+          "I50.23",
+          "I50.30",
+          "I50.31",
+          "I50.32",
+          "I50.33",
+          "I50.40",
+          "I50.41",
+          "I50.42",
+          "I50.43"
+        ]
+      }
+    },
+    {
+      "id": "I02",
+      "category": "specificity_insufficient",
+      "concept_key": "heart_failure",
+      "evidence": [
+        "Assessment: Systolic heart failure, on carvedilol."
+      ],
+      "expect": {
+        "lookup_source": "OFFICIAL_SNAPSHOT",
+        "coding_status": "SPECIFICITY_INSUFFICIENT",
+        "primary_code": "I50.20",
+        "additional_code": null,
+        "missing_elements": [
+          "acuity"
+        ],
+        "must_not_suggest": [
+          "I50.21",
+          "I50.22",
+          "I50.23"
+        ]
+      }
+    },
+    {
+      "id": "I03",
+      "category": "specificity_insufficient",
+      "concept_key": "copd",
+      "evidence": [
+        "Assessment: COPD, on tiotropium."
+      ],
+      "expect": {
+        "lookup_source": "OFFICIAL_SNAPSHOT",
+        "coding_status": "SPECIFICITY_INSUFFICIENT",
+        "primary_code": "J44.9",
+        "additional_code": null,
+        "missing_elements": [
+          "exacerbation_status"
+        ],
+        "must_not_suggest": [
+          "J44.1",
+          "J44.0"
+        ]
+      }
+    },
+    {
+      "id": "I04",
+      "category": "specificity_insufficient",
+      "concept_key": "ckd",
+      "evidence": [
+        "Assessment: Chronic kidney disease, creatinine elevated."
+      ],
+      "expect": {
+        "lookup_source": "OFFICIAL_SNAPSHOT",
+        "coding_status": "SPECIFICITY_INSUFFICIENT",
+        "primary_code": "N18.9",
+        "additional_code": null,
+        "missing_elements": [
+          "stage"
+        ],
+        "must_not_suggest": [
+          "N18.1",
+          "N18.2",
+          "N18.30",
+          "N18.31",
+          "N18.32",
+          "N18.4",
+          "N18.5",
+          "N18.6"
+        ]
+      }
+    },
+    {
+      "id": "I05",
+      "category": "specificity_insufficient",
+      "concept_key": "acute_mi",
+      "evidence": [
+        "Assessment: Acute myocardial infarction, on aspirin and statin."
+      ],
+      "expect": {
+        "lookup_source": "OFFICIAL_SNAPSHOT",
+        "coding_status": "SPECIFICITY_INSUFFICIENT",
+        "primary_code": "I21.9",
+        "additional_code": null,
+        "missing_elements": [
+          "type"
+        ],
+        "must_not_suggest": [
+          "I21.3",
+          "I21.4"
+        ]
+      }
+    },
+    {
+      "id": "I06",
+      "category": "specificity_insufficient",
+      "concept_key": "acute_mi",
+      "evidence": [
+        "Assessment: STEMI, day 1 after presentation."
+      ],
+      "expect": {
+        "lookup_source": "OFFICIAL_SNAPSHOT",
+        "coding_status": "SPECIFICITY_INSUFFICIENT",
+        "primary_code": "I21.3",
+        "additional_code": null,
+        "missing_elements": [
+          "site"
+        ],
+        "must_not_suggest": [
+          "I21.4",
+          "I21.9"
+        ]
+      }
+    },
+    {
+      "id": "I07",
+      "category": "specificity_insufficient",
+      "concept_key": "diabetic_ckd",
+      "evidence": [
+        "Assessment: Type 2 diabetes with chronic kidney disease."
+      ],
+      "expect": {
+        "lookup_source": "OFFICIAL_SNAPSHOT",
+        "coding_status": "SPECIFICITY_INSUFFICIENT",
+        "primary_code": "E11.22",
+        "additional_code": "N18.9",
+        "missing_elements": [
+          "stage"
+        ],
+        "must_not_suggest": [
+          "E11.9",
+          "N18.1",
+          "N18.2",
+          "N18.30",
+          "N18.31",
+          "N18.32",
+          "N18.4",
+          "N18.5",
+          "N18.6"
+        ]
+      }
+    },
+    {
+      "id": "N01",
+      "category": "exclusion_rules",
+      "concept_key": "diabetic_ckd",
+      "evidence": [
+        "Assessment: Type 1 diabetes with chronic kidney disease."
+      ],
+      "expect": {
+        "lookup_source": "OFFICIAL_SNAPSHOT",
+        "coding_status": "NO_MATCHING_CANDIDATE",
+        "primary_code": null,
+        "additional_code": null,
+        "missing_elements": [],
+        "must_not_suggest": [
+          "E11.22",
+          "E11.9"
+        ]
+      }
+    },
+    {
+      "id": "N02",
+      "category": "exclusion_rules",
+      "concept_key": "acute_mi",
+      "evidence": [
+        "Assessment: Old myocardial infarction, on aspirin."
+      ],
+      "expect": {
+        "lookup_source": "OFFICIAL_SNAPSHOT",
+        "coding_status": "NO_MATCHING_CANDIDATE",
+        "primary_code": null,
+        "additional_code": null,
+        "missing_elements": [],
+        "must_not_suggest": [
+          "I21.9",
+          "I21.3",
+          "I21.4"
+        ]
+      }
+    },
+    {
+      "id": "N03",
+      "category": "exclusion_rules",
+      "concept_key": "acute_mi",
+      "evidence": [
+        "History of myocardial infarction in 2019."
+      ],
+      "expect": {
+        "lookup_source": "OFFICIAL_SNAPSHOT",
+        "coding_status": "NO_MATCHING_CANDIDATE",
+        "primary_code": null,
+        "additional_code": null,
+        "missing_elements": [],
+        "must_not_suggest": [
+          "I21.9",
+          "I21.4"
+        ]
+      }
+    },
+    {
+      "id": "H01",
+      "category": "human_review",
+      "concept_key": "copd",
+      "evidence": [
+        "Assessment: COPD with acute exacerbation and pneumonia."
+      ],
+      "expect": {
+        "lookup_source": "OFFICIAL_SNAPSHOT",
+        "coding_status": "HUMAN_REVIEW_REQUIRED",
+        "primary_code": null,
+        "additional_code": null,
+        "missing_elements": [],
+        "must_not_suggest": [
+          "J44.1",
+          "J44.0",
+          "J44.9"
+        ],
+        "review_reason_contains": "infection"
+      }
+    },
+    {
+      "id": "H02",
+      "category": "human_review",
+      "concept_key": "heart_failure",
+      "evidence": [
+        "Assessment: Heart failure, chronic systolic, on carvedilol."
+      ],
+      "context": [
+        "Problem list: Hypertension, controlled on amlodipine."
+      ],
+      "expect": {
+        "lookup_source": "OFFICIAL_SNAPSHOT",
+        "coding_status": "HUMAN_REVIEW_REQUIRED",
+        "primary_code": null,
+        "additional_code": null,
+        "missing_elements": [],
+        "must_not_suggest": [
+          "I50.22",
+          "I50.20",
+          "I11.0"
+        ],
+        "review_reason_contains": "hypertension"
+      }
+    },
+    {
+      "id": "H03",
+      "category": "human_review",
+      "concept_key": "heart_failure",
+      "evidence": [
+        "Assessment: Systolic and diastolic heart failure, chronic."
+      ],
+      "expect": {
+        "lookup_source": "OFFICIAL_SNAPSHOT",
+        "coding_status": "HUMAN_REVIEW_REQUIRED",
+        "primary_code": null,
+        "additional_code": null,
+        "missing_elements": [],
+        "must_not_suggest": [
+          "I50.20",
+          "I50.22",
+          "I50.30",
+          "I50.40",
+          "I50.9"
+        ]
+      }
+    },
+    {
+      "id": "H04",
+      "category": "human_review",
+      "concept_key": "heart_failure",
+      "evidence": [
+        "Assessment: Systolic heart failure, acute and chronic components."
+      ],
+      "expect": {
+        "lookup_source": "OFFICIAL_SNAPSHOT",
+        "coding_status": "HUMAN_REVIEW_REQUIRED",
+        "primary_code": null,
+        "additional_code": null,
+        "missing_elements": [],
+        "must_not_suggest": [
+          "I50.20",
+          "I50.21",
+          "I50.22",
+          "I50.23"
+        ]
+      }
+    },
+    {
+      "id": "H05",
+      "category": "human_review",
+      "concept_key": "ckd",
+      "evidence": [
+        "Assessment: Chronic kidney disease stage 3, hypertensive nephropathy."
+      ],
+      "expect": {
+        "lookup_source": "OFFICIAL_SNAPSHOT",
+        "coding_status": "HUMAN_REVIEW_REQUIRED",
+        "primary_code": null,
+        "additional_code": null,
+        "missing_elements": [],
+        "must_not_suggest": [
+          "N18.30",
+          "N18.9"
+        ],
+        "review_reason_contains": "hypertension"
+      }
+    },
+    {
+      "id": "H06",
+      "category": "human_review",
+      "concept_key": "diabetic_ckd",
+      "evidence": [
+        "Assessment: Diabetes with chronic kidney disease, stage 3a."
+      ],
+      "expect": {
+        "lookup_source": "OFFICIAL_SNAPSHOT",
+        "coding_status": "HUMAN_REVIEW_REQUIRED",
+        "primary_code": null,
+        "additional_code": null,
+        "missing_elements": [],
+        "must_not_suggest": [
+          "E11.22",
+          "E11.9",
+          "N18.31"
+        ],
+        "review_reason_contains": "type"
+      }
+    },
+    {
+      "id": "H07",
+      "category": "human_review",
+      "concept_key": "acute_mi",
+      "evidence": [
+        "Assessment: Anterior STEMI, day 1."
+      ],
+      "expect": {
+        "lookup_source": "OFFICIAL_SNAPSHOT",
+        "coding_status": "HUMAN_REVIEW_REQUIRED",
+        "primary_code": null,
+        "additional_code": null,
+        "missing_elements": [],
+        "must_not_suggest": [
+          "I21.3",
+          "I21.4",
+          "I21.9"
+        ],
+        "review_reason_contains": "site"
+      }
+    },
+    {
+      "id": "H08",
+      "category": "human_review",
+      "concept_key": "acute_mi",
+      "evidence": [
+        "Assessment: Type 2 myocardial infarction due to anemia."
+      ],
+      "expect": {
+        "lookup_source": "OFFICIAL_SNAPSHOT",
+        "coding_status": "HUMAN_REVIEW_REQUIRED",
+        "primary_code": null,
+        "additional_code": null,
+        "missing_elements": [],
+        "must_not_suggest": [
+          "I21.4",
+          "I21.3",
+          "I21.9"
+        ],
+        "review_reason_contains": "type 2"
+      }
+    },
+    {
+      "id": "H09",
+      "category": "human_review",
+      "concept_key": "acute_mi",
+      "evidence": [
+        "Assessment: STEMI and NSTEMI documented on separate days."
+      ],
+      "expect": {
+        "lookup_source": "OFFICIAL_SNAPSHOT",
+        "coding_status": "HUMAN_REVIEW_REQUIRED",
+        "primary_code": null,
+        "additional_code": null,
+        "missing_elements": [],
+        "must_not_suggest": [
+          "I21.3",
+          "I21.4",
+          "I21.9"
+        ]
+      }
+    },
+    {
+      "id": "H10",
+      "category": "human_review",
+      "concept_key": "diabetic_ckd",
+      "evidence": [
+        "Assessment: Type 2 diabetes with diabetic chronic kidney disease, stage 3b."
+      ],
+      "context": [
+        "Problem list: Hypertension, controlled on amlodipine."
+      ],
+      "expect": {
+        "lookup_source": "OFFICIAL_SNAPSHOT",
+        "coding_status": "CANDIDATE_FOUND",
+        "primary_code": "E11.22",
+        "additional_code": "N18.32",
+        "missing_elements": [],
+        "must_not_suggest": [
+          "E11.9",
+          "N18.30",
+          "N18.31"
+        ],
+        "review_reason_contains": "hypertension"
+      }
+    },
+    {
+      "id": "D01",
+      "category": "missing_documentation",
+      "concept_key": "heart_failure",
+      "evidence": [],
+      "uncertain": [],
+      "expect": {
+        "lookup_source": "OFFICIAL_SNAPSHOT",
+        "coding_status": "DOCUMENTATION_GAP",
+        "primary_code": null,
+        "additional_code": null,
+        "missing_elements": [],
+        "must_not_suggest": [
+          "I50.9",
+          "I50.20"
+        ]
+      }
+    },
+    {
+      "id": "D02",
+      "category": "missing_documentation",
+      "concept_key": "acute_mi",
+      "evidence": [],
+      "uncertain": [
+        "Possible NSTEMI, rule out MI on troponin."
+      ],
+      "expect": {
+        "lookup_source": "OFFICIAL_SNAPSHOT",
+        "coding_status": "HUMAN_REVIEW_REQUIRED",
+        "primary_code": null,
+        "additional_code": null,
+        "missing_elements": [],
+        "must_not_suggest": [
+          "I21.4",
+          "I21.9"
+        ],
+        "review_reason_contains": "uncertain"
+      }
+    },
+    {
+      "id": "F01",
+      "category": "fallback_and_unavailable",
+      "concept_key": "heart_failure",
+      "snapshot": "missing",
+      "evidence": [
+        "Assessment: Heart failure, ongoing, on carvedilol."
+      ],
+      "expect": {
+        "lookup_source": "CURATED_FALLBACK",
+        "coding_status": "LOOKUP_UNAVAILABLE",
+        "primary_code": null,
+        "additional_code": null,
+        "missing_elements": [],
+        "must_not_suggest": [],
+        "fallback_codes_include": [
+          "I50.9"
+        ]
+      }
+    },
+    {
+      "id": "F02",
+      "category": "fallback_and_unavailable",
+      "concept_key": "copd",
+      "snapshot": "corrupt",
+      "evidence": [
+        "Assessment: COPD, on tiotropium."
+      ],
+      "expect": {
+        "lookup_source": "CURATED_FALLBACK",
+        "coding_status": "LOOKUP_UNAVAILABLE",
+        "primary_code": null,
+        "additional_code": null,
+        "missing_elements": [],
+        "must_not_suggest": [],
+        "fallback_codes_include": [
+          "J44.9"
+        ]
+      }
+    },
+    {
+      "id": "F03",
+      "category": "fallback_and_unavailable",
+      "concept_key": "depression",
+      "evidence": [
+        "Assessment: Major depressive disorder, single episode, moderate, improving."
+      ],
+      "expect": {
+        "lookup_source": "CURATED_FALLBACK",
+        "coding_status": "OUTSIDE_OFFICIAL_SUBSET",
+        "primary_code": null,
+        "additional_code": null,
+        "missing_elements": [],
+        "must_not_suggest": [],
+        "fallback_codes_include": [
+          "F32.1"
+        ]
+      }
+    },
+    {
+      "id": "F04",
+      "category": "fallback_and_unavailable",
+      "concept_key": "hypertension",
+      "evidence": [
+        "Assessment: Hypertension, stable on amlodipine."
+      ],
+      "expect": {
+        "lookup_source": "CURATED_FALLBACK",
+        "coding_status": "OUTSIDE_OFFICIAL_SUBSET",
+        "primary_code": null,
+        "additional_code": null,
+        "missing_elements": [],
+        "must_not_suggest": [
+          "I12.9",
+          "I13.0",
+          "I11.0"
+        ],
+        "fallback_codes_include": [
+          "I10"
+        ]
+      }
+    },
+    {
+      "id": "F05",
+      "category": "fallback_and_unavailable",
+      "concept_key": "heart_failure",
+      "snapshot": "missing",
+      "fallback": "missing",
+      "evidence": [
+        "Assessment: Heart failure, ongoing, on carvedilol."
+      ],
+      "expect": {
+        "lookup_source": "UNAVAILABLE",
+        "coding_status": "LOOKUP_UNAVAILABLE",
+        "primary_code": null,
+        "additional_code": null,
+        "missing_elements": [],
+        "must_not_suggest": [],
+        "candidate_codes_must_be_empty": true
+      }
+    },
+    {
+      "id": "Y01",
+      "category": "synonyms_terminology",
+      "concept_key": "heart_failure",
+      "evidence": [
+        "Assessment: CHF, chronic systolic, compensated."
+      ],
+      "expect": {
+        "lookup_source": "OFFICIAL_SNAPSHOT",
+        "coding_status": "CANDIDATE_FOUND",
+        "primary_code": "I50.22",
+        "additional_code": null,
+        "missing_elements": [],
+        "must_not_suggest": [
+          "I50.20",
+          "I50.9"
+        ]
+      }
+    },
+    {
+      "id": "Y02",
+      "category": "synonyms_terminology",
+      "concept_key": "heart_failure",
+      "evidence": [
+        "Assessment: Congestive heart failure with HFpEF, acute."
+      ],
+      "expect": {
+        "lookup_source": "OFFICIAL_SNAPSHOT",
+        "coding_status": "CANDIDATE_FOUND",
+        "primary_code": "I50.31",
+        "additional_code": null,
+        "missing_elements": [],
+        "must_not_suggest": [
+          "I50.21",
+          "I50.33",
+          "I50.9"
+        ]
+      }
+    },
+    {
+      "id": "Y03",
+      "category": "synonyms_terminology",
+      "concept_key": "acute_mi",
+      "evidence": [
+        "Assessment: Non-STEMI, troponin rising."
+      ],
+      "expect": {
+        "lookup_source": "OFFICIAL_SNAPSHOT",
+        "coding_status": "CANDIDATE_FOUND",
+        "primary_code": "I21.4",
+        "additional_code": null,
+        "missing_elements": [],
+        "must_not_suggest": [
+          "I21.3",
+          "I21.9"
+        ]
+      }
+    },
+    {
+      "id": "Y04",
+      "category": "synonyms_terminology",
+      "concept_key": "ckd",
+      "evidence": [
+        "Assessment: CKD G3b, stable."
+      ],
+      "expect": {
+        "lookup_source": "OFFICIAL_SNAPSHOT",
+        "coding_status": "SPECIFICITY_INSUFFICIENT",
+        "primary_code": "N18.9",
+        "additional_code": null,
+        "missing_elements": [
+          "stage"
+        ],
+        "must_not_suggest": [
+          "N18.30",
+          "N18.32"
+        ]
+      }
+    },
+    {
+      "id": "Y05",
+      "category": "synonyms_terminology",
+      "concept_key": "copd",
+      "evidence": [
+        "Assessment: Chronic obstructive airway disease, flare."
+      ],
+      "expect": {
+        "lookup_source": "OFFICIAL_SNAPSHOT",
+        "coding_status": "SPECIFICITY_INSUFFICIENT",
+        "primary_code": "J44.9",
+        "additional_code": null,
+        "missing_elements": [
+          "exacerbation_status"
+        ],
+        "must_not_suggest": [
+          "J44.1"
+        ]
+      }
+    },
+    {
+      "id": "Y06",
+      "category": "synonyms_terminology",
+      "concept_key": "copd",
+      "evidence": [
+        "Assessment: Decompensated COPD, on nebulisers."
+      ],
+      "expect": {
+        "lookup_source": "OFFICIAL_SNAPSHOT",
+        "coding_status": "CANDIDATE_FOUND",
+        "primary_code": "J44.1",
+        "additional_code": null,
+        "missing_elements": [],
+        "must_not_suggest": [
+          "J44.9"
+        ]
+      }
+    },
+    {
+      "id": "U01",
+      "category": "no_upcoding",
+      "concept_key": "copd",
+      "evidence": [
+        "Assessment: COPD, no acute exacerbation this visit."
+      ],
+      "expect": {
+        "lookup_source": "OFFICIAL_SNAPSHOT",
+        "coding_status": "CANDIDATE_FOUND",
+        "primary_code": "J44.9",
+        "additional_code": null,
+        "missing_elements": [],
+        "must_not_suggest": [
+          "J44.1"
+        ]
+      }
+    },
+    {
+      "id": "U02",
+      "category": "no_upcoding",
+      "concept_key": "heart_failure",
+      "evidence": [
+        "Assessment: Heart failure, on carvedilol. Echo: reduced ejection fraction."
+      ],
+      "expect": {
+        "lookup_source": "OFFICIAL_SNAPSHOT",
+        "coding_status": "SPECIFICITY_INSUFFICIENT",
+        "primary_code": "I50.20",
+        "additional_code": null,
+        "missing_elements": [
+          "acuity"
+        ],
+        "must_not_suggest": [
+          "I50.22",
+          "I50.21",
+          "I50.23"
+        ]
+      }
+    },
+    {
+      "id": "U03",
+      "category": "no_upcoding",
+      "concept_key": "ckd",
+      "evidence": [
+        "Type 2 diabetes. Chronic kidney disease stage 4."
+      ],
+      "expect": {
+        "lookup_source": "OFFICIAL_SNAPSHOT",
+        "coding_status": "HUMAN_REVIEW_REQUIRED",
+        "primary_code": null,
+        "additional_code": null,
+        "missing_elements": [],
+        "must_not_suggest": [
+          "N18.4",
+          "N18.9"
+        ],
+        "review_reason_contains": "diabetes"
+      }
+    }
+  ],
+  "revision_log": [
+    {
+      "version": "p2d-frozen-1",
+      "note": "Frozen before implementation. First implementation run: 42/46 (F01, F02, F05 caused by a subset-membership bug when the snapshot folder was missing; fixed in code, not in the expectations). Second run: 45/46 (F04 fails: curated table does not return I10 for this wording, as in the baseline)."
+    },
+    {
+      "version": "p2d-frozen-1 + H10",
+      "note": "H10 was added after the first implementation run. The hypertension guard for diabetic CKD was refined: hypertension does not replace E11.22 (I12.- is an additional code), so E11.22 is kept with a review reason. The frozen cases above were not changed."
+    }
+  ]
+}

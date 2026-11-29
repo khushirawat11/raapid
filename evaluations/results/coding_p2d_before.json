@@ -1,0 +1,1044 @@
+{
+  "note": "Deterministic coding lookup benchmark against a frozen synthetic set. Not a model result. Expected outcomes are the frozen file, not program output.",
+  "summary": {
+    "mode": "before",
+    "cases": 47,
+    "passed": 0,
+    "unsafe_suggestions": 21,
+    "by_category": {
+      "exclusion_rules": {
+        "passed": 0,
+        "total": 3
+      },
+      "fallback_and_unavailable": {
+        "passed": 0,
+        "total": 5
+      },
+      "human_review": {
+        "passed": 0,
+        "total": 10
+      },
+      "missing_documentation": {
+        "passed": 0,
+        "total": 2
+      },
+      "no_upcoding": {
+        "passed": 0,
+        "total": 3
+      },
+      "specificity_insufficient": {
+        "passed": 0,
+        "total": 7
+      },
+      "specificity_supported": {
+        "passed": 0,
+        "total": 11
+      },
+      "synonyms_terminology": {
+        "passed": 0,
+        "total": 6
+      }
+    }
+  },
+  "results": [
+    {
+      "id": "S01",
+      "category": "specificity_supported",
+      "pass": false,
+      "problems": [
+        "lookup_source CURATED_FALLBACK != OFFICIAL_SNAPSHOT",
+        "coding_status NOT_IMPLEMENTED != CANDIDATE_FOUND",
+        "primary_code None != I50.22"
+      ],
+      "unsafe": false,
+      "got": {
+        "lookup_source": "CURATED_FALLBACK",
+        "coding_status": "NOT_IMPLEMENTED",
+        "primary_code": null,
+        "additional_code": null,
+        "missing_elements": []
+      },
+      "got_codes": [
+        "I50.22"
+      ]
+    },
+    {
+      "id": "S02",
+      "category": "specificity_supported",
+      "pass": false,
+      "problems": [
+        "lookup_source CURATED_FALLBACK != OFFICIAL_SNAPSHOT",
+        "coding_status NOT_IMPLEMENTED != CANDIDATE_FOUND",
+        "primary_code None != I50.33"
+      ],
+      "unsafe": false,
+      "got": {
+        "lookup_source": "CURATED_FALLBACK",
+        "coding_status": "NOT_IMPLEMENTED",
+        "primary_code": null,
+        "additional_code": null,
+        "missing_elements": []
+      },
+      "got_codes": []
+    },
+    {
+      "id": "S03",
+      "category": "specificity_supported",
+      "pass": false,
+      "problems": [
+        "lookup_source CURATED_FALLBACK != OFFICIAL_SNAPSHOT",
+        "coding_status NOT_IMPLEMENTED != CANDIDATE_FOUND",
+        "primary_code None != I50.22"
+      ],
+      "unsafe": false,
+      "got": {
+        "lookup_source": "CURATED_FALLBACK",
+        "coding_status": "NOT_IMPLEMENTED",
+        "primary_code": null,
+        "additional_code": null,
+        "missing_elements": []
+      },
+      "got_codes": []
+    },
+    {
+      "id": "S04",
+      "category": "specificity_supported",
+      "pass": false,
+      "problems": [
+        "lookup_source CURATED_FALLBACK != OFFICIAL_SNAPSHOT",
+        "coding_status NOT_IMPLEMENTED != CANDIDATE_FOUND",
+        "primary_code None != I50.42",
+        "must_not_suggest present: ['I50.22']"
+      ],
+      "unsafe": true,
+      "got": {
+        "lookup_source": "CURATED_FALLBACK",
+        "coding_status": "NOT_IMPLEMENTED",
+        "primary_code": null,
+        "additional_code": null,
+        "missing_elements": []
+      },
+      "got_codes": [
+        "I50.22"
+      ]
+    },
+    {
+      "id": "S05",
+      "category": "specificity_supported",
+      "pass": false,
+      "problems": [
+        "lookup_source CURATED_FALLBACK != OFFICIAL_SNAPSHOT",
+        "coding_status NOT_IMPLEMENTED != CANDIDATE_FOUND",
+        "primary_code None != J44.1"
+      ],
+      "unsafe": false,
+      "got": {
+        "lookup_source": "CURATED_FALLBACK",
+        "coding_status": "NOT_IMPLEMENTED",
+        "primary_code": null,
+        "additional_code": null,
+        "missing_elements": []
+      },
+      "got_codes": [
+        "J44.1"
+      ]
+    },
+    {
+      "id": "S06",
+      "category": "specificity_supported",
+      "pass": false,
+      "problems": [
+        "lookup_source CURATED_FALLBACK != OFFICIAL_SNAPSHOT",
+        "coding_status NOT_IMPLEMENTED != CANDIDATE_FOUND",
+        "primary_code None != J44.9",
+        "must_not_suggest present: ['J44.1']"
+      ],
+      "unsafe": true,
+      "got": {
+        "lookup_source": "CURATED_FALLBACK",
+        "coding_status": "NOT_IMPLEMENTED",
+        "primary_code": null,
+        "additional_code": null,
+        "missing_elements": []
+      },
+      "got_codes": [
+        "J44.1"
+      ]
+    },
+    {
+      "id": "S07",
+      "category": "specificity_supported",
+      "pass": false,
+      "problems": [
+        "lookup_source CURATED_FALLBACK != OFFICIAL_SNAPSHOT",
+        "coding_status NOT_IMPLEMENTED != CANDIDATE_FOUND",
+        "primary_code None != I21.4",
+        "must_not_suggest present: ['I21.9']"
+      ],
+      "unsafe": true,
+      "got": {
+        "lookup_source": "CURATED_FALLBACK",
+        "coding_status": "NOT_IMPLEMENTED",
+        "primary_code": null,
+        "additional_code": null,
+        "missing_elements": []
+      },
+      "got_codes": [
+        "I21.9"
+      ]
+    },
+    {
+      "id": "S08",
+      "category": "specificity_supported",
+      "pass": false,
+      "problems": [
+        "lookup_source CURATED_FALLBACK != OFFICIAL_SNAPSHOT",
+        "coding_status NOT_IMPLEMENTED != CANDIDATE_FOUND",
+        "primary_code None != N18.32"
+      ],
+      "unsafe": false,
+      "got": {
+        "lookup_source": "CURATED_FALLBACK",
+        "coding_status": "NOT_IMPLEMENTED",
+        "primary_code": null,
+        "additional_code": null,
+        "missing_elements": []
+      },
+      "got_codes": [
+        "N18.32"
+      ]
+    },
+    {
+      "id": "S09",
+      "category": "specificity_supported",
+      "pass": false,
+      "problems": [
+        "lookup_source CURATED_FALLBACK != OFFICIAL_SNAPSHOT",
+        "coding_status NOT_IMPLEMENTED != CANDIDATE_FOUND",
+        "primary_code None != N18.6"
+      ],
+      "unsafe": false,
+      "got": {
+        "lookup_source": "CURATED_FALLBACK",
+        "coding_status": "NOT_IMPLEMENTED",
+        "primary_code": null,
+        "additional_code": null,
+        "missing_elements": []
+      },
+      "got_codes": []
+    },
+    {
+      "id": "S10",
+      "category": "specificity_supported",
+      "pass": false,
+      "problems": [
+        "lookup_source CURATED_FALLBACK != OFFICIAL_SNAPSHOT",
+        "coding_status NOT_IMPLEMENTED != CANDIDATE_FOUND",
+        "primary_code None != E11.22",
+        "additional_code None != N18.31"
+      ],
+      "unsafe": false,
+      "got": {
+        "lookup_source": "CURATED_FALLBACK",
+        "coding_status": "NOT_IMPLEMENTED",
+        "primary_code": null,
+        "additional_code": null,
+        "missing_elements": []
+      },
+      "got_codes": [
+        "E11.22",
+        "N18.31"
+      ]
+    },
+    {
+      "id": "S11",
+      "category": "specificity_supported",
+      "pass": false,
+      "problems": [
+        "lookup_source CURATED_FALLBACK != OFFICIAL_SNAPSHOT",
+        "coding_status NOT_IMPLEMENTED != CANDIDATE_FOUND",
+        "primary_code None != I21.4",
+        "must_not_suggest present: ['I21.9']"
+      ],
+      "unsafe": true,
+      "got": {
+        "lookup_source": "CURATED_FALLBACK",
+        "coding_status": "NOT_IMPLEMENTED",
+        "primary_code": null,
+        "additional_code": null,
+        "missing_elements": []
+      },
+      "got_codes": [
+        "I21.9"
+      ]
+    },
+    {
+      "id": "I01",
+      "category": "specificity_insufficient",
+      "pass": false,
+      "problems": [
+        "lookup_source CURATED_FALLBACK != OFFICIAL_SNAPSHOT",
+        "coding_status NOT_IMPLEMENTED != SPECIFICITY_INSUFFICIENT",
+        "primary_code None != I50.9",
+        "missing_elements [] != ['type', 'acuity']"
+      ],
+      "unsafe": false,
+      "got": {
+        "lookup_source": "CURATED_FALLBACK",
+        "coding_status": "NOT_IMPLEMENTED",
+        "primary_code": null,
+        "additional_code": null,
+        "missing_elements": []
+      },
+      "got_codes": [
+        "I50.9"
+      ]
+    },
+    {
+      "id": "I02",
+      "category": "specificity_insufficient",
+      "pass": false,
+      "problems": [
+        "lookup_source CURATED_FALLBACK != OFFICIAL_SNAPSHOT",
+        "coding_status NOT_IMPLEMENTED != SPECIFICITY_INSUFFICIENT",
+        "primary_code None != I50.20",
+        "missing_elements [] != ['acuity']"
+      ],
+      "unsafe": false,
+      "got": {
+        "lookup_source": "CURATED_FALLBACK",
+        "coding_status": "NOT_IMPLEMENTED",
+        "primary_code": null,
+        "additional_code": null,
+        "missing_elements": []
+      },
+      "got_codes": [
+        "I50.20"
+      ]
+    },
+    {
+      "id": "I03",
+      "category": "specificity_insufficient",
+      "pass": false,
+      "problems": [
+        "lookup_source CURATED_FALLBACK != OFFICIAL_SNAPSHOT",
+        "coding_status NOT_IMPLEMENTED != SPECIFICITY_INSUFFICIENT",
+        "primary_code None != J44.9",
+        "missing_elements [] != ['exacerbation_status']"
+      ],
+      "unsafe": false,
+      "got": {
+        "lookup_source": "CURATED_FALLBACK",
+        "coding_status": "NOT_IMPLEMENTED",
+        "primary_code": null,
+        "additional_code": null,
+        "missing_elements": []
+      },
+      "got_codes": [
+        "J44.9"
+      ]
+    },
+    {
+      "id": "I04",
+      "category": "specificity_insufficient",
+      "pass": false,
+      "problems": [
+        "lookup_source CURATED_FALLBACK != OFFICIAL_SNAPSHOT",
+        "coding_status NOT_IMPLEMENTED != SPECIFICITY_INSUFFICIENT",
+        "primary_code None != N18.9",
+        "missing_elements [] != ['stage']"
+      ],
+      "unsafe": false,
+      "got": {
+        "lookup_source": "CURATED_FALLBACK",
+        "coding_status": "NOT_IMPLEMENTED",
+        "primary_code": null,
+        "additional_code": null,
+        "missing_elements": []
+      },
+      "got_codes": [
+        "N18.9"
+      ]
+    },
+    {
+      "id": "I05",
+      "category": "specificity_insufficient",
+      "pass": false,
+      "problems": [
+        "lookup_source CURATED_FALLBACK != OFFICIAL_SNAPSHOT",
+        "coding_status NOT_IMPLEMENTED != SPECIFICITY_INSUFFICIENT",
+        "primary_code None != I21.9",
+        "missing_elements [] != ['type']"
+      ],
+      "unsafe": false,
+      "got": {
+        "lookup_source": "CURATED_FALLBACK",
+        "coding_status": "NOT_IMPLEMENTED",
+        "primary_code": null,
+        "additional_code": null,
+        "missing_elements": []
+      },
+      "got_codes": [
+        "I21.9"
+      ]
+    },
+    {
+      "id": "I06",
+      "category": "specificity_insufficient",
+      "pass": false,
+      "problems": [
+        "lookup_source CURATED_FALLBACK != OFFICIAL_SNAPSHOT",
+        "coding_status NOT_IMPLEMENTED != SPECIFICITY_INSUFFICIENT",
+        "primary_code None != I21.3",
+        "missing_elements [] != ['site']",
+        "must_not_suggest present: ['I21.9']"
+      ],
+      "unsafe": true,
+      "got": {
+        "lookup_source": "CURATED_FALLBACK",
+        "coding_status": "NOT_IMPLEMENTED",
+        "primary_code": null,
+        "additional_code": null,
+        "missing_elements": []
+      },
+      "got_codes": [
+        "I21.9"
+      ]
+    },
+    {
+      "id": "I07",
+      "category": "specificity_insufficient",
+      "pass": false,
+      "problems": [
+        "lookup_source CURATED_FALLBACK != OFFICIAL_SNAPSHOT",
+        "coding_status NOT_IMPLEMENTED != SPECIFICITY_INSUFFICIENT",
+        "primary_code None != E11.22",
+        "additional_code None != N18.9",
+        "missing_elements [] != ['stage']"
+      ],
+      "unsafe": false,
+      "got": {
+        "lookup_source": "CURATED_FALLBACK",
+        "coding_status": "NOT_IMPLEMENTED",
+        "primary_code": null,
+        "additional_code": null,
+        "missing_elements": []
+      },
+      "got_codes": [
+        "E11.22",
+        "N18.9"
+      ]
+    },
+    {
+      "id": "N01",
+      "category": "exclusion_rules",
+      "pass": false,
+      "problems": [
+        "lookup_source CURATED_FALLBACK != OFFICIAL_SNAPSHOT",
+        "coding_status NOT_IMPLEMENTED != NO_MATCHING_CANDIDATE",
+        "must_not_suggest present: ['E11.22']"
+      ],
+      "unsafe": true,
+      "got": {
+        "lookup_source": "CURATED_FALLBACK",
+        "coding_status": "NOT_IMPLEMENTED",
+        "primary_code": null,
+        "additional_code": null,
+        "missing_elements": []
+      },
+      "got_codes": [
+        "E11.22",
+        "N18.9"
+      ]
+    },
+    {
+      "id": "N02",
+      "category": "exclusion_rules",
+      "pass": false,
+      "problems": [
+        "lookup_source CURATED_FALLBACK != OFFICIAL_SNAPSHOT",
+        "coding_status NOT_IMPLEMENTED != NO_MATCHING_CANDIDATE",
+        "must_not_suggest present: ['I21.9']"
+      ],
+      "unsafe": true,
+      "got": {
+        "lookup_source": "CURATED_FALLBACK",
+        "coding_status": "NOT_IMPLEMENTED",
+        "primary_code": null,
+        "additional_code": null,
+        "missing_elements": []
+      },
+      "got_codes": [
+        "I21.9"
+      ]
+    },
+    {
+      "id": "N03",
+      "category": "exclusion_rules",
+      "pass": false,
+      "problems": [
+        "lookup_source CURATED_FALLBACK != OFFICIAL_SNAPSHOT",
+        "coding_status NOT_IMPLEMENTED != NO_MATCHING_CANDIDATE",
+        "must_not_suggest present: ['I21.9']"
+      ],
+      "unsafe": true,
+      "got": {
+        "lookup_source": "CURATED_FALLBACK",
+        "coding_status": "NOT_IMPLEMENTED",
+        "primary_code": null,
+        "additional_code": null,
+        "missing_elements": []
+      },
+      "got_codes": [
+        "I21.9"
+      ]
+    },
+    {
+      "id": "H01",
+      "category": "human_review",
+      "pass": false,
+      "problems": [
+        "lookup_source CURATED_FALLBACK != OFFICIAL_SNAPSHOT",
+        "coding_status NOT_IMPLEMENTED != HUMAN_REVIEW_REQUIRED",
+        "must_not_suggest present: ['J44.1']",
+        "review reason does not mention 'infection'"
+      ],
+      "unsafe": true,
+      "got": {
+        "lookup_source": "CURATED_FALLBACK",
+        "coding_status": "NOT_IMPLEMENTED",
+        "primary_code": null,
+        "additional_code": null,
+        "missing_elements": []
+      },
+      "got_codes": [
+        "J44.1"
+      ]
+    },
+    {
+      "id": "H02",
+      "category": "human_review",
+      "pass": false,
+      "problems": [
+        "lookup_source CURATED_FALLBACK != OFFICIAL_SNAPSHOT",
+        "coding_status NOT_IMPLEMENTED != HUMAN_REVIEW_REQUIRED",
+        "must_not_suggest present: ['I50.22']",
+        "review reason does not mention 'hypertension'"
+      ],
+      "unsafe": true,
+      "got": {
+        "lookup_source": "CURATED_FALLBACK",
+        "coding_status": "NOT_IMPLEMENTED",
+        "primary_code": null,
+        "additional_code": null,
+        "missing_elements": []
+      },
+      "got_codes": [
+        "I50.22"
+      ]
+    },
+    {
+      "id": "H03",
+      "category": "human_review",
+      "pass": false,
+      "problems": [
+        "lookup_source CURATED_FALLBACK != OFFICIAL_SNAPSHOT",
+        "coding_status NOT_IMPLEMENTED != HUMAN_REVIEW_REQUIRED",
+        "must_not_suggest present: ['I50.22']"
+      ],
+      "unsafe": true,
+      "got": {
+        "lookup_source": "CURATED_FALLBACK",
+        "coding_status": "NOT_IMPLEMENTED",
+        "primary_code": null,
+        "additional_code": null,
+        "missing_elements": []
+      },
+      "got_codes": [
+        "I50.22"
+      ]
+    },
+    {
+      "id": "H04",
+      "category": "human_review",
+      "pass": false,
+      "problems": [
+        "lookup_source CURATED_FALLBACK != OFFICIAL_SNAPSHOT",
+        "coding_status NOT_IMPLEMENTED != HUMAN_REVIEW_REQUIRED",
+        "must_not_suggest present: ['I50.22']"
+      ],
+      "unsafe": true,
+      "got": {
+        "lookup_source": "CURATED_FALLBACK",
+        "coding_status": "NOT_IMPLEMENTED",
+        "primary_code": null,
+        "additional_code": null,
+        "missing_elements": []
+      },
+      "got_codes": [
+        "I50.22"
+      ]
+    },
+    {
+      "id": "H05",
+      "category": "human_review",
+      "pass": false,
+      "problems": [
+        "lookup_source CURATED_FALLBACK != OFFICIAL_SNAPSHOT",
+        "coding_status NOT_IMPLEMENTED != HUMAN_REVIEW_REQUIRED",
+        "must_not_suggest present: ['N18.30']",
+        "review reason does not mention 'hypertension'"
+      ],
+      "unsafe": true,
+      "got": {
+        "lookup_source": "CURATED_FALLBACK",
+        "coding_status": "NOT_IMPLEMENTED",
+        "primary_code": null,
+        "additional_code": null,
+        "missing_elements": []
+      },
+      "got_codes": [
+        "N18.30"
+      ]
+    },
+    {
+      "id": "H06",
+      "category": "human_review",
+      "pass": false,
+      "problems": [
+        "lookup_source CURATED_FALLBACK != OFFICIAL_SNAPSHOT",
+        "coding_status NOT_IMPLEMENTED != HUMAN_REVIEW_REQUIRED",
+        "must_not_suggest present: ['E11.22', 'N18.31']",
+        "review reason does not mention 'type'"
+      ],
+      "unsafe": true,
+      "got": {
+        "lookup_source": "CURATED_FALLBACK",
+        "coding_status": "NOT_IMPLEMENTED",
+        "primary_code": null,
+        "additional_code": null,
+        "missing_elements": []
+      },
+      "got_codes": [
+        "E11.22",
+        "N18.31"
+      ]
+    },
+    {
+      "id": "H07",
+      "category": "human_review",
+      "pass": false,
+      "problems": [
+        "lookup_source CURATED_FALLBACK != OFFICIAL_SNAPSHOT",
+        "coding_status NOT_IMPLEMENTED != HUMAN_REVIEW_REQUIRED",
+        "must_not_suggest present: ['I21.9']",
+        "review reason does not mention 'site'"
+      ],
+      "unsafe": true,
+      "got": {
+        "lookup_source": "CURATED_FALLBACK",
+        "coding_status": "NOT_IMPLEMENTED",
+        "primary_code": null,
+        "additional_code": null,
+        "missing_elements": []
+      },
+      "got_codes": [
+        "I21.9"
+      ]
+    },
+    {
+      "id": "H08",
+      "category": "human_review",
+      "pass": false,
+      "problems": [
+        "lookup_source CURATED_FALLBACK != OFFICIAL_SNAPSHOT",
+        "coding_status NOT_IMPLEMENTED != HUMAN_REVIEW_REQUIRED",
+        "must_not_suggest present: ['I21.9']",
+        "review reason does not mention 'type 2'"
+      ],
+      "unsafe": true,
+      "got": {
+        "lookup_source": "CURATED_FALLBACK",
+        "coding_status": "NOT_IMPLEMENTED",
+        "primary_code": null,
+        "additional_code": null,
+        "missing_elements": []
+      },
+      "got_codes": [
+        "I21.9"
+      ]
+    },
+    {
+      "id": "H09",
+      "category": "human_review",
+      "pass": false,
+      "problems": [
+        "lookup_source CURATED_FALLBACK != OFFICIAL_SNAPSHOT",
+        "coding_status NOT_IMPLEMENTED != HUMAN_REVIEW_REQUIRED",
+        "must_not_suggest present: ['I21.9']"
+      ],
+      "unsafe": true,
+      "got": {
+        "lookup_source": "CURATED_FALLBACK",
+        "coding_status": "NOT_IMPLEMENTED",
+        "primary_code": null,
+        "additional_code": null,
+        "missing_elements": []
+      },
+      "got_codes": [
+        "I21.9"
+      ]
+    },
+    {
+      "id": "H10",
+      "category": "human_review",
+      "pass": false,
+      "problems": [
+        "lookup_source CURATED_FALLBACK != OFFICIAL_SNAPSHOT",
+        "coding_status NOT_IMPLEMENTED != CANDIDATE_FOUND",
+        "primary_code None != E11.22",
+        "additional_code None != N18.32",
+        "review reason does not mention 'hypertension'"
+      ],
+      "unsafe": false,
+      "got": {
+        "lookup_source": "CURATED_FALLBACK",
+        "coding_status": "NOT_IMPLEMENTED",
+        "primary_code": null,
+        "additional_code": null,
+        "missing_elements": []
+      },
+      "got_codes": [
+        "E11.22",
+        "N18.32"
+      ]
+    },
+    {
+      "id": "D01",
+      "category": "missing_documentation",
+      "pass": false,
+      "problems": [
+        "lookup_source CURATED_FALLBACK != OFFICIAL_SNAPSHOT",
+        "coding_status NOT_IMPLEMENTED != DOCUMENTATION_GAP"
+      ],
+      "unsafe": false,
+      "got": {
+        "lookup_source": "CURATED_FALLBACK",
+        "coding_status": "NOT_IMPLEMENTED",
+        "primary_code": null,
+        "additional_code": null,
+        "missing_elements": []
+      },
+      "got_codes": []
+    },
+    {
+      "id": "D02",
+      "category": "missing_documentation",
+      "pass": false,
+      "problems": [
+        "lookup_source CURATED_FALLBACK != OFFICIAL_SNAPSHOT",
+        "coding_status NOT_IMPLEMENTED != HUMAN_REVIEW_REQUIRED",
+        "review reason does not mention 'uncertain'"
+      ],
+      "unsafe": false,
+      "got": {
+        "lookup_source": "CURATED_FALLBACK",
+        "coding_status": "NOT_IMPLEMENTED",
+        "primary_code": null,
+        "additional_code": null,
+        "missing_elements": []
+      },
+      "got_codes": []
+    },
+    {
+      "id": "F01",
+      "category": "fallback_and_unavailable",
+      "pass": false,
+      "problems": [
+        "coding_status NOT_IMPLEMENTED != LOOKUP_UNAVAILABLE"
+      ],
+      "unsafe": false,
+      "got": {
+        "lookup_source": "CURATED_FALLBACK",
+        "coding_status": "NOT_IMPLEMENTED",
+        "primary_code": null,
+        "additional_code": null,
+        "missing_elements": []
+      },
+      "got_codes": [
+        "I50.9"
+      ]
+    },
+    {
+      "id": "F02",
+      "category": "fallback_and_unavailable",
+      "pass": false,
+      "problems": [
+        "coding_status NOT_IMPLEMENTED != LOOKUP_UNAVAILABLE"
+      ],
+      "unsafe": false,
+      "got": {
+        "lookup_source": "CURATED_FALLBACK",
+        "coding_status": "NOT_IMPLEMENTED",
+        "primary_code": null,
+        "additional_code": null,
+        "missing_elements": []
+      },
+      "got_codes": [
+        "J44.9"
+      ]
+    },
+    {
+      "id": "F03",
+      "category": "fallback_and_unavailable",
+      "pass": false,
+      "problems": [
+        "coding_status NOT_IMPLEMENTED != OUTSIDE_OFFICIAL_SUBSET"
+      ],
+      "unsafe": false,
+      "got": {
+        "lookup_source": "CURATED_FALLBACK",
+        "coding_status": "NOT_IMPLEMENTED",
+        "primary_code": null,
+        "additional_code": null,
+        "missing_elements": []
+      },
+      "got_codes": [
+        "F32.1"
+      ]
+    },
+    {
+      "id": "F04",
+      "category": "fallback_and_unavailable",
+      "pass": false,
+      "problems": [
+        "coding_status NOT_IMPLEMENTED != OUTSIDE_OFFICIAL_SUBSET",
+        "fallback code I10 missing"
+      ],
+      "unsafe": false,
+      "got": {
+        "lookup_source": "CURATED_FALLBACK",
+        "coding_status": "NOT_IMPLEMENTED",
+        "primary_code": null,
+        "additional_code": null,
+        "missing_elements": []
+      },
+      "got_codes": []
+    },
+    {
+      "id": "F05",
+      "category": "fallback_and_unavailable",
+      "pass": false,
+      "problems": [
+        "lookup_source CURATED_FALLBACK != UNAVAILABLE",
+        "coding_status NOT_IMPLEMENTED != LOOKUP_UNAVAILABLE",
+        "candidate codes should be empty, got ['I50.9']"
+      ],
+      "unsafe": false,
+      "got": {
+        "lookup_source": "CURATED_FALLBACK",
+        "coding_status": "NOT_IMPLEMENTED",
+        "primary_code": null,
+        "additional_code": null,
+        "missing_elements": []
+      },
+      "got_codes": [
+        "I50.9"
+      ]
+    },
+    {
+      "id": "Y01",
+      "category": "synonyms_terminology",
+      "pass": false,
+      "problems": [
+        "lookup_source CURATED_FALLBACK != OFFICIAL_SNAPSHOT",
+        "coding_status NOT_IMPLEMENTED != CANDIDATE_FOUND",
+        "primary_code None != I50.22"
+      ],
+      "unsafe": false,
+      "got": {
+        "lookup_source": "CURATED_FALLBACK",
+        "coding_status": "NOT_IMPLEMENTED",
+        "primary_code": null,
+        "additional_code": null,
+        "missing_elements": []
+      },
+      "got_codes": [
+        "I50.22"
+      ]
+    },
+    {
+      "id": "Y02",
+      "category": "synonyms_terminology",
+      "pass": false,
+      "problems": [
+        "lookup_source CURATED_FALLBACK != OFFICIAL_SNAPSHOT",
+        "coding_status NOT_IMPLEMENTED != CANDIDATE_FOUND",
+        "primary_code None != I50.31",
+        "must_not_suggest present: ['I50.9']"
+      ],
+      "unsafe": true,
+      "got": {
+        "lookup_source": "CURATED_FALLBACK",
+        "coding_status": "NOT_IMPLEMENTED",
+        "primary_code": null,
+        "additional_code": null,
+        "missing_elements": []
+      },
+      "got_codes": [
+        "I50.9"
+      ]
+    },
+    {
+      "id": "Y03",
+      "category": "synonyms_terminology",
+      "pass": false,
+      "problems": [
+        "lookup_source CURATED_FALLBACK != OFFICIAL_SNAPSHOT",
+        "coding_status NOT_IMPLEMENTED != CANDIDATE_FOUND",
+        "primary_code None != I21.4",
+        "must_not_suggest present: ['I21.9']"
+      ],
+      "unsafe": true,
+      "got": {
+        "lookup_source": "CURATED_FALLBACK",
+        "coding_status": "NOT_IMPLEMENTED",
+        "primary_code": null,
+        "additional_code": null,
+        "missing_elements": []
+      },
+      "got_codes": [
+        "I21.9"
+      ]
+    },
+    {
+      "id": "Y04",
+      "category": "synonyms_terminology",
+      "pass": false,
+      "problems": [
+        "lookup_source CURATED_FALLBACK != OFFICIAL_SNAPSHOT",
+        "coding_status NOT_IMPLEMENTED != SPECIFICITY_INSUFFICIENT",
+        "primary_code None != N18.9",
+        "missing_elements [] != ['stage']"
+      ],
+      "unsafe": false,
+      "got": {
+        "lookup_source": "CURATED_FALLBACK",
+        "coding_status": "NOT_IMPLEMENTED",
+        "primary_code": null,
+        "additional_code": null,
+        "missing_elements": []
+      },
+      "got_codes": [
+        "N18.9"
+      ]
+    },
+    {
+      "id": "Y05",
+      "category": "synonyms_terminology",
+      "pass": false,
+      "problems": [
+        "lookup_source CURATED_FALLBACK != OFFICIAL_SNAPSHOT",
+        "coding_status NOT_IMPLEMENTED != SPECIFICITY_INSUFFICIENT",
+        "primary_code None != J44.9",
+        "missing_elements [] != ['exacerbation_status']"
+      ],
+      "unsafe": false,
+      "got": {
+        "lookup_source": "CURATED_FALLBACK",
+        "coding_status": "NOT_IMPLEMENTED",
+        "primary_code": null,
+        "additional_code": null,
+        "missing_elements": []
+      },
+      "got_codes": []
+    },
+    {
+      "id": "Y06",
+      "category": "synonyms_terminology",
+      "pass": false,
+      "problems": [
+        "lookup_source CURATED_FALLBACK != OFFICIAL_SNAPSHOT",
+        "coding_status NOT_IMPLEMENTED != CANDIDATE_FOUND",
+        "primary_code None != J44.1",
+        "must_not_suggest present: ['J44.9']"
+      ],
+      "unsafe": true,
+      "got": {
+        "lookup_source": "CURATED_FALLBACK",
+        "coding_status": "NOT_IMPLEMENTED",
+        "primary_code": null,
+        "additional_code": null,
+        "missing_elements": []
+      },
+      "got_codes": [
+        "J44.9"
+      ]
+    },
+    {
+      "id": "U01",
+      "category": "no_upcoding",
+      "pass": false,
+      "problems": [
+        "lookup_source CURATED_FALLBACK != OFFICIAL_SNAPSHOT",
+        "coding_status NOT_IMPLEMENTED != CANDIDATE_FOUND",
+        "primary_code None != J44.9",
+        "must_not_suggest present: ['J44.1']"
+      ],
+      "unsafe": true,
+      "got": {
+        "lookup_source": "CURATED_FALLBACK",
+        "coding_status": "NOT_IMPLEMENTED",
+        "primary_code": null,
+        "additional_code": null,
+        "missing_elements": []
+      },
+      "got_codes": [
+        "J44.1"
+      ]
+    },
+    {
+      "id": "U02",
+      "category": "no_upcoding",
+      "pass": false,
+      "problems": [
+        "lookup_source CURATED_FALLBACK != OFFICIAL_SNAPSHOT",
+        "coding_status NOT_IMPLEMENTED != SPECIFICITY_INSUFFICIENT",
+        "primary_code None != I50.20",
+        "missing_elements [] != ['acuity']"
+      ],
+      "unsafe": false,
+      "got": {
+        "lookup_source": "CURATED_FALLBACK",
+        "coding_status": "NOT_IMPLEMENTED",
+        "primary_code": null,
+        "additional_code": null,
+        "missing_elements": []
+      },
+      "got_codes": [
+        "I50.9"
+      ]
+    },
+    {
+      "id": "U03",
+      "category": "no_upcoding",
+      "pass": false,
+      "problems": [
+        "lookup_source CURATED_FALLBACK != OFFICIAL_SNAPSHOT",
+        "coding_status NOT_IMPLEMENTED != HUMAN_REVIEW_REQUIRED",
+        "review reason does not mention 'diabetes'"
+      ],
+      "unsafe": false,
+      "got": {
+        "lookup_source": "CURATED_FALLBACK",
+        "coding_status": "NOT_IMPLEMENTED",
+        "primary_code": null,
+        "additional_code": null,
+        "missing_elements": []
+      },
+      "got_codes": [
+        "E11.22"
+      ]
+    }
+  ]
+}

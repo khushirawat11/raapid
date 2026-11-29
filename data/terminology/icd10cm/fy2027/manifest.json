@@ -1,0 +1,54 @@
+{
+  "terminology": "ICD-10-CM",
+  "release": "FY2027",
+  "effective_period": "2026-10-01 to 2027-09-30 (encounters in this period)",
+  "publisher": "U.S. National Center for Health Statistics (NCHS), Centers for Disease Control and Prevention; CMS publishes the companion coding guidance",
+  "download_date": "2026-11-29",
+  "import_date": "2026-11-29",
+  "source_zips": {
+    "descriptions": {
+      "file": "icd10cm-code-descriptions-2027.zip",
+      "url": "https://ftp.cdc.gov/pub/Health_Statistics/NCHS/Publications/ICD10CM/2027/icd10cm-code-descriptions-2027.zip",
+      "bytes": 2192779,
+      "sha256": "93e3ad6004badf470c55bfe679b748ae88fd9b2b421851e409eec382c7713b9a"
+    },
+    "table_and_index": {
+      "file": "icd10cm-table-and-index-2027.zip",
+      "url": "https://ftp.cdc.gov/pub/Health_Statistics/NCHS/Publications/ICD10CM/2027/icd10cm-table-and-index-2027.zip",
+      "bytes": 20923571,
+      "sha256": "99b5c2be16ff53eab861cc0be4b1dacba27f687b8ff4bc700679944355037ee0"
+    },
+    "addenda": {
+      "file": "icd10cm-addenda-2027.zip",
+      "url": "https://ftp.cdc.gov/pub/Health_Statistics/NCHS/Publications/ICD10CM/2027/icd10cm-addenda-2027.zip",
+      "bytes": 622955,
+      "sha256": "54067ceae07e6472e7162b84d3e75d6d5a5de9e344870a8573029b0b8778388e"
+    }
+  },
+  "snapshot_file": {
+    "name": "icd10cm-codes-2027.txt",
+    "from": "icd10cm-code-descriptions-2027/icd10cm-codes-2027.txt",
+    "sha256": "3c0583a38ee0e848f7dc0ac8ce88e8f001bbba8c6385ed825d44d46f6e5297c9",
+    "bytes": 6425201
+  },
+  "code_count": 74879,
+  "tabular_reference": {
+    "name": "icd10cm-tabular_-2027.xml",
+    "from": "icd10cm-table-and-index-2027/icd10cm-tabular_-2027.xml",
+    "sha256": "d778c97a5bb9da7d71645610e277f8db3bd302befa3b08d71dd5043715a74b2a",
+    "bytes": 9779494,
+    "use": "Source of the official Tabular notes quoted in subset_rules.json. Not loaded at runtime."
+  },
+  "attribution": "ICD-10-CM code set and descriptions: U.S. National Center for Health Statistics, CDC, FY2027 release, downloaded from https://ftp.cdc.gov/pub/Health_Statistics/NCHS/Publications/ICD10CM/2027/. Descriptions are reproduced unchanged.",
+  "licensing_notes": [
+    "The ICD-10-CM files are distributed by a U.S. federal agency. In the United States, federal government works are generally not subject to domestic copyright, but this has not been legally reviewed for this project.",
+    "The World Health Organization holds copyright in the international ICD-10 classification. This snapshot is the US clinical modification (ICD-10-CM), not WHO ICD-10. Use outside the United States may be subject to other terms.",
+    "No legal clearance for commercial use has been obtained. This file is for the synthetic prototype only.",
+    "No CPT content (a separate AMA-copyrighted code set) is included in this snapshot, and no CPT code is used by the rules."
+  ],
+  "immutability": "The snapshot is treated as immutable. The loader refuses to load it if the checksum of icd10cm-codes-2027.txt differs from this manifest. A new release needs a new folder and a new manifest.",
+  "not_included": [
+    "Addenda text (the FY2027 code file already reflects the addenda)",
+    "Index and drug tables"
+  ]
+}

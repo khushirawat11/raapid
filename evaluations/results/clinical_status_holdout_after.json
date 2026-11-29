@@ -1,0 +1,53 @@
+{
+  "note": "Deterministic rule-based classification against a frozen synthetic gold set. Not a model result.",
+  "set": "holdout",
+  "result": {
+    "n": 23,
+    "accuracy": 0.9565,
+    "correct": 22,
+    "per_gold": {
+      "ACTIVE": {
+        "n": 6,
+        "correct": 5
+      },
+      "HISTORICAL": {
+        "n": 6,
+        "correct": 6
+      },
+      "NEGATED": {
+        "n": 3,
+        "correct": 3
+      },
+      "RESOLVED": {
+        "n": 4,
+        "correct": 4
+      },
+      "SUSPECTED": {
+        "n": 3,
+        "correct": 3
+      },
+      "UNSPECIFIED": {
+        "n": 1,
+        "correct": 1
+      }
+    },
+    "errors": [
+      {
+        "concept": "copd",
+        "sentence": "Chronic obstructive pulmonary disease persists with daily inhaler use.",
+        "gold": "ACTIVE",
+        "got": "UNSPECIFIED",
+        "assertion": "MENTIONED",
+        "correct": false
+      }
+    ],
+    "confusions": [
+      {
+        "gold": "ACTIVE",
+        "got": "UNSPECIFIED",
+        "count": 1
+      }
+    ],
+    "concept_not_matched_in_sentence": []
+  }
+}

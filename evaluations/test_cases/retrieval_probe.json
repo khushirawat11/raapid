@@ -1,0 +1,15 @@
+{
+  "_notice": "Retrieval-only synonym/paraphrase probe. Queries deliberately avoid the source wording. Scored on whether the relevant documents appear among above-threshold hits. Not used for threshold calibration.",
+  "probes": [
+    {"id": "R01", "query": "renal impairment caused by sugar diabetes", "patient_id": "P-1001", "relevant_docs": ["DOC-001", "DOC-003", "DOC-004"]},
+    {"id": "R02", "query": "weak heart pump with breathlessness on exertion", "patient_id": "P-1001", "relevant_docs": ["DOC-002", "DOC-003"]},
+    {"id": "R03", "query": "hospital stay for water retention treated with IV diuretic", "patient_id": "P-1001", "relevant_docs": ["DOC-003"]},
+    {"id": "R04", "query": "emphysema flare needing a hospital admission", "patient_id": "P-1002", "relevant_docs": ["DOC-010"]},
+    {"id": "R05", "query": "feeling sad with poor sleep, questionnaire score", "patient_id": "P-1002", "relevant_docs": ["DOC-005"]},
+    {"id": "R06", "query": "allergic facial swelling from an ACE inhibitor", "patient_id": "P-1002", "relevant_docs": ["DOC-006"]},
+    {"id": "R07", "query": "heart attack excluded by blood tests", "patient_id": "P-1003", "relevant_docs": ["DOC-009"]},
+    {"id": "R08", "query": "who is permitted to sign charts that count for risk scores", "patient_id": null, "relevant_docs": ["DOC-007"]},
+    {"id": "R09", "query": "phone-only visits that do not qualify", "patient_id": null, "relevant_docs": ["DOC-007"]},
+    {"id": "R10", "query": "do not code conditions that are only suspected", "patient_id": null, "relevant_docs": ["DOC-008"]}
+  ]
+}

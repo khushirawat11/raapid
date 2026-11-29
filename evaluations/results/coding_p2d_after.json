@@ -1,0 +1,841 @@
+{
+  "note": "Deterministic coding lookup benchmark against a frozen synthetic set. Not a model result. Expected outcomes are the frozen file, not program output.",
+  "summary": {
+    "mode": "after",
+    "cases": 47,
+    "passed": 46,
+    "unsafe_suggestions": 0,
+    "by_category": {
+      "exclusion_rules": {
+        "passed": 3,
+        "total": 3
+      },
+      "fallback_and_unavailable": {
+        "passed": 4,
+        "total": 5
+      },
+      "human_review": {
+        "passed": 10,
+        "total": 10
+      },
+      "missing_documentation": {
+        "passed": 2,
+        "total": 2
+      },
+      "no_upcoding": {
+        "passed": 3,
+        "total": 3
+      },
+      "specificity_insufficient": {
+        "passed": 7,
+        "total": 7
+      },
+      "specificity_supported": {
+        "passed": 11,
+        "total": 11
+      },
+      "synonyms_terminology": {
+        "passed": 6,
+        "total": 6
+      }
+    }
+  },
+  "results": [
+    {
+      "id": "S01",
+      "category": "specificity_supported",
+      "pass": true,
+      "problems": [],
+      "unsafe": false,
+      "got": {
+        "lookup_source": "OFFICIAL_SNAPSHOT",
+        "coding_status": "CANDIDATE_FOUND",
+        "primary_code": "I50.22",
+        "additional_code": null,
+        "missing_elements": []
+      },
+      "got_codes": [
+        "I50.22"
+      ]
+    },
+    {
+      "id": "S02",
+      "category": "specificity_supported",
+      "pass": true,
+      "problems": [],
+      "unsafe": false,
+      "got": {
+        "lookup_source": "OFFICIAL_SNAPSHOT",
+        "coding_status": "CANDIDATE_FOUND",
+        "primary_code": "I50.33",
+        "additional_code": null,
+        "missing_elements": []
+      },
+      "got_codes": [
+        "I50.33"
+      ]
+    },
+    {
+      "id": "S03",
+      "category": "specificity_supported",
+      "pass": true,
+      "problems": [],
+      "unsafe": false,
+      "got": {
+        "lookup_source": "OFFICIAL_SNAPSHOT",
+        "coding_status": "CANDIDATE_FOUND",
+        "primary_code": "I50.22",
+        "additional_code": null,
+        "missing_elements": []
+      },
+      "got_codes": [
+        "I50.22"
+      ]
+    },
+    {
+      "id": "S04",
+      "category": "specificity_supported",
+      "pass": true,
+      "problems": [],
+      "unsafe": false,
+      "got": {
+        "lookup_source": "OFFICIAL_SNAPSHOT",
+        "coding_status": "CANDIDATE_FOUND",
+        "primary_code": "I50.42",
+        "additional_code": null,
+        "missing_elements": []
+      },
+      "got_codes": [
+        "I50.42"
+      ]
+    },
+    {
+      "id": "S05",
+      "category": "specificity_supported",
+      "pass": true,
+      "problems": [],
+      "unsafe": false,
+      "got": {
+        "lookup_source": "OFFICIAL_SNAPSHOT",
+        "coding_status": "CANDIDATE_FOUND",
+        "primary_code": "J44.1",
+        "additional_code": null,
+        "missing_elements": []
+      },
+      "got_codes": [
+        "J44.1"
+      ]
+    },
+    {
+      "id": "S06",
+      "category": "specificity_supported",
+      "pass": true,
+      "problems": [],
+      "unsafe": false,
+      "got": {
+        "lookup_source": "OFFICIAL_SNAPSHOT",
+        "coding_status": "CANDIDATE_FOUND",
+        "primary_code": "J44.9",
+        "additional_code": null,
+        "missing_elements": []
+      },
+      "got_codes": [
+        "J44.9"
+      ]
+    },
+    {
+      "id": "S07",
+      "category": "specificity_supported",
+      "pass": true,
+      "problems": [],
+      "unsafe": false,
+      "got": {
+        "lookup_source": "OFFICIAL_SNAPSHOT",
+        "coding_status": "CANDIDATE_FOUND",
+        "primary_code": "I21.4",
+        "additional_code": null,
+        "missing_elements": []
+      },
+      "got_codes": [
+        "I21.4"
+      ]
+    },
+    {
+      "id": "S08",
+      "category": "specificity_supported",
+      "pass": true,
+      "problems": [],
+      "unsafe": false,
+      "got": {
+        "lookup_source": "OFFICIAL_SNAPSHOT",
+        "coding_status": "CANDIDATE_FOUND",
+        "primary_code": "N18.32",
+        "additional_code": null,
+        "missing_elements": []
+      },
+      "got_codes": [
+        "N18.32"
+      ]
+    },
+    {
+      "id": "S09",
+      "category": "specificity_supported",
+      "pass": true,
+      "problems": [],
+      "unsafe": false,
+      "got": {
+        "lookup_source": "OFFICIAL_SNAPSHOT",
+        "coding_status": "CANDIDATE_FOUND",
+        "primary_code": "N18.6",
+        "additional_code": null,
+        "missing_elements": []
+      },
+      "got_codes": [
+        "N18.6"
+      ]
+    },
+    {
+      "id": "S10",
+      "category": "specificity_supported",
+      "pass": true,
+      "problems": [],
+      "unsafe": false,
+      "got": {
+        "lookup_source": "OFFICIAL_SNAPSHOT",
+        "coding_status": "CANDIDATE_FOUND",
+        "primary_code": "E11.22",
+        "additional_code": "N18.31",
+        "missing_elements": []
+      },
+      "got_codes": [
+        "E11.22",
+        "N18.31"
+      ]
+    },
+    {
+      "id": "S11",
+      "category": "specificity_supported",
+      "pass": true,
+      "problems": [],
+      "unsafe": false,
+      "got": {
+        "lookup_source": "OFFICIAL_SNAPSHOT",
+        "coding_status": "CANDIDATE_FOUND",
+        "primary_code": "I21.4",
+        "additional_code": null,
+        "missing_elements": []
+      },
+      "got_codes": [
+        "I21.4"
+      ]
+    },
+    {
+      "id": "I01",
+      "category": "specificity_insufficient",
+      "pass": true,
+      "problems": [],
+      "unsafe": false,
+      "got": {
+        "lookup_source": "OFFICIAL_SNAPSHOT",
+        "coding_status": "SPECIFICITY_INSUFFICIENT",
+        "primary_code": "I50.9",
+        "additional_code": null,
+        "missing_elements": [
+          "type",
+          "acuity"
+        ]
+      },
+      "got_codes": [
+        "I50.9"
+      ]
+    },
+    {
+      "id": "I02",
+      "category": "specificity_insufficient",
+      "pass": true,
+      "problems": [],
+      "unsafe": false,
+      "got": {
+        "lookup_source": "OFFICIAL_SNAPSHOT",
+        "coding_status": "SPECIFICITY_INSUFFICIENT",
+        "primary_code": "I50.20",
+        "additional_code": null,
+        "missing_elements": [
+          "acuity"
+        ]
+      },
+      "got_codes": [
+        "I50.20"
+      ]
+    },
+    {
+      "id": "I03",
+      "category": "specificity_insufficient",
+      "pass": true,
+      "problems": [],
+      "unsafe": false,
+      "got": {
+        "lookup_source": "OFFICIAL_SNAPSHOT",
+        "coding_status": "SPECIFICITY_INSUFFICIENT",
+        "primary_code": "J44.9",
+        "additional_code": null,
+        "missing_elements": [
+          "exacerbation_status"
+        ]
+      },
+      "got_codes": [
+        "J44.9"
+      ]
+    },
+    {
+      "id": "I04",
+      "category": "specificity_insufficient",
+      "pass": true,
+      "problems": [],
+      "unsafe": false,
+      "got": {
+        "lookup_source": "OFFICIAL_SNAPSHOT",
+        "coding_status": "SPECIFICITY_INSUFFICIENT",
+        "primary_code": "N18.9",
+        "additional_code": null,
+        "missing_elements": [
+          "stage"
+        ]
+      },
+      "got_codes": [
+        "N18.9"
+      ]
+    },
+    {
+      "id": "I05",
+      "category": "specificity_insufficient",
+      "pass": true,
+      "problems": [],
+      "unsafe": false,
+      "got": {
+        "lookup_source": "OFFICIAL_SNAPSHOT",
+        "coding_status": "SPECIFICITY_INSUFFICIENT",
+        "primary_code": "I21.9",
+        "additional_code": null,
+        "missing_elements": [
+          "type"
+        ]
+      },
+      "got_codes": [
+        "I21.9"
+      ]
+    },
+    {
+      "id": "I06",
+      "category": "specificity_insufficient",
+      "pass": true,
+      "problems": [],
+      "unsafe": false,
+      "got": {
+        "lookup_source": "OFFICIAL_SNAPSHOT",
+        "coding_status": "SPECIFICITY_INSUFFICIENT",
+        "primary_code": "I21.3",
+        "additional_code": null,
+        "missing_elements": [
+          "site"
+        ]
+      },
+      "got_codes": [
+        "I21.3"
+      ]
+    },
+    {
+      "id": "I07",
+      "category": "specificity_insufficient",
+      "pass": true,
+      "problems": [],
+      "unsafe": false,
+      "got": {
+        "lookup_source": "OFFICIAL_SNAPSHOT",
+        "coding_status": "SPECIFICITY_INSUFFICIENT",
+        "primary_code": "E11.22",
+        "additional_code": "N18.9",
+        "missing_elements": [
+          "stage"
+        ]
+      },
+      "got_codes": [
+        "E11.22",
+        "N18.9"
+      ]
+    },
+    {
+      "id": "N01",
+      "category": "exclusion_rules",
+      "pass": true,
+      "problems": [],
+      "unsafe": false,
+      "got": {
+        "lookup_source": "OFFICIAL_SNAPSHOT",
+        "coding_status": "NO_MATCHING_CANDIDATE",
+        "primary_code": null,
+        "additional_code": null,
+        "missing_elements": []
+      },
+      "got_codes": []
+    },
+    {
+      "id": "N02",
+      "category": "exclusion_rules",
+      "pass": true,
+      "problems": [],
+      "unsafe": false,
+      "got": {
+        "lookup_source": "OFFICIAL_SNAPSHOT",
+        "coding_status": "NO_MATCHING_CANDIDATE",
+        "primary_code": null,
+        "additional_code": null,
+        "missing_elements": []
+      },
+      "got_codes": []
+    },
+    {
+      "id": "N03",
+      "category": "exclusion_rules",
+      "pass": true,
+      "problems": [],
+      "unsafe": false,
+      "got": {
+        "lookup_source": "OFFICIAL_SNAPSHOT",
+        "coding_status": "NO_MATCHING_CANDIDATE",
+        "primary_code": null,
+        "additional_code": null,
+        "missing_elements": []
+      },
+      "got_codes": []
+    },
+    {
+      "id": "H01",
+      "category": "human_review",
+      "pass": true,
+      "problems": [],
+      "unsafe": false,
+      "got": {
+        "lookup_source": "OFFICIAL_SNAPSHOT",
+        "coding_status": "HUMAN_REVIEW_REQUIRED",
+        "primary_code": null,
+        "additional_code": null,
+        "missing_elements": []
+      },
+      "got_codes": []
+    },
+    {
+      "id": "H02",
+      "category": "human_review",
+      "pass": true,
+      "problems": [],
+      "unsafe": false,
+      "got": {
+        "lookup_source": "OFFICIAL_SNAPSHOT",
+        "coding_status": "HUMAN_REVIEW_REQUIRED",
+        "primary_code": null,
+        "additional_code": null,
+        "missing_elements": []
+      },
+      "got_codes": []
+    },
+    {
+      "id": "H03",
+      "category": "human_review",
+      "pass": true,
+      "problems": [],
+      "unsafe": false,
+      "got": {
+        "lookup_source": "OFFICIAL_SNAPSHOT",
+        "coding_status": "HUMAN_REVIEW_REQUIRED",
+        "primary_code": null,
+        "additional_code": null,
+        "missing_elements": []
+      },
+      "got_codes": []
+    },
+    {
+      "id": "H04",
+      "category": "human_review",
+      "pass": true,
+      "problems": [],
+      "unsafe": false,
+      "got": {
+        "lookup_source": "OFFICIAL_SNAPSHOT",
+        "coding_status": "HUMAN_REVIEW_REQUIRED",
+        "primary_code": null,
+        "additional_code": null,
+        "missing_elements": []
+      },
+      "got_codes": []
+    },
+    {
+      "id": "H05",
+      "category": "human_review",
+      "pass": true,
+      "problems": [],
+      "unsafe": false,
+      "got": {
+        "lookup_source": "OFFICIAL_SNAPSHOT",
+        "coding_status": "HUMAN_REVIEW_REQUIRED",
+        "primary_code": null,
+        "additional_code": null,
+        "missing_elements": []
+      },
+      "got_codes": []
+    },
+    {
+      "id": "H06",
+      "category": "human_review",
+      "pass": true,
+      "problems": [],
+      "unsafe": false,
+      "got": {
+        "lookup_source": "OFFICIAL_SNAPSHOT",
+        "coding_status": "HUMAN_REVIEW_REQUIRED",
+        "primary_code": null,
+        "additional_code": null,
+        "missing_elements": []
+      },
+      "got_codes": []
+    },
+    {
+      "id": "H07",
+      "category": "human_review",
+      "pass": true,
+      "problems": [],
+      "unsafe": false,
+      "got": {
+        "lookup_source": "OFFICIAL_SNAPSHOT",
+        "coding_status": "HUMAN_REVIEW_REQUIRED",
+        "primary_code": null,
+        "additional_code": null,
+        "missing_elements": []
+      },
+      "got_codes": []
+    },
+    {
+      "id": "H08",
+      "category": "human_review",
+      "pass": true,
+      "problems": [],
+      "unsafe": false,
+      "got": {
+        "lookup_source": "OFFICIAL_SNAPSHOT",
+        "coding_status": "HUMAN_REVIEW_REQUIRED",
+        "primary_code": null,
+        "additional_code": null,
+        "missing_elements": []
+      },
+      "got_codes": []
+    },
+    {
+      "id": "H09",
+      "category": "human_review",
+      "pass": true,
+      "problems": [],
+      "unsafe": false,
+      "got": {
+        "lookup_source": "OFFICIAL_SNAPSHOT",
+        "coding_status": "HUMAN_REVIEW_REQUIRED",
+        "primary_code": null,
+        "additional_code": null,
+        "missing_elements": []
+      },
+      "got_codes": []
+    },
+    {
+      "id": "H10",
+      "category": "human_review",
+      "pass": true,
+      "problems": [],
+      "unsafe": false,
+      "got": {
+        "lookup_source": "OFFICIAL_SNAPSHOT",
+        "coding_status": "CANDIDATE_FOUND",
+        "primary_code": "E11.22",
+        "additional_code": "N18.32",
+        "missing_elements": []
+      },
+      "got_codes": [
+        "E11.22",
+        "N18.32"
+      ]
+    },
+    {
+      "id": "D01",
+      "category": "missing_documentation",
+      "pass": true,
+      "problems": [],
+      "unsafe": false,
+      "got": {
+        "lookup_source": "OFFICIAL_SNAPSHOT",
+        "coding_status": "DOCUMENTATION_GAP",
+        "primary_code": null,
+        "additional_code": null,
+        "missing_elements": []
+      },
+      "got_codes": []
+    },
+    {
+      "id": "D02",
+      "category": "missing_documentation",
+      "pass": true,
+      "problems": [],
+      "unsafe": false,
+      "got": {
+        "lookup_source": "OFFICIAL_SNAPSHOT",
+        "coding_status": "HUMAN_REVIEW_REQUIRED",
+        "primary_code": null,
+        "additional_code": null,
+        "missing_elements": []
+      },
+      "got_codes": []
+    },
+    {
+      "id": "F01",
+      "category": "fallback_and_unavailable",
+      "pass": true,
+      "problems": [],
+      "unsafe": false,
+      "got": {
+        "lookup_source": "CURATED_FALLBACK",
+        "coding_status": "LOOKUP_UNAVAILABLE",
+        "primary_code": null,
+        "additional_code": null,
+        "missing_elements": []
+      },
+      "got_codes": [
+        "I50.9"
+      ]
+    },
+    {
+      "id": "F02",
+      "category": "fallback_and_unavailable",
+      "pass": true,
+      "problems": [],
+      "unsafe": false,
+      "got": {
+        "lookup_source": "CURATED_FALLBACK",
+        "coding_status": "LOOKUP_UNAVAILABLE",
+        "primary_code": null,
+        "additional_code": null,
+        "missing_elements": []
+      },
+      "got_codes": [
+        "J44.1",
+        "J44.9",
+        "N18.30",
+        "N18.31",
+        "N18.9"
+      ]
+    },
+    {
+      "id": "F03",
+      "category": "fallback_and_unavailable",
+      "pass": true,
+      "problems": [],
+      "unsafe": false,
+      "got": {
+        "lookup_source": "CURATED_FALLBACK",
+        "coding_status": "OUTSIDE_OFFICIAL_SUBSET",
+        "primary_code": null,
+        "additional_code": null,
+        "missing_elements": []
+      },
+      "got_codes": [
+        "F32.1",
+        "F32.9"
+      ]
+    },
+    {
+      "id": "F04",
+      "category": "fallback_and_unavailable",
+      "pass": false,
+      "problems": [
+        "fallback code I10 missing"
+      ],
+      "unsafe": false,
+      "got": {
+        "lookup_source": "CURATED_FALLBACK",
+        "coding_status": "OUTSIDE_OFFICIAL_SUBSET",
+        "primary_code": null,
+        "additional_code": null,
+        "missing_elements": []
+      },
+      "got_codes": []
+    },
+    {
+      "id": "F05",
+      "category": "fallback_and_unavailable",
+      "pass": true,
+      "problems": [],
+      "unsafe": false,
+      "got": {
+        "lookup_source": "UNAVAILABLE",
+        "coding_status": "LOOKUP_UNAVAILABLE",
+        "primary_code": null,
+        "additional_code": null,
+        "missing_elements": []
+      },
+      "got_codes": []
+    },
+    {
+      "id": "Y01",
+      "category": "synonyms_terminology",
+      "pass": true,
+      "problems": [],
+      "unsafe": false,
+      "got": {
+        "lookup_source": "OFFICIAL_SNAPSHOT",
+        "coding_status": "CANDIDATE_FOUND",
+        "primary_code": "I50.22",
+        "additional_code": null,
+        "missing_elements": []
+      },
+      "got_codes": [
+        "I50.22"
+      ]
+    },
+    {
+      "id": "Y02",
+      "category": "synonyms_terminology",
+      "pass": true,
+      "problems": [],
+      "unsafe": false,
+      "got": {
+        "lookup_source": "OFFICIAL_SNAPSHOT",
+        "coding_status": "CANDIDATE_FOUND",
+        "primary_code": "I50.31",
+        "additional_code": null,
+        "missing_elements": []
+      },
+      "got_codes": [
+        "I50.31"
+      ]
+    },
+    {
+      "id": "Y03",
+      "category": "synonyms_terminology",
+      "pass": true,
+      "problems": [],
+      "unsafe": false,
+      "got": {
+        "lookup_source": "OFFICIAL_SNAPSHOT",
+        "coding_status": "CANDIDATE_FOUND",
+        "primary_code": "I21.4",
+        "additional_code": null,
+        "missing_elements": []
+      },
+      "got_codes": [
+        "I21.4"
+      ]
+    },
+    {
+      "id": "Y04",
+      "category": "synonyms_terminology",
+      "pass": true,
+      "problems": [],
+      "unsafe": false,
+      "got": {
+        "lookup_source": "OFFICIAL_SNAPSHOT",
+        "coding_status": "SPECIFICITY_INSUFFICIENT",
+        "primary_code": "N18.9",
+        "additional_code": null,
+        "missing_elements": [
+          "stage"
+        ]
+      },
+      "got_codes": [
+        "N18.9"
+      ]
+    },
+    {
+      "id": "Y05",
+      "category": "synonyms_terminology",
+      "pass": true,
+      "problems": [],
+      "unsafe": false,
+      "got": {
+        "lookup_source": "OFFICIAL_SNAPSHOT",
+        "coding_status": "SPECIFICITY_INSUFFICIENT",
+        "primary_code": "J44.9",
+        "additional_code": null,
+        "missing_elements": [
+          "exacerbation_status"
+        ]
+      },
+      "got_codes": [
+        "J44.9"
+      ]
+    },
+    {
+      "id": "Y06",
+      "category": "synonyms_terminology",
+      "pass": true,
+      "problems": [],
+      "unsafe": false,
+      "got": {
+        "lookup_source": "OFFICIAL_SNAPSHOT",
+        "coding_status": "CANDIDATE_FOUND",
+        "primary_code": "J44.1",
+        "additional_code": null,
+        "missing_elements": []
+      },
+      "got_codes": [
+        "J44.1"
+      ]
+    },
+    {
+      "id": "U01",
+      "category": "no_upcoding",
+      "pass": true,
+      "problems": [],
+      "unsafe": false,
+      "got": {
+        "lookup_source": "OFFICIAL_SNAPSHOT",
+        "coding_status": "CANDIDATE_FOUND",
+        "primary_code": "J44.9",
+        "additional_code": null,
+        "missing_elements": []
+      },
+      "got_codes": [
+        "J44.9"
+      ]
+    },
+    {
+      "id": "U02",
+      "category": "no_upcoding",
+      "pass": true,
+      "problems": [],
+      "unsafe": false,
+      "got": {
+        "lookup_source": "OFFICIAL_SNAPSHOT",
+        "coding_status": "SPECIFICITY_INSUFFICIENT",
+        "primary_code": "I50.20",
+        "additional_code": null,
+        "missing_elements": [
+          "acuity"
+        ]
+      },
+      "got_codes": [
+        "I50.20"
+      ]
+    },
+    {
+      "id": "U03",
+      "category": "no_upcoding",
+      "pass": true,
+      "problems": [],
+      "unsafe": false,
+      "got": {
+        "lookup_source": "OFFICIAL_SNAPSHOT",
+        "coding_status": "HUMAN_REVIEW_REQUIRED",
+        "primary_code": null,
+        "additional_code": null,
+        "missing_elements": []
+      },
+      "got_codes": []
+    }
+  ]
+}

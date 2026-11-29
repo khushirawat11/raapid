@@ -1,0 +1,546 @@
+{
+ "_note": "Golden snapshot of the pre-P2A lexicon behaviour (generated from the hardcoded concepts.py). Used to prove the JSON migration is behaviour-identical.",
+ "concepts": {
+  "diabetic_ckd": {
+   "label": "Type 2 diabetes with diabetic chronic kidney disease",
+   "kind": "CONDITION",
+   "patterns": [
+    "diabetic (?:chronic )?kidney",
+    "diabetic nephropathy",
+    "diabetic ckd",
+    "diabetes[^.;]{0,40}chronic kidney"
+   ],
+   "required_elements": {
+    "diabetes": [
+     "diabet"
+    ],
+    "chronic_kidney_disease": [
+     "chronic kidney|\\bckd\\b"
+    ]
+   },
+   "subsumes": [
+    "type2_diabetes",
+    "ckd"
+   ]
+  },
+  "type2_diabetes": {
+   "label": "Type 2 diabetes mellitus",
+   "kind": "CONDITION",
+   "patterns": [
+    "type 2 diabetes",
+    "\\bt2dm\\b",
+    "diabetes mellitus"
+   ],
+   "required_elements": {
+    "diabetes": [
+     "diabet|t2dm"
+    ]
+   },
+   "subsumes": []
+  },
+  "ckd": {
+   "label": "Chronic kidney disease",
+   "kind": "CONDITION",
+   "patterns": [
+    "chronic kidney disease",
+    "\\bckd\\b"
+   ],
+   "required_elements": {
+    "chronic_kidney_disease": [
+     "chronic kidney|\\bckd\\b"
+    ]
+   },
+   "subsumes": []
+  },
+  "heart_failure": {
+   "label": "Heart failure",
+   "kind": "CONDITION",
+   "patterns": [
+    "heart failure",
+    "\\bchf\\b",
+    "\\bhfref\\b"
+   ],
+   "required_elements": {
+    "heart_failure": [
+     "heart failure|\\bchf\\b|\\bhfref\\b"
+    ]
+   },
+   "subsumes": []
+  },
+  "copd": {
+   "label": "Chronic obstructive pulmonary disease",
+   "kind": "CONDITION",
+   "patterns": [
+    "chronic obstructive pulmonary",
+    "\\bcopd\\b"
+   ],
+   "required_elements": {
+    "copd": [
+     "chronic obstructive pulmonary|\\bcopd\\b"
+    ]
+   },
+   "subsumes": []
+  },
+  "depression": {
+   "label": "Major depressive disorder",
+   "kind": "CONDITION",
+   "patterns": [
+    "major depressive",
+    "\\bdepression\\b",
+    "\\bmdd\\b"
+   ],
+   "required_elements": {
+    "depression": [
+     "depress|\\bmdd\\b"
+    ]
+   },
+   "subsumes": []
+  },
+  "hypertension": {
+   "label": "Hypertension",
+   "kind": "CONDITION",
+   "patterns": [
+    "(?<!pulmonary )(?<!portal )\\bhypertension\\b",
+    "\\bhtn\\b"
+   ],
+   "required_elements": {
+    "hypertension": [
+     "hypertension|\\bhtn\\b"
+    ]
+   },
+   "subsumes": []
+  },
+  "pulmonary_hypertension": {
+   "label": "Pulmonary hypertension",
+   "kind": "CONDITION",
+   "patterns": [
+    "pulmonary (?:arterial )?hypertension"
+   ],
+   "required_elements": {
+    "pulmonary_hypertension": [
+     "pulmonary (arterial )?hypertension"
+    ]
+   },
+   "subsumes": []
+  },
+  "acute_mi": {
+   "label": "Acute myocardial infarction",
+   "kind": "CONDITION",
+   "patterns": [
+    "myocardial infarction",
+    "\\bstemi\\b",
+    "\\bnstemi\\b",
+    "heart attack"
+   ],
+   "required_elements": {
+    "acute_mi": [
+     "myocardial infarction|stemi|heart attack"
+    ]
+   },
+   "subsumes": []
+  },
+  "obesity": {
+   "label": "Obesity",
+   "kind": "CONDITION",
+   "patterns": [
+    "\\bobesity\\b",
+    "\\bobese\\b"
+   ],
+   "required_elements": {
+    "obesity": [
+     "obesity|obese"
+    ]
+   },
+   "subsumes": []
+  },
+  "angioedema": {
+   "label": "Angioedema",
+   "kind": "CONDITION",
+   "patterns": [
+    "angioedema"
+   ],
+   "required_elements": {
+    "angioedema": [
+     "angioedema"
+    ]
+   },
+   "subsumes": []
+  },
+  "lisinopril": {
+   "label": "Lisinopril",
+   "kind": "MEDICATION",
+   "patterns": [
+    "lisinopril"
+   ],
+   "required_elements": {
+    "lisinopril": [
+     "lisinopril"
+    ]
+   },
+   "subsumes": []
+  },
+  "problem_list_policy": {
+   "label": "Problem-list-only documentation policy",
+   "kind": "POLICY",
+   "patterns": [
+    "problem[- ]list"
+   ],
+   "required_elements": {
+    "problem_list": [
+     "problem[- ]list"
+    ]
+   },
+   "subsumes": []
+  }
+ },
+ "extracted": [
+  [
+   "DOC-001",
+   321,
+   415,
+   "ckd",
+   "ACTIVE",
+   "1. Type 2 diabetes mellitus with diabetic chronic kidney disease, stage 3b, poorly controlled."
+  ],
+  [
+   "DOC-001",
+   321,
+   415,
+   "diabetic_ckd",
+   "ACTIVE",
+   "1. Type 2 diabetes mellitus with diabetic chronic kidney disease, stage 3b, poorly controlled."
+  ],
+  [
+   "DOC-001",
+   321,
+   415,
+   "type2_diabetes",
+   "ACTIVE",
+   "1. Type 2 diabetes mellitus with diabetic chronic kidney disease, stage 3b, poorly controlled."
+  ],
+  [
+   "DOC-001",
+   416,
+   463,
+   "hypertension",
+   "ACTIVE",
+   "2. Hypertension, controlled on current regimen."
+  ],
+  [
+   "DOC-002",
+   247,
+   333,
+   "heart_failure",
+   "ACTIVE",
+   "Chronic systolic heart failure with reduced ejection fraction, ongoing, NYHA class II."
+  ],
+  [
+   "DOC-003",
+   120,
+   163,
+   "heart_failure",
+   "ACTIVE",
+   "1. Acute on chronic systolic heart failure."
+  ],
+  [
+   "DOC-003",
+   164,
+   239,
+   "ckd",
+   "ACTIVE",
+   "2. Type 2 diabetes mellitus with diabetic chronic kidney disease, stage 3b."
+  ],
+  [
+   "DOC-003",
+   164,
+   239,
+   "diabetic_ckd",
+   "ACTIVE",
+   "2. Type 2 diabetes mellitus with diabetic chronic kidney disease, stage 3b."
+  ],
+  [
+   "DOC-003",
+   164,
+   239,
+   "type2_diabetes",
+   "ACTIVE",
+   "2. Type 2 diabetes mellitus with diabetic chronic kidney disease, stage 3b."
+  ],
+  [
+   "DOC-003",
+   462,
+   508,
+   "heart_failure",
+   "ACTIVE",
+   "Heart failure therapy was continued unchanged."
+  ],
+  [
+   "DOC-004",
+   207,
+   297,
+   "heart_failure",
+   "RESOLVED",
+   "Heart failure: resolved, no longer an active problem; removed from the problem list today."
+  ],
+  [
+   "DOC-004",
+   207,
+   297,
+   "problem_list_policy",
+   "MENTIONED",
+   "Heart failure: resolved, no longer an active problem; removed from the problem list today."
+  ],
+  [
+   "DOC-004",
+   298,
+   380,
+   "ckd",
+   "ACTIVE",
+   "Type 2 diabetes mellitus with diabetic chronic kidney disease, stable, HbA1c 7.4%."
+  ],
+  [
+   "DOC-004",
+   298,
+   380,
+   "diabetic_ckd",
+   "ACTIVE",
+   "Type 2 diabetes mellitus with diabetic chronic kidney disease, stable, HbA1c 7.4%."
+  ],
+  [
+   "DOC-004",
+   298,
+   380,
+   "type2_diabetes",
+   "ACTIVE",
+   "Type 2 diabetes mellitus with diabetic chronic kidney disease, stable, HbA1c 7.4%."
+  ],
+  [
+   "DOC-005",
+   278,
+   356,
+   "copd",
+   "ACTIVE",
+   "1. Chronic obstructive pulmonary disease, moderate severity, ongoing symptoms."
+  ],
+  [
+   "DOC-005",
+   357,
+   412,
+   "depression",
+   "ACTIVE",
+   "2. Major depressive disorder, single episode, moderate."
+  ],
+  [
+   "DOC-005",
+   413,
+   437,
+   "hypertension",
+   "ACTIVE",
+   "3. Hypertension, stable."
+  ],
+  [
+   "DOC-005",
+   502,
+   525,
+   "lisinopril",
+   "ACTIVE",
+   "Lisinopril 10 mg daily."
+  ],
+  [
+   "DOC-006",
+   27,
+   127,
+   "angioedema",
+   "MENTIONED",
+   "Patient developed lip and tongue swelling consistent with angioedema after several weeks of therapy."
+  ],
+  [
+   "DOC-006",
+   149,
+   213,
+   "angioedema",
+   "DISCONTINUED",
+   "Lisinopril was discontinued on 2025-07-20 because of angioedema."
+  ],
+  [
+   "DOC-006",
+   149,
+   213,
+   "lisinopril",
+   "DISCONTINUED",
+   "Lisinopril was discontinued on 2025-07-20 because of angioedema."
+  ],
+  [
+   "DOC-006",
+   310,
+   353,
+   "hypertension",
+   "ACTIVE",
+   "Hypertension, now controlled on amlodipine."
+  ],
+  [
+   "DOC-006",
+   354,
+   401,
+   "angioedema",
+   "RESOLVED",
+   "Angioedema, resolved after stopping lisinopril."
+  ],
+  [
+   "DOC-006",
+   354,
+   401,
+   "lisinopril",
+   "DISCONTINUED",
+   "Angioedema, resolved after stopping lisinopril."
+  ],
+  [
+   "DOC-007",
+   707,
+   863,
+   "problem_list_policy",
+   "ALLOWS",
+   "A diagnosis recorded on the active problem list is acceptable for risk adjustment capture when the entry is dated within the service year and marked active."
+  ],
+  [
+   "DOC-008",
+   324,
+   442,
+   "problem_list_policy",
+   "DISALLOWS",
+   "A diagnosis that appears only on a problem list, without such evidence, is not acceptable support for code assignment."
+  ],
+  [
+   "DOC-009",
+   364,
+   423,
+   "acute_mi",
+   "NEGATED",
+   "Myocardial infarction ruled out by serial troponin testing."
+  ],
+  [
+   "DOC-009",
+   507,
+   526,
+   "obesity",
+   "MENTIONED",
+   "Obesity (BMI 34.2)."
+  ],
+  [
+   "DOC-010",
+   120,
+   183,
+   "copd",
+   "ACTIVE",
+   "1. Acute exacerbation of chronic obstructive pulmonary disease."
+  ],
+  [
+   "DOC-010",
+   184,
+   226,
+   "hypertension",
+   "ACTIVE",
+   "2. Hypertension, controlled on amlodipine."
+  ],
+  [
+   "DOC-010",
+   1267,
+   1330,
+   "angioedema",
+   "DISCONTINUED",
+   "Lisinopril remains discontinued because of previous angioedema."
+  ],
+  [
+   "DOC-010",
+   1267,
+   1330,
+   "lisinopril",
+   "DISCONTINUED",
+   "Lisinopril remains discontinued because of previous angioedema."
+  ]
+ ],
+ "query_matches": {
+  "Does the patient have heart failure?": [
+   "heart_failure"
+  ],
+  "Does the patient have pulmonary hypertension?": [
+   "pulmonary_hypertension"
+  ],
+  "Does the patient have pulmonary hypertension? Check echocardiography and pulmonary function testing results.": [
+   "pulmonary_hypertension"
+  ],
+  "Does the patient have type 2 diabetes with diabetic chronic kidney disease? Suggest ICD-10 codes.": [
+   "diabetic_ckd"
+  ],
+  "Does the payer policy accept problem-list-only documentation for HCC capture?": [
+   "problem_list_policy"
+  ],
+  "Is COPD documented, and which documents support it?": [
+   "copd"
+  ],
+  "Is COPD documented?": [
+   "copd"
+  ],
+  "Is heart failure an active condition for this patient?": [
+   "heart_failure"
+  ],
+  "Is hypertension active?": [
+   "hypertension"
+  ],
+  "Is obesity documented for this patient?": [
+   "obesity"
+  ],
+  "Is the patient still taking lisinopril?": [
+   "lisinopril"
+  ],
+  "Suggest an ICD-10 code for acute myocardial infarction.": [
+   "acute_mi"
+  ],
+  "What is the best pizza topping in Rome?": [],
+  "What is the pulmonary hypertension status?": [
+   "pulmonary_hypertension"
+  ]
+ },
+ "classify_samples": [
+  [
+   "Chronic systolic heart failure with reduced ejection fraction, ongoing, NYHA class II.",
+   "heart_failure",
+   "ACTIVE"
+  ],
+  [
+   "Heart failure: resolved, no longer an active problem; removed from the problem list today.",
+   "heart_failure",
+   "RESOLVED"
+  ],
+  [
+   "No evidence of heart failure on echo.",
+   "heart_failure",
+   "NEGATED"
+  ],
+  [
+   "History of heart failure, previously treated.",
+   "heart_failure",
+   "MENTIONED"
+  ],
+  [
+   "Possible COPD, under evaluation.",
+   "copd",
+   "UNCERTAIN"
+  ],
+  [
+   "Diabetic kidney disease is stable.",
+   "diabetic_ckd",
+   "ACTIVE"
+  ],
+  [
+   "Lisinopril was discontinued due to angioedema.",
+   "lisinopril",
+   "DISCONTINUED"
+  ],
+  [
+   "Pulmonary hypertension noted on echo.",
+   "hypertension",
+   "MENTIONED"
+  ]
+ ]
+}

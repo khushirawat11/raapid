@@ -1,0 +1,21 @@
+{
+  "note": "Wall-clock on this machine, deterministic workload, mock LLM. Repeated runs; not a production benchmark.",
+  "repeats": 5,
+  "queries": 45,
+  "strategies": {
+    "baseline": {
+      "runs": 225,
+      "retrieval_ms_median": 1.1,
+      "retrieval_ms_p95": 1.6,
+      "pipeline_ms_median": 1.3,
+      "pipeline_ms_p95": 9.1
+    },
+    "p2b": {
+      "runs": 225,
+      "retrieval_ms_median": 2.7,
+      "retrieval_ms_p95": 4.6,
+      "pipeline_ms_median": 2.9,
+      "pipeline_ms_p95": 7.0
+    }
+  }
+}

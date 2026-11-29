@@ -1,0 +1,83 @@
+{
+  "note": "Deterministic rule-based classification against a frozen synthetic gold set. Not a model result.",
+  "set": "tuning",
+  "result": {
+    "n": 30,
+    "accuracy": 0.9,
+    "correct": 27,
+    "per_gold": {
+      "ACTIVE": {
+        "n": 9,
+        "correct": 8
+      },
+      "HISTORICAL": {
+        "n": 7,
+        "correct": 6
+      },
+      "NEGATED": {
+        "n": 4,
+        "correct": 3
+      },
+      "RESOLVED": {
+        "n": 3,
+        "correct": 3
+      },
+      "SUSPECTED": {
+        "n": 3,
+        "correct": 3
+      },
+      "UNCERTAIN": {
+        "n": 1,
+        "correct": 1
+      },
+      "UNSPECIFIED": {
+        "n": 3,
+        "correct": 3
+      }
+    },
+    "errors": [
+      {
+        "concept": "heart_failure",
+        "sentence": "Acute on chronic systolic heart failure.",
+        "gold": "ACTIVE",
+        "got": "UNSPECIFIED",
+        "assertion": "MENTIONED",
+        "correct": false
+      },
+      {
+        "concept": "copd",
+        "sentence": "History of COPD; hypertension stable.",
+        "gold": "HISTORICAL",
+        "got": "ACTIVE",
+        "assertion": "ACTIVE",
+        "correct": false
+      },
+      {
+        "concept": "acute_mi",
+        "sentence": "Heart attack excluded by blood tests.",
+        "gold": "NEGATED",
+        "got": "UNSPECIFIED",
+        "assertion": "MENTIONED",
+        "correct": false
+      }
+    ],
+    "confusions": [
+      {
+        "gold": "ACTIVE",
+        "got": "UNSPECIFIED",
+        "count": 1
+      },
+      {
+        "gold": "HISTORICAL",
+        "got": "ACTIVE",
+        "count": 1
+      },
+      {
+        "gold": "NEGATED",
+        "got": "UNSPECIFIED",
+        "count": 1
+      }
+    ],
+    "concept_not_matched_in_sentence": []
+  }
+}

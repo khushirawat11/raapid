@@ -1,0 +1,21 @@
+---
+doc_id: DOC-002
+doc_type: encounter_summary
+patient_id: P-1001
+date: 2025-05-12
+title: Cardiology clinic encounter summary
+encounter_type: office_visit
+provider_type: physician
+facility: Synthetic General Hospital
+---
+ENCOUNTER SUMMARY:
+Cardiology clinic visit for follow-up of cardiomyopathy.
+
+HISTORY:
+Patient reports exertional dyspnea climbing one flight of stairs and mild ankle swelling in the evenings. Weight is up 1.5 kg since the last visit.
+
+ASSESSMENT:
+Chronic systolic heart failure with reduced ejection fraction, ongoing, NYHA class II. Echocardiogram shows an ejection fraction of 30%.
+
+PLAN:
+Continue carvedilol 12.5 mg twice daily and sacubitril/valsartan. Daily weights and a 2 gram sodium diet were reviewed.

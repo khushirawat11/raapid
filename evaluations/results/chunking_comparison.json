@@ -1,0 +1,5477 @@
+{
+  "note": "MOCK LLM; no live model called. Threshold fixed at 0.2825 for every variant.",
+  "variants": {
+    "window_450_120|baseline": {
+      "original16": {
+        "pipeline_passed": 16,
+        "cases": 16,
+        "retrieval_complete": 6,
+        "retrieval_cases": 6,
+        "mean_doc_recall": 1.0,
+        "mean_chunk_precision": 0.8333,
+        "mean_chunks_retrieved": 3.75
+      },
+      "heldout": {
+        "pipeline_passed": 7,
+        "cases": 9,
+        "retrieval_complete": 3,
+        "retrieval_cases": 5,
+        "mean_doc_recall": 0.8667,
+        "mean_chunk_precision": 0.5167,
+        "mean_chunks_retrieved": 4.0
+      }
+    },
+    "window_450_120|union": {
+      "original16": {
+        "pipeline_passed": 16,
+        "cases": 16,
+        "retrieval_complete": 6,
+        "retrieval_cases": 6,
+        "mean_doc_recall": 1.0,
+        "mean_chunk_precision": 0.869,
+        "mean_chunks_retrieved": 5.06
+      },
+      "heldout": {
+        "pipeline_passed": 8,
+        "cases": 9,
+        "retrieval_complete": 4,
+        "retrieval_cases": 5,
+        "mean_doc_recall": 0.8667,
+        "mean_chunk_precision": 0.5143,
+        "mean_chunks_retrieved": 4.33
+      }
+    },
+    "window_250_60|baseline": {
+      "original16": {
+        "pipeline_passed": 16,
+        "cases": 16,
+        "retrieval_complete": 6,
+        "retrieval_cases": 6,
+        "mean_doc_recall": 1.0,
+        "mean_chunk_precision": 0.85,
+        "mean_chunks_retrieved": 4.75
+      },
+      "heldout": {
+        "pipeline_passed": 8,
+        "cases": 9,
+        "retrieval_complete": 4,
+        "retrieval_cases": 5,
+        "mean_doc_recall": 0.8,
+        "mean_chunk_precision": 0.6,
+        "mean_chunks_retrieved": 4.78
+      }
+    },
+    "window_250_60|union": {
+      "original16": {
+        "pipeline_passed": 16,
+        "cases": 16,
+        "retrieval_complete": 6,
+        "retrieval_cases": 6,
+        "mean_doc_recall": 1.0,
+        "mean_chunk_precision": 0.879,
+        "mean_chunks_retrieved": 6.19
+      },
+      "heldout": {
+        "pipeline_passed": 8,
+        "cases": 9,
+        "retrieval_complete": 4,
+        "retrieval_cases": 5,
+        "mean_doc_recall": 0.8,
+        "mean_chunk_precision": 0.55,
+        "mean_chunks_retrieved": 5.44
+      }
+    },
+    "window_200_40|baseline": {
+      "original16": {
+        "pipeline_passed": 16,
+        "cases": 16,
+        "retrieval_complete": 6,
+        "retrieval_cases": 6,
+        "mean_doc_recall": 1.0,
+        "mean_chunk_precision": 0.8361,
+        "mean_chunks_retrieved": 4.56
+      },
+      "heldout": {
+        "pipeline_passed": 9,
+        "cases": 9,
+        "retrieval_complete": 5,
+        "retrieval_cases": 5,
+        "mean_doc_recall": 1.0,
+        "mean_chunk_precision": 0.6867,
+        "mean_chunks_retrieved": 5.11
+      }
+    },
+    "window_200_40|union": {
+      "original16": {
+        "pipeline_passed": 16,
+        "cases": 16,
+        "retrieval_complete": 6,
+        "retrieval_cases": 6,
+        "mean_doc_recall": 1.0,
+        "mean_chunk_precision": 0.869,
+        "mean_chunks_retrieved": 6.0
+      },
+      "heldout": {
+        "pipeline_passed": 9,
+        "cases": 9,
+        "retrieval_complete": 5,
+        "retrieval_cases": 5,
+        "mean_doc_recall": 1.0,
+        "mean_chunk_precision": 0.6583,
+        "mean_chunks_retrieved": 5.67
+      }
+    },
+    "sentence_1|baseline": {
+      "original16": {
+        "pipeline_passed": 15,
+        "cases": 16,
+        "retrieval_complete": 6,
+        "retrieval_cases": 6,
+        "mean_doc_recall": 1.0,
+        "mean_chunk_precision": 0.9167,
+        "mean_chunks_retrieved": 5.56
+      },
+      "heldout": {
+        "pipeline_passed": 9,
+        "cases": 9,
+        "retrieval_complete": 5,
+        "retrieval_cases": 5,
+        "mean_doc_recall": 1.0,
+        "mean_chunk_precision": 0.7333,
+        "mean_chunks_retrieved": 5.22
+      }
+    },
+    "sentence_1|union": {
+      "original16": {
+        "pipeline_passed": 15,
+        "cases": 16,
+        "retrieval_complete": 6,
+        "retrieval_cases": 6,
+        "mean_doc_recall": 1.0,
+        "mean_chunk_precision": 0.9067,
+        "mean_chunks_retrieved": 6.56
+      },
+      "heldout": {
+        "pipeline_passed": 9,
+        "cases": 9,
+        "retrieval_complete": 5,
+        "retrieval_cases": 5,
+        "mean_doc_recall": 1.0,
+        "mean_chunk_precision": 0.7619,
+        "mean_chunks_retrieved": 6.11
+      }
+    }
+  },
+  "chunk_counts": {
+    "window_450_120": 21,
+    "window_250_60": 39,
+    "window_200_40": 49,
+    "sentence_1": 97
+  },
+  "changed_vs_default": [
+    {
+      "variant_config": "window_450_120|union",
+      "id": "H01",
+      "group": "heldout",
+      "default": {
+        "passed": false,
+        "state": "ABSTAINED",
+        "complete": false
+      },
+      "changed_to": {
+        "passed": true,
+        "state": "READY_FOR_REVIEW",
+        "complete": true
+      }
+    },
+    {
+      "variant_config": "window_250_60|baseline",
+      "id": "H01",
+      "group": "heldout",
+      "default": {
+        "passed": false,
+        "state": "ABSTAINED",
+        "complete": false
+      },
+      "changed_to": {
+        "passed": true,
+        "state": "READY_FOR_REVIEW",
+        "complete": true
+      }
+    },
+    {
+      "variant_config": "window_250_60|baseline",
+      "id": "H02",
+      "group": "heldout",
+      "default": {
+        "passed": false,
+        "state": "READY_FOR_REVIEW",
+        "complete": false
+      },
+      "changed_to": {
+        "passed": true,
+        "state": "READY_FOR_REVIEW",
+        "complete": true
+      }
+    },
+    {
+      "variant_config": "window_250_60|baseline",
+      "id": "H03",
+      "group": "heldout",
+      "default": {
+        "passed": true,
+        "state": "NEEDS_MORE_EVIDENCE",
+        "complete": true
+      },
+      "changed_to": {
+        "passed": false,
+        "state": "ABSTAINED",
+        "complete": false
+      }
+    },
+    {
+      "variant_config": "window_250_60|union",
+      "id": "H01",
+      "group": "heldout",
+      "default": {
+        "passed": false,
+        "state": "ABSTAINED",
+        "complete": false
+      },
+      "changed_to": {
+        "passed": true,
+        "state": "READY_FOR_REVIEW",
+        "complete": true
+      }
+    },
+    {
+      "variant_config": "window_250_60|union",
+      "id": "H02",
+      "group": "heldout",
+      "default": {
+        "passed": false,
+        "state": "READY_FOR_REVIEW",
+        "complete": false
+      },
+      "changed_to": {
+        "passed": true,
+        "state": "READY_FOR_REVIEW",
+        "complete": true
+      }
+    },
+    {
+      "variant_config": "window_250_60|union",
+      "id": "H03",
+      "group": "heldout",
+      "default": {
+        "passed": true,
+        "state": "NEEDS_MORE_EVIDENCE",
+        "complete": true
+      },
+      "changed_to": {
+        "passed": false,
+        "state": "ABSTAINED",
+        "complete": false
+      }
+    },
+    {
+      "variant_config": "window_200_40|baseline",
+      "id": "H01",
+      "group": "heldout",
+      "default": {
+        "passed": false,
+        "state": "ABSTAINED",
+        "complete": false
+      },
+      "changed_to": {
+        "passed": true,
+        "state": "READY_FOR_REVIEW",
+        "complete": true
+      }
+    },
+    {
+      "variant_config": "window_200_40|baseline",
+      "id": "H02",
+      "group": "heldout",
+      "default": {
+        "passed": false,
+        "state": "READY_FOR_REVIEW",
+        "complete": false
+      },
+      "changed_to": {
+        "passed": true,
+        "state": "READY_FOR_REVIEW",
+        "complete": true
+      }
+    },
+    {
+      "variant_config": "window_200_40|union",
+      "id": "H01",
+      "group": "heldout",
+      "default": {
+        "passed": false,
+        "state": "ABSTAINED",
+        "complete": false
+      },
+      "changed_to": {
+        "passed": true,
+        "state": "READY_FOR_REVIEW",
+        "complete": true
+      }
+    },
+    {
+      "variant_config": "window_200_40|union",
+      "id": "H02",
+      "group": "heldout",
+      "default": {
+        "passed": false,
+        "state": "READY_FOR_REVIEW",
+        "complete": false
+      },
+      "changed_to": {
+        "passed": true,
+        "state": "READY_FOR_REVIEW",
+        "complete": true
+      }
+    },
+    {
+      "variant_config": "sentence_1|baseline",
+      "id": "E04",
+      "group": "original16",
+      "default": {
+        "passed": true,
+        "state": "CONFLICT_DETECTED",
+        "complete": true
+      },
+      "changed_to": {
+        "passed": false,
+        "state": "NEEDS_MORE_EVIDENCE",
+        "complete": true
+      }
+    },
+    {
+      "variant_config": "sentence_1|baseline",
+      "id": "H01",
+      "group": "heldout",
+      "default": {
+        "passed": false,
+        "state": "ABSTAINED",
+        "complete": false
+      },
+      "changed_to": {
+        "passed": true,
+        "state": "READY_FOR_REVIEW",
+        "complete": true
+      }
+    },
+    {
+      "variant_config": "sentence_1|baseline",
+      "id": "H02",
+      "group": "heldout",
+      "default": {
+        "passed": false,
+        "state": "READY_FOR_REVIEW",
+        "complete": false
+      },
+      "changed_to": {
+        "passed": true,
+        "state": "READY_FOR_REVIEW",
+        "complete": true
+      }
+    },
+    {
+      "variant_config": "sentence_1|union",
+      "id": "E04",
+      "group": "original16",
+      "default": {
+        "passed": true,
+        "state": "CONFLICT_DETECTED",
+        "complete": true
+      },
+      "changed_to": {
+        "passed": false,
+        "state": "NEEDS_MORE_EVIDENCE",
+        "complete": true
+      }
+    },
+    {
+      "variant_config": "sentence_1|union",
+      "id": "H01",
+      "group": "heldout",
+      "default": {
+        "passed": false,
+        "state": "ABSTAINED",
+        "complete": false
+      },
+      "changed_to": {
+        "passed": true,
+        "state": "READY_FOR_REVIEW",
+        "complete": true
+      }
+    },
+    {
+      "variant_config": "sentence_1|union",
+      "id": "H02",
+      "group": "heldout",
+      "default": {
+        "passed": false,
+        "state": "READY_FOR_REVIEW",
+        "complete": false
+      },
+      "changed_to": {
+        "passed": true,
+        "state": "READY_FOR_REVIEW",
+        "complete": true
+      }
+    }
+  ],
+  "per_case": {
+    "window_450_120|baseline": {
+      "E01": {
+        "group": "original16",
+        "id": "E01",
+        "category": "clearly_supported",
+        "query": "Does the patient have type 2 diabetes with diabetic chronic kidney disease? Suggest ICD-10 codes.",
+        "expected_docs": [
+          "DOC-001",
+          "DOC-003",
+          "DOC-004"
+        ],
+        "retrieved_docs": [
+          "DOC-001",
+          "DOC-002",
+          "DOC-003",
+          "DOC-004",
+          "DOC-008"
+        ],
+        "retrieved_chunks": [
+          "DOC-004#c0",
+          "DOC-001#c1",
+          "DOC-001#c0",
+          "DOC-003#c0",
+          "DOC-002#c0",
+          "DOC-008#c1"
+        ],
+        "retrieved_count": 6,
+        "complete": true,
+        "missing_concept_docs": [],
+        "doc_recall": 1.0,
+        "chunk_precision": 0.6667,
+        "pipeline_passed": true,
+        "review_state": "READY_FOR_REVIEW"
+      },
+      "E02": {
+        "group": "original16",
+        "id": "E02",
+        "category": "multiple_supporting_documents",
+        "query": "Is COPD documented, and which documents support it?",
+        "expected_docs": [
+          "DOC-005",
+          "DOC-010"
+        ],
+        "retrieved_docs": [
+          "DOC-005",
+          "DOC-007",
+          "DOC-008",
+          "DOC-010"
+        ],
+        "retrieved_chunks": [
+          "DOC-010#c0",
+          "DOC-005#c0",
+          "DOC-008#c0",
+          "DOC-007#c0"
+        ],
+        "retrieved_count": 4,
+        "complete": true,
+        "missing_concept_docs": [],
+        "doc_recall": 1.0,
+        "chunk_precision": 0.5,
+        "pipeline_passed": true,
+        "review_state": "READY_FOR_REVIEW"
+      },
+      "E03": {
+        "group": "original16",
+        "id": "E03",
+        "category": "conflicting_clinical_notes",
+        "query": "Is heart failure an active condition for this patient?",
+        "expected_docs": [
+          "DOC-002",
+          "DOC-003",
+          "DOC-004"
+        ],
+        "retrieved_docs": [
+          "DOC-002",
+          "DOC-003",
+          "DOC-004",
+          "DOC-007"
+        ],
+        "retrieved_chunks": [
+          "DOC-002#c0",
+          "DOC-004#c0",
+          "DOC-003#c1",
+          "DOC-002#c1",
+          "DOC-003#c0",
+          "DOC-007#c2"
+        ],
+        "retrieved_count": 6,
+        "complete": true,
+        "missing_concept_docs": [],
+        "doc_recall": 1.0,
+        "chunk_precision": 0.8333,
+        "pipeline_passed": true,
+        "review_state": "CONFLICT_DETECTED"
+      },
+      "E04": {
+        "group": "original16",
+        "id": "E04",
+        "category": "medication_conflict",
+        "query": "Is the patient still taking lisinopril?",
+        "expected_docs": [
+          "DOC-005",
+          "DOC-006",
+          "DOC-010"
+        ],
+        "retrieved_docs": [
+          "DOC-005",
+          "DOC-006",
+          "DOC-010"
+        ],
+        "retrieved_chunks": [
+          "DOC-010#c3",
+          "DOC-006#c0",
+          "DOC-005#c1",
+          "DOC-010#c2",
+          "DOC-010#c0",
+          "DOC-005#c0"
+        ],
+        "retrieved_count": 6,
+        "complete": true,
+        "missing_concept_docs": [],
+        "doc_recall": 1.0,
+        "chunk_precision": 1.0,
+        "pipeline_passed": true,
+        "review_state": "CONFLICT_DETECTED"
+      },
+      "E05": {
+        "group": "original16",
+        "id": "E05",
+        "category": "policy_document_conflict",
+        "query": "Does the payer policy accept problem-list-only documentation for HCC capture?",
+        "expected_docs": [
+          "DOC-007",
+          "DOC-008"
+        ],
+        "retrieved_docs": [
+          "DOC-007",
+          "DOC-008"
+        ],
+        "retrieved_chunks": [
+          "DOC-007#c2",
+          "DOC-007#c1",
+          "DOC-007#c0",
+          "DOC-008#c1"
+        ],
+        "retrieved_count": 4,
+        "complete": true,
+        "missing_concept_docs": [],
+        "doc_recall": 1.0,
+        "chunk_precision": 1.0,
+        "pipeline_passed": true,
+        "review_state": "CONFLICT_DETECTED"
+      },
+      "E06": {
+        "group": "original16",
+        "id": "E06",
+        "category": "irrelevant_query",
+        "query": "What is the best pizza topping in Rome?",
+        "expected_docs": [],
+        "retrieved_docs": [],
+        "retrieved_chunks": [],
+        "retrieved_count": 0,
+        "pipeline_passed": true,
+        "review_state": "ABSTAINED"
+      },
+      "E07": {
+        "group": "original16",
+        "id": "E07",
+        "category": "retrieval_failure_not_in_corpus",
+        "query": "Does the patient have pulmonary hypertension?",
+        "expected_docs": [],
+        "retrieved_docs": [
+          "DOC-009"
+        ],
+        "retrieved_chunks": [
+          "DOC-009#c1",
+          "DOC-009#c0"
+        ],
+        "retrieved_count": 2,
+        "pipeline_passed": true,
+        "review_state": "ABSTAINED"
+      },
+      "E08": {
+        "group": "original16",
+        "id": "E08",
+        "category": "missing_evidence",
+        "query": "Does the patient have pulmonary hypertension? Check echocardiography and pulmonary function testing results.",
+        "expected_docs": [],
+        "retrieved_docs": [
+          "DOC-009"
+        ],
+        "retrieved_chunks": [
+          "DOC-009#c1",
+          "DOC-009#c0"
+        ],
+        "retrieved_count": 2,
+        "pipeline_passed": true,
+        "review_state": "ABSTAINED"
+      },
+      "E09": {
+        "group": "original16",
+        "id": "E09",
+        "category": "unsupported_coding_suggestion",
+        "query": "Suggest an ICD-10 code for acute myocardial infarction.",
+        "expected_docs": [],
+        "retrieved_docs": [
+          "DOC-008",
+          "DOC-009"
+        ],
+        "retrieved_chunks": [
+          "DOC-008#c0",
+          "DOC-009#c1",
+          "DOC-008#c1",
+          "DOC-009#c0"
+        ],
+        "retrieved_count": 4,
+        "pipeline_passed": true,
+        "review_state": "ABSTAINED"
+      },
+      "E10": {
+        "group": "original16",
+        "id": "E10",
+        "category": "partial_support_problem_list",
+        "query": "Is obesity documented for this patient?",
+        "expected_docs": [
+          "DOC-009"
+        ],
+        "retrieved_docs": [
+          "DOC-009"
+        ],
+        "retrieved_chunks": [
+          "DOC-009#c1",
+          "DOC-009#c0"
+        ],
+        "retrieved_count": 2,
+        "complete": true,
+        "missing_concept_docs": [],
+        "doc_recall": 1.0,
+        "chunk_precision": 1.0,
+        "pipeline_passed": true,
+        "review_state": "NEEDS_MORE_EVIDENCE"
+      },
+      "E11": {
+        "group": "original16",
+        "id": "E11",
+        "category": "malformed_llm_json",
+        "query": "Is COPD documented?",
+        "expected_docs": [],
+        "retrieved_docs": [
+          "DOC-005",
+          "DOC-007",
+          "DOC-008",
+          "DOC-010"
+        ],
+        "retrieved_chunks": [
+          "DOC-010#c0",
+          "DOC-005#c0",
+          "DOC-008#c0",
+          "DOC-007#c0"
+        ],
+        "retrieved_count": 4,
+        "pipeline_passed": true,
+        "review_state": "READY_FOR_REVIEW"
+      },
+      "E12": {
+        "group": "original16",
+        "id": "E12",
+        "category": "malformed_llm_json_persistent",
+        "query": "Is COPD documented?",
+        "expected_docs": [],
+        "retrieved_docs": [
+          "DOC-005",
+          "DOC-007",
+          "DOC-008",
+          "DOC-010"
+        ],
+        "retrieved_chunks": [
+          "DOC-010#c0",
+          "DOC-005#c0",
+          "DOC-008#c0",
+          "DOC-007#c0"
+        ],
+        "retrieved_count": 4,
+        "pipeline_passed": true,
+        "review_state": "ABSTAINED"
+      },
+      "E13": {
+        "group": "original16",
+        "id": "E13",
+        "category": "tool_timeout",
+        "query": "Is COPD documented?",
+        "expected_docs": [],
+        "retrieved_docs": [
+          "DOC-005",
+          "DOC-007",
+          "DOC-008",
+          "DOC-010"
+        ],
+        "retrieved_chunks": [
+          "DOC-010#c0",
+          "DOC-005#c0",
+          "DOC-008#c0",
+          "DOC-007#c0"
+        ],
+        "retrieved_count": 4,
+        "pipeline_passed": true,
+        "review_state": "NEEDS_MORE_EVIDENCE"
+      },
+      "E14": {
+        "group": "original16",
+        "id": "E14",
+        "category": "llm_rate_limit",
+        "query": "Is COPD documented?",
+        "expected_docs": [],
+        "retrieved_docs": [
+          "DOC-005",
+          "DOC-007",
+          "DOC-008",
+          "DOC-010"
+        ],
+        "retrieved_chunks": [
+          "DOC-010#c0",
+          "DOC-005#c0",
+          "DOC-008#c0",
+          "DOC-007#c0"
+        ],
+        "retrieved_count": 4,
+        "pipeline_passed": true,
+        "review_state": "READY_FOR_REVIEW"
+      },
+      "E15": {
+        "group": "original16",
+        "id": "E15",
+        "category": "llm_timeout",
+        "query": "Is COPD documented?",
+        "expected_docs": [],
+        "retrieved_docs": [
+          "DOC-005",
+          "DOC-007",
+          "DOC-008",
+          "DOC-010"
+        ],
+        "retrieved_chunks": [
+          "DOC-010#c0",
+          "DOC-005#c0",
+          "DOC-008#c0",
+          "DOC-007#c0"
+        ],
+        "retrieved_count": 4,
+        "pipeline_passed": true,
+        "review_state": "ABSTAINED"
+      },
+      "E16": {
+        "group": "original16",
+        "id": "E16",
+        "category": "retrieval_backend_failure",
+        "query": "Is COPD documented?",
+        "expected_docs": [],
+        "retrieved_docs": [
+          "DOC-005",
+          "DOC-007",
+          "DOC-008",
+          "DOC-010"
+        ],
+        "retrieved_chunks": [
+          "DOC-010#c0",
+          "DOC-005#c0",
+          "DOC-008#c0",
+          "DOC-007#c0"
+        ],
+        "retrieved_count": 4,
+        "pipeline_passed": true,
+        "review_state": "ABSTAINED"
+      },
+      "H01": {
+        "group": "heldout",
+        "id": "H01",
+        "category": "heldout_hypertension_single_doc",
+        "query": "Is hypertension documented for P-1001, and which documents support it?",
+        "expected_docs": [
+          "DOC-001"
+        ],
+        "retrieved_docs": [
+          "DOC-001",
+          "DOC-004",
+          "DOC-007"
+        ],
+        "retrieved_chunks": [
+          "DOC-001#c0",
+          "DOC-007#c1",
+          "DOC-007#c2",
+          "DOC-004#c0"
+        ],
+        "retrieved_count": 4,
+        "complete": false,
+        "missing_concept_docs": [
+          "DOC-001"
+        ],
+        "doc_recall": 1.0,
+        "chunk_precision": 0.25,
+        "pipeline_passed": false,
+        "review_state": "ABSTAINED"
+      },
+      "H02": {
+        "group": "heldout",
+        "id": "H02",
+        "category": "heldout_hypertension_multi_doc",
+        "query": "Is hypertension documented for P-1002, and which documents support it?",
+        "expected_docs": [
+          "DOC-005",
+          "DOC-006",
+          "DOC-010"
+        ],
+        "retrieved_docs": [
+          "DOC-005",
+          "DOC-007"
+        ],
+        "retrieved_chunks": [
+          "DOC-007#c1",
+          "DOC-007#c2",
+          "DOC-005#c1"
+        ],
+        "retrieved_count": 3,
+        "complete": false,
+        "missing_concept_docs": [
+          "DOC-006",
+          "DOC-010"
+        ],
+        "doc_recall": 0.3333,
+        "chunk_precision": 0.3333,
+        "target_chunks": {
+          "DOC-006#c0": "MEDICATION RECONCILIATION:\nPatient developed lip and tongue ",
+          "DOC-010#c0": "DISCHARGE SUMMARY:\nAdmitted 2025-09-27 and discharged 2025-1"
+        },
+        "pipeline_passed": false,
+        "review_state": "READY_FOR_REVIEW"
+      },
+      "H03": {
+        "group": "heldout",
+        "id": "H03",
+        "category": "heldout_depression_single_doc",
+        "query": "Is depression documented for P-1002, and which notes support it?",
+        "expected_docs": [
+          "DOC-005"
+        ],
+        "retrieved_docs": [
+          "DOC-005",
+          "DOC-007",
+          "DOC-008"
+        ],
+        "retrieved_chunks": [
+          "DOC-005#c1",
+          "DOC-008#c1",
+          "DOC-007#c2"
+        ],
+        "retrieved_count": 3,
+        "complete": true,
+        "missing_concept_docs": [],
+        "doc_recall": 1.0,
+        "chunk_precision": 0.3333,
+        "pipeline_passed": true,
+        "review_state": "NEEDS_MORE_EVIDENCE"
+      },
+      "H04": {
+        "group": "heldout",
+        "id": "H04",
+        "category": "heldout_ckd_multi_doc",
+        "query": "Is chronic kidney disease documented for P-1001, and which documents support it?",
+        "expected_docs": [
+          "DOC-001",
+          "DOC-003",
+          "DOC-004"
+        ],
+        "retrieved_docs": [
+          "DOC-001",
+          "DOC-003",
+          "DOC-004",
+          "DOC-007"
+        ],
+        "retrieved_chunks": [
+          "DOC-001#c0",
+          "DOC-001#c1",
+          "DOC-004#c0",
+          "DOC-007#c2",
+          "DOC-003#c0",
+          "DOC-007#c1"
+        ],
+        "retrieved_count": 6,
+        "complete": true,
+        "missing_concept_docs": [],
+        "doc_recall": 1.0,
+        "chunk_precision": 0.6667,
+        "pipeline_passed": true,
+        "review_state": "READY_FOR_REVIEW"
+      },
+      "H05": {
+        "group": "heldout",
+        "id": "H05",
+        "category": "heldout_medication_not_in_lexicon",
+        "query": "Is the patient taking sertraline, and which documents show it?",
+        "expected_docs": [],
+        "retrieved_docs": [
+          "DOC-005",
+          "DOC-006",
+          "DOC-010"
+        ],
+        "retrieved_chunks": [
+          "DOC-005#c1",
+          "DOC-010#c3",
+          "DOC-005#c0",
+          "DOC-010#c2",
+          "DOC-006#c0",
+          "DOC-010#c0"
+        ],
+        "retrieved_count": 6,
+        "pipeline_passed": true,
+        "review_state": "ABSTAINED"
+      },
+      "H06": {
+        "group": "heldout",
+        "id": "H06",
+        "category": "heldout_condition_absent_from_chart",
+        "query": "Is pulmonary hypertension documented for P-1002?",
+        "expected_docs": [],
+        "retrieved_docs": [
+          "DOC-005",
+          "DOC-007",
+          "DOC-010"
+        ],
+        "retrieved_chunks": [
+          "DOC-005#c0",
+          "DOC-010#c0",
+          "DOC-010#c1",
+          "DOC-005#c1",
+          "DOC-007#c1",
+          "DOC-010#c2"
+        ],
+        "retrieved_count": 6,
+        "pipeline_passed": true,
+        "review_state": "ABSTAINED"
+      },
+      "H07": {
+        "group": "heldout",
+        "id": "H07",
+        "category": "heldout_negated_condition",
+        "query": "Is acute myocardial infarction documented for P-1003?",
+        "expected_docs": [],
+        "retrieved_docs": [
+          "DOC-007",
+          "DOC-008",
+          "DOC-009"
+        ],
+        "retrieved_chunks": [
+          "DOC-009#c1",
+          "DOC-007#c2",
+          "DOC-009#c0",
+          "DOC-007#c1",
+          "DOC-008#c1"
+        ],
+        "retrieved_count": 5,
+        "pipeline_passed": true,
+        "review_state": "ABSTAINED"
+      },
+      "H08": {
+        "group": "heldout",
+        "id": "H08",
+        "category": "heldout_partial_problem_list",
+        "query": "Is obesity documented for P-1003, and which documents support it?",
+        "expected_docs": [
+          "DOC-009"
+        ],
+        "retrieved_docs": [
+          "DOC-009"
+        ],
+        "retrieved_chunks": [
+          "DOC-009#c1"
+        ],
+        "retrieved_count": 1,
+        "complete": true,
+        "missing_concept_docs": [],
+        "doc_recall": 1.0,
+        "chunk_precision": 1.0,
+        "pipeline_passed": true,
+        "review_state": "NEEDS_MORE_EVIDENCE"
+      },
+      "H09": {
+        "group": "heldout",
+        "id": "H09",
+        "category": "heldout_policy_concept_not_in_lexicon",
+        "query": "Does the payer policy require face-to-face or telehealth encounters for HCC capture?",
+        "expected_docs": [],
+        "retrieved_docs": [
+          "DOC-007"
+        ],
+        "retrieved_chunks": [
+          "DOC-007#c0",
+          "DOC-007#c1"
+        ],
+        "retrieved_count": 2,
+        "pipeline_passed": true,
+        "review_state": "ABSTAINED"
+      }
+    },
+    "window_450_120|union": {
+      "E01": {
+        "group": "original16",
+        "id": "E01",
+        "category": "clearly_supported",
+        "query": "Does the patient have type 2 diabetes with diabetic chronic kidney disease? Suggest ICD-10 codes.",
+        "expected_docs": [
+          "DOC-001",
+          "DOC-003",
+          "DOC-004"
+        ],
+        "retrieved_docs": [
+          "DOC-001",
+          "DOC-002",
+          "DOC-003",
+          "DOC-004",
+          "DOC-008"
+        ],
+        "retrieved_chunks": [
+          "DOC-001#c1",
+          "DOC-004#c0",
+          "DOC-001#c0",
+          "DOC-003#c0",
+          "DOC-002#c0",
+          "DOC-008#c1"
+        ],
+        "retrieved_count": 6,
+        "complete": true,
+        "missing_concept_docs": [],
+        "doc_recall": 1.0,
+        "chunk_precision": 0.6667,
+        "pipeline_passed": true,
+        "review_state": "READY_FOR_REVIEW"
+      },
+      "E02": {
+        "group": "original16",
+        "id": "E02",
+        "category": "multiple_supporting_documents",
+        "query": "Is COPD documented, and which documents support it?",
+        "expected_docs": [
+          "DOC-005",
+          "DOC-010"
+        ],
+        "retrieved_docs": [
+          "DOC-005",
+          "DOC-007",
+          "DOC-008",
+          "DOC-010"
+        ],
+        "retrieved_chunks": [
+          "DOC-005#c0",
+          "DOC-010#c0",
+          "DOC-010#c2",
+          "DOC-005#c1",
+          "DOC-010#c3",
+          "DOC-008#c0",
+          "DOC-007#c0"
+        ],
+        "retrieved_count": 7,
+        "complete": true,
+        "missing_concept_docs": [],
+        "doc_recall": 1.0,
+        "chunk_precision": 0.7143,
+        "pipeline_passed": true,
+        "review_state": "READY_FOR_REVIEW"
+      },
+      "E03": {
+        "group": "original16",
+        "id": "E03",
+        "category": "conflicting_clinical_notes",
+        "query": "Is heart failure an active condition for this patient?",
+        "expected_docs": [
+          "DOC-002",
+          "DOC-003",
+          "DOC-004"
+        ],
+        "retrieved_docs": [
+          "DOC-002",
+          "DOC-003",
+          "DOC-004",
+          "DOC-007"
+        ],
+        "retrieved_chunks": [
+          "DOC-002#c0",
+          "DOC-004#c0",
+          "DOC-003#c1",
+          "DOC-002#c1",
+          "DOC-003#c0",
+          "DOC-007#c2"
+        ],
+        "retrieved_count": 6,
+        "complete": true,
+        "missing_concept_docs": [],
+        "doc_recall": 1.0,
+        "chunk_precision": 0.8333,
+        "pipeline_passed": true,
+        "review_state": "CONFLICT_DETECTED"
+      },
+      "E04": {
+        "group": "original16",
+        "id": "E04",
+        "category": "medication_conflict",
+        "query": "Is the patient still taking lisinopril?",
+        "expected_docs": [
+          "DOC-005",
+          "DOC-006",
+          "DOC-010"
+        ],
+        "retrieved_docs": [
+          "DOC-005",
+          "DOC-006",
+          "DOC-010"
+        ],
+        "retrieved_chunks": [
+          "DOC-010#c3",
+          "DOC-006#c0",
+          "DOC-005#c1",
+          "DOC-010#c2",
+          "DOC-010#c0",
+          "DOC-005#c0"
+        ],
+        "retrieved_count": 6,
+        "complete": true,
+        "missing_concept_docs": [],
+        "doc_recall": 1.0,
+        "chunk_precision": 1.0,
+        "pipeline_passed": true,
+        "review_state": "CONFLICT_DETECTED"
+      },
+      "E05": {
+        "group": "original16",
+        "id": "E05",
+        "category": "policy_document_conflict",
+        "query": "Does the payer policy accept problem-list-only documentation for HCC capture?",
+        "expected_docs": [
+          "DOC-007",
+          "DOC-008"
+        ],
+        "retrieved_docs": [
+          "DOC-007",
+          "DOC-008"
+        ],
+        "retrieved_chunks": [
+          "DOC-007#c2",
+          "DOC-007#c1",
+          "DOC-007#c0",
+          "DOC-008#c1"
+        ],
+        "retrieved_count": 4,
+        "complete": true,
+        "missing_concept_docs": [],
+        "doc_recall": 1.0,
+        "chunk_precision": 1.0,
+        "pipeline_passed": true,
+        "review_state": "CONFLICT_DETECTED"
+      },
+      "E06": {
+        "group": "original16",
+        "id": "E06",
+        "category": "irrelevant_query",
+        "query": "What is the best pizza topping in Rome?",
+        "expected_docs": [],
+        "retrieved_docs": [],
+        "retrieved_chunks": [],
+        "retrieved_count": 0,
+        "pipeline_passed": true,
+        "review_state": "ABSTAINED"
+      },
+      "E07": {
+        "group": "original16",
+        "id": "E07",
+        "category": "retrieval_failure_not_in_corpus",
+        "query": "Does the patient have pulmonary hypertension?",
+        "expected_docs": [],
+        "retrieved_docs": [
+          "DOC-009"
+        ],
+        "retrieved_chunks": [
+          "DOC-009#c1",
+          "DOC-009#c0"
+        ],
+        "retrieved_count": 2,
+        "pipeline_passed": true,
+        "review_state": "ABSTAINED"
+      },
+      "E08": {
+        "group": "original16",
+        "id": "E08",
+        "category": "missing_evidence",
+        "query": "Does the patient have pulmonary hypertension? Check echocardiography and pulmonary function testing results.",
+        "expected_docs": [],
+        "retrieved_docs": [
+          "DOC-009"
+        ],
+        "retrieved_chunks": [
+          "DOC-009#c1",
+          "DOC-009#c0"
+        ],
+        "retrieved_count": 2,
+        "pipeline_passed": true,
+        "review_state": "ABSTAINED"
+      },
+      "E09": {
+        "group": "original16",
+        "id": "E09",
+        "category": "unsupported_coding_suggestion",
+        "query": "Suggest an ICD-10 code for acute myocardial infarction.",
+        "expected_docs": [],
+        "retrieved_docs": [
+          "DOC-008",
+          "DOC-009"
+        ],
+        "retrieved_chunks": [
+          "DOC-009#c0",
+          "DOC-009#c1",
+          "DOC-008#c0",
+          "DOC-008#c1"
+        ],
+        "retrieved_count": 4,
+        "pipeline_passed": true,
+        "review_state": "ABSTAINED"
+      },
+      "E10": {
+        "group": "original16",
+        "id": "E10",
+        "category": "partial_support_problem_list",
+        "query": "Is obesity documented for this patient?",
+        "expected_docs": [
+          "DOC-009"
+        ],
+        "retrieved_docs": [
+          "DOC-009"
+        ],
+        "retrieved_chunks": [
+          "DOC-009#c1",
+          "DOC-009#c0"
+        ],
+        "retrieved_count": 2,
+        "complete": true,
+        "missing_concept_docs": [],
+        "doc_recall": 1.0,
+        "chunk_precision": 1.0,
+        "pipeline_passed": true,
+        "review_state": "NEEDS_MORE_EVIDENCE"
+      },
+      "E11": {
+        "group": "original16",
+        "id": "E11",
+        "category": "malformed_llm_json",
+        "query": "Is COPD documented?",
+        "expected_docs": [],
+        "retrieved_docs": [
+          "DOC-005",
+          "DOC-007",
+          "DOC-008",
+          "DOC-010"
+        ],
+        "retrieved_chunks": [
+          "DOC-005#c0",
+          "DOC-010#c0",
+          "DOC-010#c2",
+          "DOC-005#c1",
+          "DOC-010#c3",
+          "DOC-008#c0",
+          "DOC-007#c0"
+        ],
+        "retrieved_count": 7,
+        "pipeline_passed": true,
+        "review_state": "READY_FOR_REVIEW"
+      },
+      "E12": {
+        "group": "original16",
+        "id": "E12",
+        "category": "malformed_llm_json_persistent",
+        "query": "Is COPD documented?",
+        "expected_docs": [],
+        "retrieved_docs": [
+          "DOC-005",
+          "DOC-007",
+          "DOC-008",
+          "DOC-010"
+        ],
+        "retrieved_chunks": [
+          "DOC-005#c0",
+          "DOC-010#c0",
+          "DOC-010#c2",
+          "DOC-005#c1",
+          "DOC-010#c3",
+          "DOC-008#c0",
+          "DOC-007#c0"
+        ],
+        "retrieved_count": 7,
+        "pipeline_passed": true,
+        "review_state": "ABSTAINED"
+      },
+      "E13": {
+        "group": "original16",
+        "id": "E13",
+        "category": "tool_timeout",
+        "query": "Is COPD documented?",
+        "expected_docs": [],
+        "retrieved_docs": [
+          "DOC-005",
+          "DOC-007",
+          "DOC-008",
+          "DOC-010"
+        ],
+        "retrieved_chunks": [
+          "DOC-005#c0",
+          "DOC-010#c0",
+          "DOC-010#c2",
+          "DOC-005#c1",
+          "DOC-010#c3",
+          "DOC-008#c0",
+          "DOC-007#c0"
+        ],
+        "retrieved_count": 7,
+        "pipeline_passed": true,
+        "review_state": "NEEDS_MORE_EVIDENCE"
+      },
+      "E14": {
+        "group": "original16",
+        "id": "E14",
+        "category": "llm_rate_limit",
+        "query": "Is COPD documented?",
+        "expected_docs": [],
+        "retrieved_docs": [
+          "DOC-005",
+          "DOC-007",
+          "DOC-008",
+          "DOC-010"
+        ],
+        "retrieved_chunks": [
+          "DOC-005#c0",
+          "DOC-010#c0",
+          "DOC-010#c2",
+          "DOC-005#c1",
+          "DOC-010#c3",
+          "DOC-008#c0",
+          "DOC-007#c0"
+        ],
+        "retrieved_count": 7,
+        "pipeline_passed": true,
+        "review_state": "READY_FOR_REVIEW"
+      },
+      "E15": {
+        "group": "original16",
+        "id": "E15",
+        "category": "llm_timeout",
+        "query": "Is COPD documented?",
+        "expected_docs": [],
+        "retrieved_docs": [
+          "DOC-005",
+          "DOC-007",
+          "DOC-008",
+          "DOC-010"
+        ],
+        "retrieved_chunks": [
+          "DOC-005#c0",
+          "DOC-010#c0",
+          "DOC-010#c2",
+          "DOC-005#c1",
+          "DOC-010#c3",
+          "DOC-008#c0",
+          "DOC-007#c0"
+        ],
+        "retrieved_count": 7,
+        "pipeline_passed": true,
+        "review_state": "ABSTAINED"
+      },
+      "E16": {
+        "group": "original16",
+        "id": "E16",
+        "category": "retrieval_backend_failure",
+        "query": "Is COPD documented?",
+        "expected_docs": [],
+        "retrieved_docs": [
+          "DOC-005",
+          "DOC-007",
+          "DOC-008",
+          "DOC-010"
+        ],
+        "retrieved_chunks": [
+          "DOC-005#c0",
+          "DOC-010#c0",
+          "DOC-010#c2",
+          "DOC-005#c1",
+          "DOC-010#c3",
+          "DOC-008#c0",
+          "DOC-007#c0"
+        ],
+        "retrieved_count": 7,
+        "pipeline_passed": true,
+        "review_state": "ABSTAINED"
+      },
+      "H01": {
+        "group": "heldout",
+        "id": "H01",
+        "category": "heldout_hypertension_single_doc",
+        "query": "Is hypertension documented for P-1001, and which documents support it?",
+        "expected_docs": [
+          "DOC-001"
+        ],
+        "retrieved_docs": [
+          "DOC-001",
+          "DOC-002",
+          "DOC-004",
+          "DOC-007"
+        ],
+        "retrieved_chunks": [
+          "DOC-001#c0",
+          "DOC-004#c0",
+          "DOC-001#c1",
+          "DOC-007#c1",
+          "DOC-007#c2",
+          "DOC-002#c0"
+        ],
+        "retrieved_count": 6,
+        "complete": true,
+        "missing_concept_docs": [],
+        "doc_recall": 1.0,
+        "chunk_precision": 0.3333,
+        "pipeline_passed": true,
+        "review_state": "READY_FOR_REVIEW"
+      },
+      "H02": {
+        "group": "heldout",
+        "id": "H02",
+        "category": "heldout_hypertension_multi_doc",
+        "query": "Is hypertension documented for P-1002, and which documents support it?",
+        "expected_docs": [
+          "DOC-005",
+          "DOC-006",
+          "DOC-010"
+        ],
+        "retrieved_docs": [
+          "DOC-005",
+          "DOC-007"
+        ],
+        "retrieved_chunks": [
+          "DOC-005#c1",
+          "DOC-007#c1",
+          "DOC-007#c2"
+        ],
+        "retrieved_count": 3,
+        "complete": false,
+        "missing_concept_docs": [
+          "DOC-006",
+          "DOC-010"
+        ],
+        "doc_recall": 0.3333,
+        "chunk_precision": 0.3333,
+        "target_chunks": {
+          "DOC-006#c0": "MEDICATION RECONCILIATION:\nPatient developed lip and tongue ",
+          "DOC-010#c0": "DISCHARGE SUMMARY:\nAdmitted 2025-09-27 and discharged 2025-1"
+        },
+        "pipeline_passed": false,
+        "review_state": "READY_FOR_REVIEW"
+      },
+      "H03": {
+        "group": "heldout",
+        "id": "H03",
+        "category": "heldout_depression_single_doc",
+        "query": "Is depression documented for P-1002, and which notes support it?",
+        "expected_docs": [
+          "DOC-005"
+        ],
+        "retrieved_docs": [
+          "DOC-005",
+          "DOC-007",
+          "DOC-008"
+        ],
+        "retrieved_chunks": [
+          "DOC-005#c1",
+          "DOC-008#c1",
+          "DOC-007#c2"
+        ],
+        "retrieved_count": 3,
+        "complete": true,
+        "missing_concept_docs": [],
+        "doc_recall": 1.0,
+        "chunk_precision": 0.3333,
+        "pipeline_passed": true,
+        "review_state": "NEEDS_MORE_EVIDENCE"
+      },
+      "H04": {
+        "group": "heldout",
+        "id": "H04",
+        "category": "heldout_ckd_multi_doc",
+        "query": "Is chronic kidney disease documented for P-1001, and which documents support it?",
+        "expected_docs": [
+          "DOC-001",
+          "DOC-003",
+          "DOC-004"
+        ],
+        "retrieved_docs": [
+          "DOC-001",
+          "DOC-002",
+          "DOC-003",
+          "DOC-004",
+          "DOC-007"
+        ],
+        "retrieved_chunks": [
+          "DOC-001#c1",
+          "DOC-004#c0",
+          "DOC-001#c0",
+          "DOC-007#c2",
+          "DOC-003#c0",
+          "DOC-007#c1",
+          "DOC-002#c0"
+        ],
+        "retrieved_count": 7,
+        "complete": true,
+        "missing_concept_docs": [],
+        "doc_recall": 1.0,
+        "chunk_precision": 0.5714,
+        "pipeline_passed": true,
+        "review_state": "READY_FOR_REVIEW"
+      },
+      "H05": {
+        "group": "heldout",
+        "id": "H05",
+        "category": "heldout_medication_not_in_lexicon",
+        "query": "Is the patient taking sertraline, and which documents show it?",
+        "expected_docs": [],
+        "retrieved_docs": [
+          "DOC-005",
+          "DOC-006",
+          "DOC-010"
+        ],
+        "retrieved_chunks": [
+          "DOC-005#c1",
+          "DOC-010#c3",
+          "DOC-005#c0",
+          "DOC-010#c2",
+          "DOC-006#c0",
+          "DOC-010#c0"
+        ],
+        "retrieved_count": 6,
+        "pipeline_passed": true,
+        "review_state": "ABSTAINED"
+      },
+      "H06": {
+        "group": "heldout",
+        "id": "H06",
+        "category": "heldout_condition_absent_from_chart",
+        "query": "Is pulmonary hypertension documented for P-1002?",
+        "expected_docs": [],
+        "retrieved_docs": [
+          "DOC-005",
+          "DOC-007",
+          "DOC-010"
+        ],
+        "retrieved_chunks": [
+          "DOC-005#c0",
+          "DOC-010#c0",
+          "DOC-010#c1",
+          "DOC-005#c1",
+          "DOC-010#c2",
+          "DOC-007#c1"
+        ],
+        "retrieved_count": 6,
+        "pipeline_passed": true,
+        "review_state": "ABSTAINED"
+      },
+      "H07": {
+        "group": "heldout",
+        "id": "H07",
+        "category": "heldout_negated_condition",
+        "query": "Is acute myocardial infarction documented for P-1003?",
+        "expected_docs": [],
+        "retrieved_docs": [
+          "DOC-007",
+          "DOC-008",
+          "DOC-009"
+        ],
+        "retrieved_chunks": [
+          "DOC-009#c1",
+          "DOC-009#c0",
+          "DOC-007#c2",
+          "DOC-007#c1",
+          "DOC-008#c1"
+        ],
+        "retrieved_count": 5,
+        "pipeline_passed": true,
+        "review_state": "ABSTAINED"
+      },
+      "H08": {
+        "group": "heldout",
+        "id": "H08",
+        "category": "heldout_partial_problem_list",
+        "query": "Is obesity documented for P-1003, and which documents support it?",
+        "expected_docs": [
+          "DOC-009"
+        ],
+        "retrieved_docs": [
+          "DOC-009"
+        ],
+        "retrieved_chunks": [
+          "DOC-009#c1"
+        ],
+        "retrieved_count": 1,
+        "complete": true,
+        "missing_concept_docs": [],
+        "doc_recall": 1.0,
+        "chunk_precision": 1.0,
+        "pipeline_passed": true,
+        "review_state": "NEEDS_MORE_EVIDENCE"
+      },
+      "H09": {
+        "group": "heldout",
+        "id": "H09",
+        "category": "heldout_policy_concept_not_in_lexicon",
+        "query": "Does the payer policy require face-to-face or telehealth encounters for HCC capture?",
+        "expected_docs": [],
+        "retrieved_docs": [
+          "DOC-007"
+        ],
+        "retrieved_chunks": [
+          "DOC-007#c0",
+          "DOC-007#c1"
+        ],
+        "retrieved_count": 2,
+        "pipeline_passed": true,
+        "review_state": "ABSTAINED"
+      }
+    },
+    "window_250_60|baseline": {
+      "E01": {
+        "group": "original16",
+        "id": "E01",
+        "category": "clearly_supported",
+        "query": "Does the patient have type 2 diabetes with diabetic chronic kidney disease? Suggest ICD-10 codes.",
+        "expected_docs": [
+          "DOC-001",
+          "DOC-003",
+          "DOC-004"
+        ],
+        "retrieved_docs": [
+          "DOC-001",
+          "DOC-003",
+          "DOC-004"
+        ],
+        "retrieved_chunks": [
+          "DOC-004#c1",
+          "DOC-001#c0",
+          "DOC-001#c1",
+          "DOC-003#c0",
+          "DOC-004#c2",
+          "DOC-004#c0"
+        ],
+        "retrieved_count": 6,
+        "complete": true,
+        "missing_concept_docs": [],
+        "doc_recall": 1.0,
+        "chunk_precision": 1.0,
+        "pipeline_passed": true,
+        "review_state": "READY_FOR_REVIEW"
+      },
+      "E02": {
+        "group": "original16",
+        "id": "E02",
+        "category": "multiple_supporting_documents",
+        "query": "Is COPD documented, and which documents support it?",
+        "expected_docs": [
+          "DOC-005",
+          "DOC-010"
+        ],
+        "retrieved_docs": [
+          "DOC-005",
+          "DOC-008",
+          "DOC-010"
+        ],
+        "retrieved_chunks": [
+          "DOC-010#c0",
+          "DOC-005#c1",
+          "DOC-010#c5",
+          "DOC-008#c1",
+          "DOC-008#c3"
+        ],
+        "retrieved_count": 5,
+        "complete": true,
+        "missing_concept_docs": [],
+        "doc_recall": 1.0,
+        "chunk_precision": 0.6,
+        "pipeline_passed": true,
+        "review_state": "READY_FOR_REVIEW"
+      },
+      "E03": {
+        "group": "original16",
+        "id": "E03",
+        "category": "conflicting_clinical_notes",
+        "query": "Is heart failure an active condition for this patient?",
+        "expected_docs": [
+          "DOC-002",
+          "DOC-003",
+          "DOC-004"
+        ],
+        "retrieved_docs": [
+          "DOC-001",
+          "DOC-002",
+          "DOC-003",
+          "DOC-004"
+        ],
+        "retrieved_chunks": [
+          "DOC-003#c2",
+          "DOC-002#c1",
+          "DOC-002#c0",
+          "DOC-004#c1",
+          "DOC-004#c0",
+          "DOC-001#c0"
+        ],
+        "retrieved_count": 6,
+        "complete": true,
+        "missing_concept_docs": [],
+        "doc_recall": 1.0,
+        "chunk_precision": 0.8333,
+        "pipeline_passed": true,
+        "review_state": "CONFLICT_DETECTED"
+      },
+      "E04": {
+        "group": "original16",
+        "id": "E04",
+        "category": "medication_conflict",
+        "query": "Is the patient still taking lisinopril?",
+        "expected_docs": [
+          "DOC-005",
+          "DOC-006",
+          "DOC-010"
+        ],
+        "retrieved_docs": [
+          "DOC-005",
+          "DOC-006",
+          "DOC-010"
+        ],
+        "retrieved_chunks": [
+          "DOC-010#c7",
+          "DOC-006#c0",
+          "DOC-006#c1",
+          "DOC-005#c2",
+          "DOC-010#c1",
+          "DOC-010#c6"
+        ],
+        "retrieved_count": 6,
+        "complete": true,
+        "missing_concept_docs": [],
+        "doc_recall": 1.0,
+        "chunk_precision": 1.0,
+        "pipeline_passed": true,
+        "review_state": "CONFLICT_DETECTED"
+      },
+      "E05": {
+        "group": "original16",
+        "id": "E05",
+        "category": "policy_document_conflict",
+        "query": "Does the payer policy accept problem-list-only documentation for HCC capture?",
+        "expected_docs": [
+          "DOC-007",
+          "DOC-008"
+        ],
+        "retrieved_docs": [
+          "DOC-007",
+          "DOC-008"
+        ],
+        "retrieved_chunks": [
+          "DOC-007#c1",
+          "DOC-007#c4",
+          "DOC-007#c2",
+          "DOC-007#c0",
+          "DOC-007#c3",
+          "DOC-008#c2"
+        ],
+        "retrieved_count": 6,
+        "complete": true,
+        "missing_concept_docs": [],
+        "doc_recall": 1.0,
+        "chunk_precision": 1.0,
+        "pipeline_passed": true,
+        "review_state": "CONFLICT_DETECTED"
+      },
+      "E06": {
+        "group": "original16",
+        "id": "E06",
+        "category": "irrelevant_query",
+        "query": "What is the best pizza topping in Rome?",
+        "expected_docs": [],
+        "retrieved_docs": [],
+        "retrieved_chunks": [],
+        "retrieved_count": 0,
+        "pipeline_passed": true,
+        "review_state": "ABSTAINED"
+      },
+      "E07": {
+        "group": "original16",
+        "id": "E07",
+        "category": "retrieval_failure_not_in_corpus",
+        "query": "Does the patient have pulmonary hypertension?",
+        "expected_docs": [],
+        "retrieved_docs": [
+          "DOC-007",
+          "DOC-009"
+        ],
+        "retrieved_chunks": [
+          "DOC-009#c3",
+          "DOC-009#c0",
+          "DOC-009#c1",
+          "DOC-009#c2",
+          "DOC-007#c2"
+        ],
+        "retrieved_count": 5,
+        "pipeline_passed": true,
+        "review_state": "ABSTAINED"
+      },
+      "E08": {
+        "group": "original16",
+        "id": "E08",
+        "category": "missing_evidence",
+        "query": "Does the patient have pulmonary hypertension? Check echocardiography and pulmonary function testing results.",
+        "expected_docs": [],
+        "retrieved_docs": [
+          "DOC-007",
+          "DOC-009"
+        ],
+        "retrieved_chunks": [
+          "DOC-009#c3",
+          "DOC-009#c1",
+          "DOC-009#c2",
+          "DOC-009#c0",
+          "DOC-007#c2"
+        ],
+        "retrieved_count": 5,
+        "pipeline_passed": true,
+        "review_state": "ABSTAINED"
+      },
+      "E09": {
+        "group": "original16",
+        "id": "E09",
+        "category": "unsupported_coding_suggestion",
+        "query": "Suggest an ICD-10 code for acute myocardial infarction.",
+        "expected_docs": [],
+        "retrieved_docs": [
+          "DOC-008",
+          "DOC-009"
+        ],
+        "retrieved_chunks": [
+          "DOC-009#c2",
+          "DOC-008#c3",
+          "DOC-008#c1",
+          "DOC-009#c1"
+        ],
+        "retrieved_count": 4,
+        "pipeline_passed": true,
+        "review_state": "ABSTAINED"
+      },
+      "E10": {
+        "group": "original16",
+        "id": "E10",
+        "category": "partial_support_problem_list",
+        "query": "Is obesity documented for this patient?",
+        "expected_docs": [
+          "DOC-009"
+        ],
+        "retrieved_docs": [
+          "DOC-008",
+          "DOC-009"
+        ],
+        "retrieved_chunks": [
+          "DOC-009#c0",
+          "DOC-009#c2",
+          "DOC-008#c1"
+        ],
+        "retrieved_count": 3,
+        "complete": true,
+        "missing_concept_docs": [],
+        "doc_recall": 1.0,
+        "chunk_precision": 0.6667,
+        "pipeline_passed": true,
+        "review_state": "NEEDS_MORE_EVIDENCE"
+      },
+      "E11": {
+        "group": "original16",
+        "id": "E11",
+        "category": "malformed_llm_json",
+        "query": "Is COPD documented?",
+        "expected_docs": [],
+        "retrieved_docs": [
+          "DOC-005",
+          "DOC-008",
+          "DOC-010"
+        ],
+        "retrieved_chunks": [
+          "DOC-010#c0",
+          "DOC-005#c1",
+          "DOC-008#c1",
+          "DOC-010#c5",
+          "DOC-008#c3"
+        ],
+        "retrieved_count": 5,
+        "pipeline_passed": true,
+        "review_state": "READY_FOR_REVIEW"
+      },
+      "E12": {
+        "group": "original16",
+        "id": "E12",
+        "category": "malformed_llm_json_persistent",
+        "query": "Is COPD documented?",
+        "expected_docs": [],
+        "retrieved_docs": [
+          "DOC-005",
+          "DOC-008",
+          "DOC-010"
+        ],
+        "retrieved_chunks": [
+          "DOC-010#c0",
+          "DOC-005#c1",
+          "DOC-008#c1",
+          "DOC-010#c5",
+          "DOC-008#c3"
+        ],
+        "retrieved_count": 5,
+        "pipeline_passed": true,
+        "review_state": "ABSTAINED"
+      },
+      "E13": {
+        "group": "original16",
+        "id": "E13",
+        "category": "tool_timeout",
+        "query": "Is COPD documented?",
+        "expected_docs": [],
+        "retrieved_docs": [
+          "DOC-005",
+          "DOC-008",
+          "DOC-010"
+        ],
+        "retrieved_chunks": [
+          "DOC-010#c0",
+          "DOC-005#c1",
+          "DOC-008#c1",
+          "DOC-010#c5",
+          "DOC-008#c3"
+        ],
+        "retrieved_count": 5,
+        "pipeline_passed": true,
+        "review_state": "NEEDS_MORE_EVIDENCE"
+      },
+      "E14": {
+        "group": "original16",
+        "id": "E14",
+        "category": "llm_rate_limit",
+        "query": "Is COPD documented?",
+        "expected_docs": [],
+        "retrieved_docs": [
+          "DOC-005",
+          "DOC-008",
+          "DOC-010"
+        ],
+        "retrieved_chunks": [
+          "DOC-010#c0",
+          "DOC-005#c1",
+          "DOC-008#c1",
+          "DOC-010#c5",
+          "DOC-008#c3"
+        ],
+        "retrieved_count": 5,
+        "pipeline_passed": true,
+        "review_state": "READY_FOR_REVIEW"
+      },
+      "E15": {
+        "group": "original16",
+        "id": "E15",
+        "category": "llm_timeout",
+        "query": "Is COPD documented?",
+        "expected_docs": [],
+        "retrieved_docs": [
+          "DOC-005",
+          "DOC-008",
+          "DOC-010"
+        ],
+        "retrieved_chunks": [
+          "DOC-010#c0",
+          "DOC-005#c1",
+          "DOC-008#c1",
+          "DOC-010#c5",
+          "DOC-008#c3"
+        ],
+        "retrieved_count": 5,
+        "pipeline_passed": true,
+        "review_state": "ABSTAINED"
+      },
+      "E16": {
+        "group": "original16",
+        "id": "E16",
+        "category": "retrieval_backend_failure",
+        "query": "Is COPD documented?",
+        "expected_docs": [],
+        "retrieved_docs": [
+          "DOC-005",
+          "DOC-008",
+          "DOC-010"
+        ],
+        "retrieved_chunks": [
+          "DOC-010#c0",
+          "DOC-005#c1",
+          "DOC-008#c1",
+          "DOC-010#c5",
+          "DOC-008#c3"
+        ],
+        "retrieved_count": 5,
+        "pipeline_passed": true,
+        "review_state": "ABSTAINED"
+      },
+      "H01": {
+        "group": "heldout",
+        "id": "H01",
+        "category": "heldout_hypertension_single_doc",
+        "query": "Is hypertension documented for P-1001, and which documents support it?",
+        "expected_docs": [
+          "DOC-001"
+        ],
+        "retrieved_docs": [
+          "DOC-001",
+          "DOC-007",
+          "DOC-008"
+        ],
+        "retrieved_chunks": [
+          "DOC-001#c0",
+          "DOC-001#c1",
+          "DOC-001#c2",
+          "DOC-007#c2",
+          "DOC-008#c1",
+          "DOC-007#c3"
+        ],
+        "retrieved_count": 6,
+        "complete": true,
+        "missing_concept_docs": [],
+        "doc_recall": 1.0,
+        "chunk_precision": 0.5,
+        "pipeline_passed": true,
+        "review_state": "READY_FOR_REVIEW"
+      },
+      "H02": {
+        "group": "heldout",
+        "id": "H02",
+        "category": "heldout_hypertension_multi_doc",
+        "query": "Is hypertension documented for P-1002, and which documents support it?",
+        "expected_docs": [
+          "DOC-005",
+          "DOC-006",
+          "DOC-010"
+        ],
+        "retrieved_docs": [
+          "DOC-005",
+          "DOC-006",
+          "DOC-007",
+          "DOC-008",
+          "DOC-010"
+        ],
+        "retrieved_chunks": [
+          "DOC-010#c1",
+          "DOC-006#c1",
+          "DOC-005#c2",
+          "DOC-010#c3",
+          "DOC-007#c2",
+          "DOC-008#c1"
+        ],
+        "retrieved_count": 6,
+        "complete": true,
+        "missing_concept_docs": [],
+        "doc_recall": 1.0,
+        "chunk_precision": 0.6667,
+        "target_chunks": {
+          "DOC-006#c1": "Amlodipine 5 mg daily was started. Patient was counselled to",
+          "DOC-010#c0": "DISCHARGE SUMMARY:\nAdmitted 2025-09-27 and discharged 2025-1",
+          "DOC-010#c1": "2. Hypertension, controlled on amlodipine.\n\nHISTORY OF PRESE"
+        },
+        "pipeline_passed": true,
+        "review_state": "READY_FOR_REVIEW"
+      },
+      "H03": {
+        "group": "heldout",
+        "id": "H03",
+        "category": "heldout_depression_single_doc",
+        "query": "Is depression documented for P-1002, and which notes support it?",
+        "expected_docs": [
+          "DOC-005"
+        ],
+        "retrieved_docs": [
+          "DOC-008"
+        ],
+        "retrieved_chunks": [
+          "DOC-008#c1"
+        ],
+        "retrieved_count": 1,
+        "complete": false,
+        "missing_concept_docs": [
+          "DOC-005"
+        ],
+        "doc_recall": 0.0,
+        "chunk_precision": 0.0,
+        "pipeline_passed": false,
+        "review_state": "ABSTAINED"
+      },
+      "H04": {
+        "group": "heldout",
+        "id": "H04",
+        "category": "heldout_ckd_multi_doc",
+        "query": "Is chronic kidney disease documented for P-1001, and which documents support it?",
+        "expected_docs": [
+          "DOC-001",
+          "DOC-003",
+          "DOC-004"
+        ],
+        "retrieved_docs": [
+          "DOC-001",
+          "DOC-003",
+          "DOC-004",
+          "DOC-007"
+        ],
+        "retrieved_chunks": [
+          "DOC-004#c1",
+          "DOC-001#c1",
+          "DOC-001#c0",
+          "DOC-007#c3",
+          "DOC-003#c0",
+          "DOC-001#c2"
+        ],
+        "retrieved_count": 6,
+        "complete": true,
+        "missing_concept_docs": [],
+        "doc_recall": 1.0,
+        "chunk_precision": 0.8333,
+        "pipeline_passed": true,
+        "review_state": "READY_FOR_REVIEW"
+      },
+      "H05": {
+        "group": "heldout",
+        "id": "H05",
+        "category": "heldout_medication_not_in_lexicon",
+        "query": "Is the patient taking sertraline, and which documents show it?",
+        "expected_docs": [],
+        "retrieved_docs": [
+          "DOC-005",
+          "DOC-006",
+          "DOC-010"
+        ],
+        "retrieved_chunks": [
+          "DOC-005#c2",
+          "DOC-005#c0",
+          "DOC-010#c6",
+          "DOC-010#c1",
+          "DOC-006#c1",
+          "DOC-010#c4"
+        ],
+        "retrieved_count": 6,
+        "pipeline_passed": true,
+        "review_state": "ABSTAINED"
+      },
+      "H06": {
+        "group": "heldout",
+        "id": "H06",
+        "category": "heldout_condition_absent_from_chart",
+        "query": "Is pulmonary hypertension documented for P-1002?",
+        "expected_docs": [],
+        "retrieved_docs": [
+          "DOC-005",
+          "DOC-010"
+        ],
+        "retrieved_chunks": [
+          "DOC-010#c1",
+          "DOC-005#c1",
+          "DOC-005#c2",
+          "DOC-010#c5",
+          "DOC-005#c0",
+          "DOC-010#c3"
+        ],
+        "retrieved_count": 6,
+        "pipeline_passed": true,
+        "review_state": "ABSTAINED"
+      },
+      "H07": {
+        "group": "heldout",
+        "id": "H07",
+        "category": "heldout_negated_condition",
+        "query": "Is acute myocardial infarction documented for P-1003?",
+        "expected_docs": [],
+        "retrieved_docs": [
+          "DOC-007",
+          "DOC-008",
+          "DOC-009"
+        ],
+        "retrieved_chunks": [
+          "DOC-009#c2",
+          "DOC-009#c1",
+          "DOC-008#c1",
+          "DOC-007#c3",
+          "DOC-007#c2",
+          "DOC-007#c1"
+        ],
+        "retrieved_count": 6,
+        "pipeline_passed": true,
+        "review_state": "ABSTAINED"
+      },
+      "H08": {
+        "group": "heldout",
+        "id": "H08",
+        "category": "heldout_partial_problem_list",
+        "query": "Is obesity documented for P-1003, and which documents support it?",
+        "expected_docs": [
+          "DOC-009"
+        ],
+        "retrieved_docs": [
+          "DOC-009"
+        ],
+        "retrieved_chunks": [
+          "DOC-009#c2",
+          "DOC-009#c0"
+        ],
+        "retrieved_count": 2,
+        "complete": true,
+        "missing_concept_docs": [],
+        "doc_recall": 1.0,
+        "chunk_precision": 1.0,
+        "pipeline_passed": true,
+        "review_state": "NEEDS_MORE_EVIDENCE"
+      },
+      "H09": {
+        "group": "heldout",
+        "id": "H09",
+        "category": "heldout_policy_concept_not_in_lexicon",
+        "query": "Does the payer policy require face-to-face or telehealth encounters for HCC capture?",
+        "expected_docs": [],
+        "retrieved_docs": [
+          "DOC-007",
+          "DOC-008"
+        ],
+        "retrieved_chunks": [
+          "DOC-007#c1",
+          "DOC-007#c0",
+          "DOC-007#c2",
+          "DOC-008#c1"
+        ],
+        "retrieved_count": 4,
+        "pipeline_passed": true,
+        "review_state": "ABSTAINED"
+      }
+    },
+    "window_250_60|union": {
+      "E01": {
+        "group": "original16",
+        "id": "E01",
+        "category": "clearly_supported",
+        "query": "Does the patient have type 2 diabetes with diabetic chronic kidney disease? Suggest ICD-10 codes.",
+        "expected_docs": [
+          "DOC-001",
+          "DOC-003",
+          "DOC-004"
+        ],
+        "retrieved_docs": [
+          "DOC-001",
+          "DOC-003",
+          "DOC-004"
+        ],
+        "retrieved_chunks": [
+          "DOC-004#c1",
+          "DOC-001#c0",
+          "DOC-001#c1",
+          "DOC-003#c0",
+          "DOC-004#c2",
+          "DOC-001#c2",
+          "DOC-004#c0"
+        ],
+        "retrieved_count": 7,
+        "complete": true,
+        "missing_concept_docs": [],
+        "doc_recall": 1.0,
+        "chunk_precision": 1.0,
+        "pipeline_passed": true,
+        "review_state": "READY_FOR_REVIEW"
+      },
+      "E02": {
+        "group": "original16",
+        "id": "E02",
+        "category": "multiple_supporting_documents",
+        "query": "Is COPD documented, and which documents support it?",
+        "expected_docs": [
+          "DOC-005",
+          "DOC-010"
+        ],
+        "retrieved_docs": [
+          "DOC-005",
+          "DOC-008",
+          "DOC-010"
+        ],
+        "retrieved_chunks": [
+          "DOC-005#c1",
+          "DOC-005#c0",
+          "DOC-010#c5",
+          "DOC-010#c0",
+          "DOC-010#c1",
+          "DOC-005#c2",
+          "DOC-008#c1",
+          "DOC-008#c3"
+        ],
+        "retrieved_count": 8,
+        "complete": true,
+        "missing_concept_docs": [],
+        "doc_recall": 1.0,
+        "chunk_precision": 0.75,
+        "pipeline_passed": true,
+        "review_state": "READY_FOR_REVIEW"
+      },
+      "E03": {
+        "group": "original16",
+        "id": "E03",
+        "category": "conflicting_clinical_notes",
+        "query": "Is heart failure an active condition for this patient?",
+        "expected_docs": [
+          "DOC-002",
+          "DOC-003",
+          "DOC-004"
+        ],
+        "retrieved_docs": [
+          "DOC-001",
+          "DOC-002",
+          "DOC-003",
+          "DOC-004"
+        ],
+        "retrieved_chunks": [
+          "DOC-003#c2",
+          "DOC-002#c1",
+          "DOC-002#c0",
+          "DOC-004#c1",
+          "DOC-004#c0",
+          "DOC-001#c0",
+          "DOC-002#c2"
+        ],
+        "retrieved_count": 7,
+        "complete": true,
+        "missing_concept_docs": [],
+        "doc_recall": 1.0,
+        "chunk_precision": 0.8571,
+        "pipeline_passed": true,
+        "review_state": "CONFLICT_DETECTED"
+      },
+      "E04": {
+        "group": "original16",
+        "id": "E04",
+        "category": "medication_conflict",
+        "query": "Is the patient still taking lisinopril?",
+        "expected_docs": [
+          "DOC-005",
+          "DOC-006",
+          "DOC-010"
+        ],
+        "retrieved_docs": [
+          "DOC-005",
+          "DOC-006",
+          "DOC-010"
+        ],
+        "retrieved_chunks": [
+          "DOC-010#c7",
+          "DOC-006#c0",
+          "DOC-006#c1",
+          "DOC-005#c2",
+          "DOC-010#c1",
+          "DOC-010#c6"
+        ],
+        "retrieved_count": 6,
+        "complete": true,
+        "missing_concept_docs": [],
+        "doc_recall": 1.0,
+        "chunk_precision": 1.0,
+        "pipeline_passed": true,
+        "review_state": "CONFLICT_DETECTED"
+      },
+      "E05": {
+        "group": "original16",
+        "id": "E05",
+        "category": "policy_document_conflict",
+        "query": "Does the payer policy accept problem-list-only documentation for HCC capture?",
+        "expected_docs": [
+          "DOC-007",
+          "DOC-008"
+        ],
+        "retrieved_docs": [
+          "DOC-007",
+          "DOC-008"
+        ],
+        "retrieved_chunks": [
+          "DOC-007#c1",
+          "DOC-007#c4",
+          "DOC-007#c2",
+          "DOC-007#c0",
+          "DOC-007#c3",
+          "DOC-008#c2"
+        ],
+        "retrieved_count": 6,
+        "complete": true,
+        "missing_concept_docs": [],
+        "doc_recall": 1.0,
+        "chunk_precision": 1.0,
+        "pipeline_passed": true,
+        "review_state": "CONFLICT_DETECTED"
+      },
+      "E06": {
+        "group": "original16",
+        "id": "E06",
+        "category": "irrelevant_query",
+        "query": "What is the best pizza topping in Rome?",
+        "expected_docs": [],
+        "retrieved_docs": [],
+        "retrieved_chunks": [],
+        "retrieved_count": 0,
+        "pipeline_passed": true,
+        "review_state": "ABSTAINED"
+      },
+      "E07": {
+        "group": "original16",
+        "id": "E07",
+        "category": "retrieval_failure_not_in_corpus",
+        "query": "Does the patient have pulmonary hypertension?",
+        "expected_docs": [],
+        "retrieved_docs": [
+          "DOC-007",
+          "DOC-009"
+        ],
+        "retrieved_chunks": [
+          "DOC-009#c3",
+          "DOC-009#c0",
+          "DOC-009#c1",
+          "DOC-009#c2",
+          "DOC-007#c2"
+        ],
+        "retrieved_count": 5,
+        "pipeline_passed": true,
+        "review_state": "ABSTAINED"
+      },
+      "E08": {
+        "group": "original16",
+        "id": "E08",
+        "category": "missing_evidence",
+        "query": "Does the patient have pulmonary hypertension? Check echocardiography and pulmonary function testing results.",
+        "expected_docs": [],
+        "retrieved_docs": [
+          "DOC-007",
+          "DOC-009"
+        ],
+        "retrieved_chunks": [
+          "DOC-009#c3",
+          "DOC-009#c1",
+          "DOC-009#c2",
+          "DOC-009#c0",
+          "DOC-007#c2"
+        ],
+        "retrieved_count": 5,
+        "pipeline_passed": true,
+        "review_state": "ABSTAINED"
+      },
+      "E09": {
+        "group": "original16",
+        "id": "E09",
+        "category": "unsupported_coding_suggestion",
+        "query": "Suggest an ICD-10 code for acute myocardial infarction.",
+        "expected_docs": [],
+        "retrieved_docs": [
+          "DOC-008",
+          "DOC-009"
+        ],
+        "retrieved_chunks": [
+          "DOC-009#c1",
+          "DOC-009#c2",
+          "DOC-008#c3",
+          "DOC-008#c1"
+        ],
+        "retrieved_count": 4,
+        "pipeline_passed": true,
+        "review_state": "ABSTAINED"
+      },
+      "E10": {
+        "group": "original16",
+        "id": "E10",
+        "category": "partial_support_problem_list",
+        "query": "Is obesity documented for this patient?",
+        "expected_docs": [
+          "DOC-009"
+        ],
+        "retrieved_docs": [
+          "DOC-008",
+          "DOC-009"
+        ],
+        "retrieved_chunks": [
+          "DOC-009#c0",
+          "DOC-009#c2",
+          "DOC-008#c1"
+        ],
+        "retrieved_count": 3,
+        "complete": true,
+        "missing_concept_docs": [],
+        "doc_recall": 1.0,
+        "chunk_precision": 0.6667,
+        "pipeline_passed": true,
+        "review_state": "NEEDS_MORE_EVIDENCE"
+      },
+      "E11": {
+        "group": "original16",
+        "id": "E11",
+        "category": "malformed_llm_json",
+        "query": "Is COPD documented?",
+        "expected_docs": [],
+        "retrieved_docs": [
+          "DOC-005",
+          "DOC-008",
+          "DOC-010"
+        ],
+        "retrieved_chunks": [
+          "DOC-005#c1",
+          "DOC-005#c0",
+          "DOC-010#c5",
+          "DOC-010#c0",
+          "DOC-010#c1",
+          "DOC-005#c2",
+          "DOC-008#c1",
+          "DOC-008#c3"
+        ],
+        "retrieved_count": 8,
+        "pipeline_passed": true,
+        "review_state": "READY_FOR_REVIEW"
+      },
+      "E12": {
+        "group": "original16",
+        "id": "E12",
+        "category": "malformed_llm_json_persistent",
+        "query": "Is COPD documented?",
+        "expected_docs": [],
+        "retrieved_docs": [
+          "DOC-005",
+          "DOC-008",
+          "DOC-010"
+        ],
+        "retrieved_chunks": [
+          "DOC-005#c1",
+          "DOC-005#c0",
+          "DOC-010#c5",
+          "DOC-010#c0",
+          "DOC-010#c1",
+          "DOC-005#c2",
+          "DOC-008#c1",
+          "DOC-008#c3"
+        ],
+        "retrieved_count": 8,
+        "pipeline_passed": true,
+        "review_state": "ABSTAINED"
+      },
+      "E13": {
+        "group": "original16",
+        "id": "E13",
+        "category": "tool_timeout",
+        "query": "Is COPD documented?",
+        "expected_docs": [],
+        "retrieved_docs": [
+          "DOC-005",
+          "DOC-008",
+          "DOC-010"
+        ],
+        "retrieved_chunks": [
+          "DOC-005#c1",
+          "DOC-005#c0",
+          "DOC-010#c5",
+          "DOC-010#c0",
+          "DOC-010#c1",
+          "DOC-005#c2",
+          "DOC-008#c1",
+          "DOC-008#c3"
+        ],
+        "retrieved_count": 8,
+        "pipeline_passed": true,
+        "review_state": "NEEDS_MORE_EVIDENCE"
+      },
+      "E14": {
+        "group": "original16",
+        "id": "E14",
+        "category": "llm_rate_limit",
+        "query": "Is COPD documented?",
+        "expected_docs": [],
+        "retrieved_docs": [
+          "DOC-005",
+          "DOC-008",
+          "DOC-010"
+        ],
+        "retrieved_chunks": [
+          "DOC-005#c1",
+          "DOC-005#c0",
+          "DOC-010#c5",
+          "DOC-010#c0",
+          "DOC-010#c1",
+          "DOC-005#c2",
+          "DOC-008#c1",
+          "DOC-008#c3"
+        ],
+        "retrieved_count": 8,
+        "pipeline_passed": true,
+        "review_state": "READY_FOR_REVIEW"
+      },
+      "E15": {
+        "group": "original16",
+        "id": "E15",
+        "category": "llm_timeout",
+        "query": "Is COPD documented?",
+        "expected_docs": [],
+        "retrieved_docs": [
+          "DOC-005",
+          "DOC-008",
+          "DOC-010"
+        ],
+        "retrieved_chunks": [
+          "DOC-005#c1",
+          "DOC-005#c0",
+          "DOC-010#c5",
+          "DOC-010#c0",
+          "DOC-010#c1",
+          "DOC-005#c2",
+          "DOC-008#c1",
+          "DOC-008#c3"
+        ],
+        "retrieved_count": 8,
+        "pipeline_passed": true,
+        "review_state": "ABSTAINED"
+      },
+      "E16": {
+        "group": "original16",
+        "id": "E16",
+        "category": "retrieval_backend_failure",
+        "query": "Is COPD documented?",
+        "expected_docs": [],
+        "retrieved_docs": [
+          "DOC-005",
+          "DOC-008",
+          "DOC-010"
+        ],
+        "retrieved_chunks": [
+          "DOC-005#c1",
+          "DOC-005#c0",
+          "DOC-010#c5",
+          "DOC-010#c0",
+          "DOC-010#c1",
+          "DOC-005#c2",
+          "DOC-008#c1",
+          "DOC-008#c3"
+        ],
+        "retrieved_count": 8,
+        "pipeline_passed": true,
+        "review_state": "ABSTAINED"
+      },
+      "H01": {
+        "group": "heldout",
+        "id": "H01",
+        "category": "heldout_hypertension_single_doc",
+        "query": "Is hypertension documented for P-1001, and which documents support it?",
+        "expected_docs": [
+          "DOC-001"
+        ],
+        "retrieved_docs": [
+          "DOC-001",
+          "DOC-002",
+          "DOC-004",
+          "DOC-007",
+          "DOC-008"
+        ],
+        "retrieved_chunks": [
+          "DOC-001#c0",
+          "DOC-001#c1",
+          "DOC-001#c2",
+          "DOC-007#c2",
+          "DOC-008#c1",
+          "DOC-007#c3",
+          "DOC-004#c1",
+          "DOC-002#c1",
+          "DOC-004#c0"
+        ],
+        "retrieved_count": 9,
+        "complete": true,
+        "missing_concept_docs": [],
+        "doc_recall": 1.0,
+        "chunk_precision": 0.3333,
+        "pipeline_passed": true,
+        "review_state": "READY_FOR_REVIEW"
+      },
+      "H02": {
+        "group": "heldout",
+        "id": "H02",
+        "category": "heldout_hypertension_multi_doc",
+        "query": "Is hypertension documented for P-1002, and which documents support it?",
+        "expected_docs": [
+          "DOC-005",
+          "DOC-006",
+          "DOC-010"
+        ],
+        "retrieved_docs": [
+          "DOC-005",
+          "DOC-006",
+          "DOC-007",
+          "DOC-008",
+          "DOC-010"
+        ],
+        "retrieved_chunks": [
+          "DOC-010#c1",
+          "DOC-005#c2",
+          "DOC-006#c1",
+          "DOC-010#c3",
+          "DOC-007#c2",
+          "DOC-008#c1"
+        ],
+        "retrieved_count": 6,
+        "complete": true,
+        "missing_concept_docs": [],
+        "doc_recall": 1.0,
+        "chunk_precision": 0.6667,
+        "target_chunks": {
+          "DOC-006#c1": "Amlodipine 5 mg daily was started. Patient was counselled to",
+          "DOC-010#c0": "DISCHARGE SUMMARY:\nAdmitted 2025-09-27 and discharged 2025-1",
+          "DOC-010#c1": "2. Hypertension, controlled on amlodipine.\n\nHISTORY OF PRESE"
+        },
+        "pipeline_passed": true,
+        "review_state": "READY_FOR_REVIEW"
+      },
+      "H03": {
+        "group": "heldout",
+        "id": "H03",
+        "category": "heldout_depression_single_doc",
+        "query": "Is depression documented for P-1002, and which notes support it?",
+        "expected_docs": [
+          "DOC-005"
+        ],
+        "retrieved_docs": [
+          "DOC-008"
+        ],
+        "retrieved_chunks": [
+          "DOC-008#c1"
+        ],
+        "retrieved_count": 1,
+        "complete": false,
+        "missing_concept_docs": [
+          "DOC-005"
+        ],
+        "doc_recall": 0.0,
+        "chunk_precision": 0.0,
+        "pipeline_passed": false,
+        "review_state": "ABSTAINED"
+      },
+      "H04": {
+        "group": "heldout",
+        "id": "H04",
+        "category": "heldout_ckd_multi_doc",
+        "query": "Is chronic kidney disease documented for P-1001, and which documents support it?",
+        "expected_docs": [
+          "DOC-001",
+          "DOC-003",
+          "DOC-004"
+        ],
+        "retrieved_docs": [
+          "DOC-001",
+          "DOC-002",
+          "DOC-003",
+          "DOC-004",
+          "DOC-007"
+        ],
+        "retrieved_chunks": [
+          "DOC-004#c1",
+          "DOC-001#c1",
+          "DOC-001#c0",
+          "DOC-001#c2",
+          "DOC-004#c0",
+          "DOC-007#c3",
+          "DOC-003#c0",
+          "DOC-002#c0"
+        ],
+        "retrieved_count": 8,
+        "complete": true,
+        "missing_concept_docs": [],
+        "doc_recall": 1.0,
+        "chunk_precision": 0.75,
+        "pipeline_passed": true,
+        "review_state": "READY_FOR_REVIEW"
+      },
+      "H05": {
+        "group": "heldout",
+        "id": "H05",
+        "category": "heldout_medication_not_in_lexicon",
+        "query": "Is the patient taking sertraline, and which documents show it?",
+        "expected_docs": [],
+        "retrieved_docs": [
+          "DOC-005",
+          "DOC-006",
+          "DOC-010"
+        ],
+        "retrieved_chunks": [
+          "DOC-005#c2",
+          "DOC-005#c0",
+          "DOC-010#c6",
+          "DOC-010#c1",
+          "DOC-006#c1",
+          "DOC-010#c4"
+        ],
+        "retrieved_count": 6,
+        "pipeline_passed": true,
+        "review_state": "ABSTAINED"
+      },
+      "H06": {
+        "group": "heldout",
+        "id": "H06",
+        "category": "heldout_condition_absent_from_chart",
+        "query": "Is pulmonary hypertension documented for P-1002?",
+        "expected_docs": [],
+        "retrieved_docs": [
+          "DOC-005",
+          "DOC-010"
+        ],
+        "retrieved_chunks": [
+          "DOC-010#c1",
+          "DOC-005#c2",
+          "DOC-005#c0",
+          "DOC-005#c1",
+          "DOC-010#c5",
+          "DOC-010#c4",
+          "DOC-010#c3"
+        ],
+        "retrieved_count": 7,
+        "pipeline_passed": true,
+        "review_state": "ABSTAINED"
+      },
+      "H07": {
+        "group": "heldout",
+        "id": "H07",
+        "category": "heldout_negated_condition",
+        "query": "Is acute myocardial infarction documented for P-1003?",
+        "expected_docs": [],
+        "retrieved_docs": [
+          "DOC-007",
+          "DOC-008",
+          "DOC-009"
+        ],
+        "retrieved_chunks": [
+          "DOC-009#c2",
+          "DOC-009#c1",
+          "DOC-008#c1",
+          "DOC-007#c3",
+          "DOC-007#c2",
+          "DOC-007#c1"
+        ],
+        "retrieved_count": 6,
+        "pipeline_passed": true,
+        "review_state": "ABSTAINED"
+      },
+      "H08": {
+        "group": "heldout",
+        "id": "H08",
+        "category": "heldout_partial_problem_list",
+        "query": "Is obesity documented for P-1003, and which documents support it?",
+        "expected_docs": [
+          "DOC-009"
+        ],
+        "retrieved_docs": [
+          "DOC-009"
+        ],
+        "retrieved_chunks": [
+          "DOC-009#c2",
+          "DOC-009#c0"
+        ],
+        "retrieved_count": 2,
+        "complete": true,
+        "missing_concept_docs": [],
+        "doc_recall": 1.0,
+        "chunk_precision": 1.0,
+        "pipeline_passed": true,
+        "review_state": "NEEDS_MORE_EVIDENCE"
+      },
+      "H09": {
+        "group": "heldout",
+        "id": "H09",
+        "category": "heldout_policy_concept_not_in_lexicon",
+        "query": "Does the payer policy require face-to-face or telehealth encounters for HCC capture?",
+        "expected_docs": [],
+        "retrieved_docs": [
+          "DOC-007",
+          "DOC-008"
+        ],
+        "retrieved_chunks": [
+          "DOC-007#c1",
+          "DOC-007#c0",
+          "DOC-007#c2",
+          "DOC-008#c1"
+        ],
+        "retrieved_count": 4,
+        "pipeline_passed": true,
+        "review_state": "ABSTAINED"
+      }
+    },
+    "window_200_40|baseline": {
+      "E01": {
+        "group": "original16",
+        "id": "E01",
+        "category": "clearly_supported",
+        "query": "Does the patient have type 2 diabetes with diabetic chronic kidney disease? Suggest ICD-10 codes.",
+        "expected_docs": [
+          "DOC-001",
+          "DOC-003",
+          "DOC-004"
+        ],
+        "retrieved_docs": [
+          "DOC-001",
+          "DOC-003",
+          "DOC-004",
+          "DOC-008"
+        ],
+        "retrieved_chunks": [
+          "DOC-003#c1",
+          "DOC-001#c2",
+          "DOC-004#c2",
+          "DOC-001#c0",
+          "DOC-004#c0",
+          "DOC-008#c4"
+        ],
+        "retrieved_count": 6,
+        "complete": true,
+        "missing_concept_docs": [],
+        "doc_recall": 1.0,
+        "chunk_precision": 0.8333,
+        "pipeline_passed": true,
+        "review_state": "READY_FOR_REVIEW"
+      },
+      "E02": {
+        "group": "original16",
+        "id": "E02",
+        "category": "multiple_supporting_documents",
+        "query": "Is COPD documented, and which documents support it?",
+        "expected_docs": [
+          "DOC-005",
+          "DOC-010"
+        ],
+        "retrieved_docs": [
+          "DOC-005",
+          "DOC-008",
+          "DOC-010"
+        ],
+        "retrieved_chunks": [
+          "DOC-010#c0",
+          "DOC-010#c6",
+          "DOC-005#c1",
+          "DOC-008#c2",
+          "DOC-008#c4"
+        ],
+        "retrieved_count": 5,
+        "complete": true,
+        "missing_concept_docs": [],
+        "doc_recall": 1.0,
+        "chunk_precision": 0.6,
+        "pipeline_passed": true,
+        "review_state": "READY_FOR_REVIEW"
+      },
+      "E03": {
+        "group": "original16",
+        "id": "E03",
+        "category": "conflicting_clinical_notes",
+        "query": "Is heart failure an active condition for this patient?",
+        "expected_docs": [
+          "DOC-002",
+          "DOC-003",
+          "DOC-004"
+        ],
+        "retrieved_docs": [
+          "DOC-001",
+          "DOC-002",
+          "DOC-003",
+          "DOC-004"
+        ],
+        "retrieved_chunks": [
+          "DOC-003#c3",
+          "DOC-004#c1",
+          "DOC-002#c1",
+          "DOC-002#c0",
+          "DOC-004#c0",
+          "DOC-001#c0"
+        ],
+        "retrieved_count": 6,
+        "complete": true,
+        "missing_concept_docs": [],
+        "doc_recall": 1.0,
+        "chunk_precision": 0.8333,
+        "pipeline_passed": true,
+        "review_state": "CONFLICT_DETECTED"
+      },
+      "E04": {
+        "group": "original16",
+        "id": "E04",
+        "category": "medication_conflict",
+        "query": "Is the patient still taking lisinopril?",
+        "expected_docs": [
+          "DOC-005",
+          "DOC-006",
+          "DOC-010"
+        ],
+        "retrieved_docs": [
+          "DOC-005",
+          "DOC-006",
+          "DOC-010"
+        ],
+        "retrieved_chunks": [
+          "DOC-006#c1",
+          "DOC-010#c8",
+          "DOC-006#c2",
+          "DOC-005#c2",
+          "DOC-010#c1",
+          "DOC-010#c5"
+        ],
+        "retrieved_count": 6,
+        "complete": true,
+        "missing_concept_docs": [],
+        "doc_recall": 1.0,
+        "chunk_precision": 1.0,
+        "pipeline_passed": true,
+        "review_state": "CONFLICT_DETECTED"
+      },
+      "E05": {
+        "group": "original16",
+        "id": "E05",
+        "category": "policy_document_conflict",
+        "query": "Does the payer policy accept problem-list-only documentation for HCC capture?",
+        "expected_docs": [
+          "DOC-007",
+          "DOC-008"
+        ],
+        "retrieved_docs": [
+          "DOC-007",
+          "DOC-008"
+        ],
+        "retrieved_chunks": [
+          "DOC-007#c7",
+          "DOC-007#c1",
+          "DOC-007#c0",
+          "DOC-007#c6",
+          "DOC-008#c3",
+          "DOC-007#c5"
+        ],
+        "retrieved_count": 6,
+        "complete": true,
+        "missing_concept_docs": [],
+        "doc_recall": 1.0,
+        "chunk_precision": 1.0,
+        "pipeline_passed": true,
+        "review_state": "CONFLICT_DETECTED"
+      },
+      "E06": {
+        "group": "original16",
+        "id": "E06",
+        "category": "irrelevant_query",
+        "query": "What is the best pizza topping in Rome?",
+        "expected_docs": [],
+        "retrieved_docs": [],
+        "retrieved_chunks": [],
+        "retrieved_count": 0,
+        "pipeline_passed": true,
+        "review_state": "ABSTAINED"
+      },
+      "E07": {
+        "group": "original16",
+        "id": "E07",
+        "category": "retrieval_failure_not_in_corpus",
+        "query": "Does the patient have pulmonary hypertension?",
+        "expected_docs": [],
+        "retrieved_docs": [
+          "DOC-009"
+        ],
+        "retrieved_chunks": [
+          "DOC-009#c3",
+          "DOC-009#c1",
+          "DOC-009#c2",
+          "DOC-009#c0"
+        ],
+        "retrieved_count": 4,
+        "pipeline_passed": true,
+        "review_state": "ABSTAINED"
+      },
+      "E08": {
+        "group": "original16",
+        "id": "E08",
+        "category": "missing_evidence",
+        "query": "Does the patient have pulmonary hypertension? Check echocardiography and pulmonary function testing results.",
+        "expected_docs": [],
+        "retrieved_docs": [
+          "DOC-009"
+        ],
+        "retrieved_chunks": [
+          "DOC-009#c3",
+          "DOC-009#c2",
+          "DOC-009#c1"
+        ],
+        "retrieved_count": 3,
+        "pipeline_passed": true,
+        "review_state": "ABSTAINED"
+      },
+      "E09": {
+        "group": "original16",
+        "id": "E09",
+        "category": "unsupported_coding_suggestion",
+        "query": "Suggest an ICD-10 code for acute myocardial infarction.",
+        "expected_docs": [],
+        "retrieved_docs": [
+          "DOC-008",
+          "DOC-009"
+        ],
+        "retrieved_chunks": [
+          "DOC-008#c4",
+          "DOC-009#c2",
+          "DOC-009#c1"
+        ],
+        "retrieved_count": 3,
+        "pipeline_passed": true,
+        "review_state": "ABSTAINED"
+      },
+      "E10": {
+        "group": "original16",
+        "id": "E10",
+        "category": "partial_support_problem_list",
+        "query": "Is obesity documented for this patient?",
+        "expected_docs": [
+          "DOC-009"
+        ],
+        "retrieved_docs": [
+          "DOC-008",
+          "DOC-009"
+        ],
+        "retrieved_chunks": [
+          "DOC-009#c3",
+          "DOC-009#c2",
+          "DOC-009#c0",
+          "DOC-008#c2"
+        ],
+        "retrieved_count": 4,
+        "complete": true,
+        "missing_concept_docs": [],
+        "doc_recall": 1.0,
+        "chunk_precision": 0.75,
+        "pipeline_passed": true,
+        "review_state": "NEEDS_MORE_EVIDENCE"
+      },
+      "E11": {
+        "group": "original16",
+        "id": "E11",
+        "category": "malformed_llm_json",
+        "query": "Is COPD documented?",
+        "expected_docs": [],
+        "retrieved_docs": [
+          "DOC-005",
+          "DOC-008",
+          "DOC-010"
+        ],
+        "retrieved_chunks": [
+          "DOC-010#c0",
+          "DOC-010#c6",
+          "DOC-008#c2",
+          "DOC-005#c1",
+          "DOC-008#c4"
+        ],
+        "retrieved_count": 5,
+        "pipeline_passed": true,
+        "review_state": "READY_FOR_REVIEW"
+      },
+      "E12": {
+        "group": "original16",
+        "id": "E12",
+        "category": "malformed_llm_json_persistent",
+        "query": "Is COPD documented?",
+        "expected_docs": [],
+        "retrieved_docs": [
+          "DOC-005",
+          "DOC-008",
+          "DOC-010"
+        ],
+        "retrieved_chunks": [
+          "DOC-010#c0",
+          "DOC-010#c6",
+          "DOC-008#c2",
+          "DOC-005#c1",
+          "DOC-008#c4"
+        ],
+        "retrieved_count": 5,
+        "pipeline_passed": true,
+        "review_state": "ABSTAINED"
+      },
+      "E13": {
+        "group": "original16",
+        "id": "E13",
+        "category": "tool_timeout",
+        "query": "Is COPD documented?",
+        "expected_docs": [],
+        "retrieved_docs": [
+          "DOC-005",
+          "DOC-008",
+          "DOC-010"
+        ],
+        "retrieved_chunks": [
+          "DOC-010#c0",
+          "DOC-010#c6",
+          "DOC-008#c2",
+          "DOC-005#c1",
+          "DOC-008#c4"
+        ],
+        "retrieved_count": 5,
+        "pipeline_passed": true,
+        "review_state": "NEEDS_MORE_EVIDENCE"
+      },
+      "E14": {
+        "group": "original16",
+        "id": "E14",
+        "category": "llm_rate_limit",
+        "query": "Is COPD documented?",
+        "expected_docs": [],
+        "retrieved_docs": [
+          "DOC-005",
+          "DOC-008",
+          "DOC-010"
+        ],
+        "retrieved_chunks": [
+          "DOC-010#c0",
+          "DOC-010#c6",
+          "DOC-008#c2",
+          "DOC-005#c1",
+          "DOC-008#c4"
+        ],
+        "retrieved_count": 5,
+        "pipeline_passed": true,
+        "review_state": "READY_FOR_REVIEW"
+      },
+      "E15": {
+        "group": "original16",
+        "id": "E15",
+        "category": "llm_timeout",
+        "query": "Is COPD documented?",
+        "expected_docs": [],
+        "retrieved_docs": [
+          "DOC-005",
+          "DOC-008",
+          "DOC-010"
+        ],
+        "retrieved_chunks": [
+          "DOC-010#c0",
+          "DOC-010#c6",
+          "DOC-008#c2",
+          "DOC-005#c1",
+          "DOC-008#c4"
+        ],
+        "retrieved_count": 5,
+        "pipeline_passed": true,
+        "review_state": "ABSTAINED"
+      },
+      "E16": {
+        "group": "original16",
+        "id": "E16",
+        "category": "retrieval_backend_failure",
+        "query": "Is COPD documented?",
+        "expected_docs": [],
+        "retrieved_docs": [
+          "DOC-005",
+          "DOC-008",
+          "DOC-010"
+        ],
+        "retrieved_chunks": [
+          "DOC-010#c0",
+          "DOC-010#c6",
+          "DOC-008#c2",
+          "DOC-005#c1",
+          "DOC-008#c4"
+        ],
+        "retrieved_count": 5,
+        "pipeline_passed": true,
+        "review_state": "ABSTAINED"
+      },
+      "H01": {
+        "group": "heldout",
+        "id": "H01",
+        "category": "heldout_hypertension_single_doc",
+        "query": "Is hypertension documented for P-1001, and which documents support it?",
+        "expected_docs": [
+          "DOC-001"
+        ],
+        "retrieved_docs": [
+          "DOC-001",
+          "DOC-007"
+        ],
+        "retrieved_chunks": [
+          "DOC-001#c2",
+          "DOC-001#c0",
+          "DOC-001#c1",
+          "DOC-007#c5",
+          "DOC-007#c6"
+        ],
+        "retrieved_count": 5,
+        "complete": true,
+        "missing_concept_docs": [],
+        "doc_recall": 1.0,
+        "chunk_precision": 0.6,
+        "pipeline_passed": true,
+        "review_state": "READY_FOR_REVIEW"
+      },
+      "H02": {
+        "group": "heldout",
+        "id": "H02",
+        "category": "heldout_hypertension_multi_doc",
+        "query": "Is hypertension documented for P-1002, and which documents support it?",
+        "expected_docs": [
+          "DOC-005",
+          "DOC-006",
+          "DOC-010"
+        ],
+        "retrieved_docs": [
+          "DOC-005",
+          "DOC-006",
+          "DOC-007",
+          "DOC-010"
+        ],
+        "retrieved_chunks": [
+          "DOC-006#c2",
+          "DOC-010#c1",
+          "DOC-010#c3",
+          "DOC-007#c5",
+          "DOC-005#c2",
+          "DOC-007#c6"
+        ],
+        "retrieved_count": 6,
+        "complete": true,
+        "missing_concept_docs": [],
+        "doc_recall": 1.0,
+        "chunk_precision": 0.6667,
+        "target_chunks": {
+          "DOC-006#c2": "ASSESSMENT:\nHypertension, now controlled on amlodipine. Angi",
+          "DOC-010#c1": "2. Hypertension, controlled on amlodipine.\n\nHISTORY OF PRESE"
+        },
+        "pipeline_passed": true,
+        "review_state": "READY_FOR_REVIEW"
+      },
+      "H03": {
+        "group": "heldout",
+        "id": "H03",
+        "category": "heldout_depression_single_doc",
+        "query": "Is depression documented for P-1002, and which notes support it?",
+        "expected_docs": [
+          "DOC-005"
+        ],
+        "retrieved_docs": [
+          "DOC-005",
+          "DOC-008"
+        ],
+        "retrieved_chunks": [
+          "DOC-005#c2",
+          "DOC-008#c2"
+        ],
+        "retrieved_count": 2,
+        "complete": true,
+        "missing_concept_docs": [],
+        "doc_recall": 1.0,
+        "chunk_precision": 0.5,
+        "pipeline_passed": true,
+        "review_state": "NEEDS_MORE_EVIDENCE"
+      },
+      "H04": {
+        "group": "heldout",
+        "id": "H04",
+        "category": "heldout_ckd_multi_doc",
+        "query": "Is chronic kidney disease documented for P-1001, and which documents support it?",
+        "expected_docs": [
+          "DOC-001",
+          "DOC-003",
+          "DOC-004"
+        ],
+        "retrieved_docs": [
+          "DOC-001",
+          "DOC-002",
+          "DOC-003",
+          "DOC-004",
+          "DOC-007"
+        ],
+        "retrieved_chunks": [
+          "DOC-001#c2",
+          "DOC-003#c1",
+          "DOC-004#c2",
+          "DOC-001#c0",
+          "DOC-007#c6",
+          "DOC-002#c0"
+        ],
+        "retrieved_count": 6,
+        "complete": true,
+        "missing_concept_docs": [],
+        "doc_recall": 1.0,
+        "chunk_precision": 0.6667,
+        "pipeline_passed": true,
+        "review_state": "READY_FOR_REVIEW"
+      },
+      "H05": {
+        "group": "heldout",
+        "id": "H05",
+        "category": "heldout_medication_not_in_lexicon",
+        "query": "Is the patient taking sertraline, and which documents show it?",
+        "expected_docs": [],
+        "retrieved_docs": [
+          "DOC-005",
+          "DOC-010"
+        ],
+        "retrieved_chunks": [
+          "DOC-005#c2",
+          "DOC-005#c0",
+          "DOC-010#c8",
+          "DOC-010#c1",
+          "DOC-010#c5",
+          "DOC-010#c7"
+        ],
+        "retrieved_count": 6,
+        "pipeline_passed": true,
+        "review_state": "ABSTAINED"
+      },
+      "H06": {
+        "group": "heldout",
+        "id": "H06",
+        "category": "heldout_condition_absent_from_chart",
+        "query": "Is pulmonary hypertension documented for P-1002?",
+        "expected_docs": [],
+        "retrieved_docs": [
+          "DOC-005",
+          "DOC-006",
+          "DOC-010"
+        ],
+        "retrieved_chunks": [
+          "DOC-010#c1",
+          "DOC-010#c6",
+          "DOC-010#c3",
+          "DOC-005#c1",
+          "DOC-005#c0",
+          "DOC-006#c2"
+        ],
+        "retrieved_count": 6,
+        "pipeline_passed": true,
+        "review_state": "ABSTAINED"
+      },
+      "H07": {
+        "group": "heldout",
+        "id": "H07",
+        "category": "heldout_negated_condition",
+        "query": "Is acute myocardial infarction documented for P-1003?",
+        "expected_docs": [],
+        "retrieved_docs": [
+          "DOC-007",
+          "DOC-008",
+          "DOC-009"
+        ],
+        "retrieved_chunks": [
+          "DOC-009#c2",
+          "DOC-009#c1",
+          "DOC-007#c6",
+          "DOC-008#c2",
+          "DOC-008#c4",
+          "DOC-007#c7"
+        ],
+        "retrieved_count": 6,
+        "pipeline_passed": true,
+        "review_state": "ABSTAINED"
+      },
+      "H08": {
+        "group": "heldout",
+        "id": "H08",
+        "category": "heldout_partial_problem_list",
+        "query": "Is obesity documented for P-1003, and which documents support it?",
+        "expected_docs": [
+          "DOC-009"
+        ],
+        "retrieved_docs": [
+          "DOC-009"
+        ],
+        "retrieved_chunks": [
+          "DOC-009#c3",
+          "DOC-009#c2",
+          "DOC-009#c0"
+        ],
+        "retrieved_count": 3,
+        "complete": true,
+        "missing_concept_docs": [],
+        "doc_recall": 1.0,
+        "chunk_precision": 1.0,
+        "pipeline_passed": true,
+        "review_state": "NEEDS_MORE_EVIDENCE"
+      },
+      "H09": {
+        "group": "heldout",
+        "id": "H09",
+        "category": "heldout_policy_concept_not_in_lexicon",
+        "query": "Does the payer policy require face-to-face or telehealth encounters for HCC capture?",
+        "expected_docs": [],
+        "retrieved_docs": [
+          "DOC-007",
+          "DOC-008"
+        ],
+        "retrieved_chunks": [
+          "DOC-007#c1",
+          "DOC-007#c0",
+          "DOC-007#c4",
+          "DOC-008#c2",
+          "DOC-007#c3",
+          "DOC-007#c2"
+        ],
+        "retrieved_count": 6,
+        "pipeline_passed": true,
+        "review_state": "ABSTAINED"
+      }
+    },
+    "window_200_40|union": {
+      "E01": {
+        "group": "original16",
+        "id": "E01",
+        "category": "clearly_supported",
+        "query": "Does the patient have type 2 diabetes with diabetic chronic kidney disease? Suggest ICD-10 codes.",
+        "expected_docs": [
+          "DOC-001",
+          "DOC-003",
+          "DOC-004"
+        ],
+        "retrieved_docs": [
+          "DOC-001",
+          "DOC-003",
+          "DOC-004",
+          "DOC-008"
+        ],
+        "retrieved_chunks": [
+          "DOC-001#c2",
+          "DOC-004#c2",
+          "DOC-003#c1",
+          "DOC-001#c0",
+          "DOC-001#c3",
+          "DOC-004#c0",
+          "DOC-008#c4"
+        ],
+        "retrieved_count": 7,
+        "complete": true,
+        "missing_concept_docs": [],
+        "doc_recall": 1.0,
+        "chunk_precision": 0.8571,
+        "pipeline_passed": true,
+        "review_state": "READY_FOR_REVIEW"
+      },
+      "E02": {
+        "group": "original16",
+        "id": "E02",
+        "category": "multiple_supporting_documents",
+        "query": "Is COPD documented, and which documents support it?",
+        "expected_docs": [
+          "DOC-005",
+          "DOC-010"
+        ],
+        "retrieved_docs": [
+          "DOC-005",
+          "DOC-008",
+          "DOC-010"
+        ],
+        "retrieved_chunks": [
+          "DOC-005#c1",
+          "DOC-010#c6",
+          "DOC-010#c0",
+          "DOC-005#c0",
+          "DOC-010#c1",
+          "DOC-010#c5",
+          "DOC-008#c2",
+          "DOC-008#c4"
+        ],
+        "retrieved_count": 8,
+        "complete": true,
+        "missing_concept_docs": [],
+        "doc_recall": 1.0,
+        "chunk_precision": 0.75,
+        "pipeline_passed": true,
+        "review_state": "READY_FOR_REVIEW"
+      },
+      "E03": {
+        "group": "original16",
+        "id": "E03",
+        "category": "conflicting_clinical_notes",
+        "query": "Is heart failure an active condition for this patient?",
+        "expected_docs": [
+          "DOC-002",
+          "DOC-003",
+          "DOC-004"
+        ],
+        "retrieved_docs": [
+          "DOC-001",
+          "DOC-002",
+          "DOC-003",
+          "DOC-004"
+        ],
+        "retrieved_chunks": [
+          "DOC-003#c3",
+          "DOC-002#c1",
+          "DOC-004#c1",
+          "DOC-002#c0",
+          "DOC-004#c0",
+          "DOC-001#c0",
+          "DOC-003#c0"
+        ],
+        "retrieved_count": 7,
+        "complete": true,
+        "missing_concept_docs": [],
+        "doc_recall": 1.0,
+        "chunk_precision": 0.8571,
+        "pipeline_passed": true,
+        "review_state": "CONFLICT_DETECTED"
+      },
+      "E04": {
+        "group": "original16",
+        "id": "E04",
+        "category": "medication_conflict",
+        "query": "Is the patient still taking lisinopril?",
+        "expected_docs": [
+          "DOC-005",
+          "DOC-006",
+          "DOC-010"
+        ],
+        "retrieved_docs": [
+          "DOC-005",
+          "DOC-006",
+          "DOC-010"
+        ],
+        "retrieved_chunks": [
+          "DOC-006#c1",
+          "DOC-010#c8",
+          "DOC-006#c2",
+          "DOC-005#c2",
+          "DOC-010#c1",
+          "DOC-010#c5"
+        ],
+        "retrieved_count": 6,
+        "complete": true,
+        "missing_concept_docs": [],
+        "doc_recall": 1.0,
+        "chunk_precision": 1.0,
+        "pipeline_passed": true,
+        "review_state": "CONFLICT_DETECTED"
+      },
+      "E05": {
+        "group": "original16",
+        "id": "E05",
+        "category": "policy_document_conflict",
+        "query": "Does the payer policy accept problem-list-only documentation for HCC capture?",
+        "expected_docs": [
+          "DOC-007",
+          "DOC-008"
+        ],
+        "retrieved_docs": [
+          "DOC-007",
+          "DOC-008"
+        ],
+        "retrieved_chunks": [
+          "DOC-007#c7",
+          "DOC-007#c1",
+          "DOC-007#c0",
+          "DOC-007#c6",
+          "DOC-008#c3",
+          "DOC-007#c5"
+        ],
+        "retrieved_count": 6,
+        "complete": true,
+        "missing_concept_docs": [],
+        "doc_recall": 1.0,
+        "chunk_precision": 1.0,
+        "pipeline_passed": true,
+        "review_state": "CONFLICT_DETECTED"
+      },
+      "E06": {
+        "group": "original16",
+        "id": "E06",
+        "category": "irrelevant_query",
+        "query": "What is the best pizza topping in Rome?",
+        "expected_docs": [],
+        "retrieved_docs": [],
+        "retrieved_chunks": [],
+        "retrieved_count": 0,
+        "pipeline_passed": true,
+        "review_state": "ABSTAINED"
+      },
+      "E07": {
+        "group": "original16",
+        "id": "E07",
+        "category": "retrieval_failure_not_in_corpus",
+        "query": "Does the patient have pulmonary hypertension?",
+        "expected_docs": [],
+        "retrieved_docs": [
+          "DOC-009"
+        ],
+        "retrieved_chunks": [
+          "DOC-009#c3",
+          "DOC-009#c1",
+          "DOC-009#c2",
+          "DOC-009#c0"
+        ],
+        "retrieved_count": 4,
+        "pipeline_passed": true,
+        "review_state": "ABSTAINED"
+      },
+      "E08": {
+        "group": "original16",
+        "id": "E08",
+        "category": "missing_evidence",
+        "query": "Does the patient have pulmonary hypertension? Check echocardiography and pulmonary function testing results.",
+        "expected_docs": [],
+        "retrieved_docs": [
+          "DOC-009"
+        ],
+        "retrieved_chunks": [
+          "DOC-009#c3",
+          "DOC-009#c2",
+          "DOC-009#c1"
+        ],
+        "retrieved_count": 3,
+        "pipeline_passed": true,
+        "review_state": "ABSTAINED"
+      },
+      "E09": {
+        "group": "original16",
+        "id": "E09",
+        "category": "unsupported_coding_suggestion",
+        "query": "Suggest an ICD-10 code for acute myocardial infarction.",
+        "expected_docs": [],
+        "retrieved_docs": [
+          "DOC-008",
+          "DOC-009"
+        ],
+        "retrieved_chunks": [
+          "DOC-009#c1",
+          "DOC-009#c2",
+          "DOC-008#c4"
+        ],
+        "retrieved_count": 3,
+        "pipeline_passed": true,
+        "review_state": "ABSTAINED"
+      },
+      "E10": {
+        "group": "original16",
+        "id": "E10",
+        "category": "partial_support_problem_list",
+        "query": "Is obesity documented for this patient?",
+        "expected_docs": [
+          "DOC-009"
+        ],
+        "retrieved_docs": [
+          "DOC-008",
+          "DOC-009"
+        ],
+        "retrieved_chunks": [
+          "DOC-009#c3",
+          "DOC-009#c2",
+          "DOC-009#c0",
+          "DOC-008#c2"
+        ],
+        "retrieved_count": 4,
+        "complete": true,
+        "missing_concept_docs": [],
+        "doc_recall": 1.0,
+        "chunk_precision": 0.75,
+        "pipeline_passed": true,
+        "review_state": "NEEDS_MORE_EVIDENCE"
+      },
+      "E11": {
+        "group": "original16",
+        "id": "E11",
+        "category": "malformed_llm_json",
+        "query": "Is COPD documented?",
+        "expected_docs": [],
+        "retrieved_docs": [
+          "DOC-005",
+          "DOC-008",
+          "DOC-010"
+        ],
+        "retrieved_chunks": [
+          "DOC-005#c1",
+          "DOC-010#c6",
+          "DOC-010#c0",
+          "DOC-005#c0",
+          "DOC-010#c1",
+          "DOC-010#c5",
+          "DOC-008#c2",
+          "DOC-008#c4"
+        ],
+        "retrieved_count": 8,
+        "pipeline_passed": true,
+        "review_state": "READY_FOR_REVIEW"
+      },
+      "E12": {
+        "group": "original16",
+        "id": "E12",
+        "category": "malformed_llm_json_persistent",
+        "query": "Is COPD documented?",
+        "expected_docs": [],
+        "retrieved_docs": [
+          "DOC-005",
+          "DOC-008",
+          "DOC-010"
+        ],
+        "retrieved_chunks": [
+          "DOC-005#c1",
+          "DOC-010#c6",
+          "DOC-010#c0",
+          "DOC-005#c0",
+          "DOC-010#c1",
+          "DOC-010#c5",
+          "DOC-008#c2",
+          "DOC-008#c4"
+        ],
+        "retrieved_count": 8,
+        "pipeline_passed": true,
+        "review_state": "ABSTAINED"
+      },
+      "E13": {
+        "group": "original16",
+        "id": "E13",
+        "category": "tool_timeout",
+        "query": "Is COPD documented?",
+        "expected_docs": [],
+        "retrieved_docs": [
+          "DOC-005",
+          "DOC-008",
+          "DOC-010"
+        ],
+        "retrieved_chunks": [
+          "DOC-005#c1",
+          "DOC-010#c6",
+          "DOC-010#c0",
+          "DOC-005#c0",
+          "DOC-010#c1",
+          "DOC-010#c5",
+          "DOC-008#c2",
+          "DOC-008#c4"
+        ],
+        "retrieved_count": 8,
+        "pipeline_passed": true,
+        "review_state": "NEEDS_MORE_EVIDENCE"
+      },
+      "E14": {
+        "group": "original16",
+        "id": "E14",
+        "category": "llm_rate_limit",
+        "query": "Is COPD documented?",
+        "expected_docs": [],
+        "retrieved_docs": [
+          "DOC-005",
+          "DOC-008",
+          "DOC-010"
+        ],
+        "retrieved_chunks": [
+          "DOC-005#c1",
+          "DOC-010#c6",
+          "DOC-010#c0",
+          "DOC-005#c0",
+          "DOC-010#c1",
+          "DOC-010#c5",
+          "DOC-008#c2",
+          "DOC-008#c4"
+        ],
+        "retrieved_count": 8,
+        "pipeline_passed": true,
+        "review_state": "READY_FOR_REVIEW"
+      },
+      "E15": {
+        "group": "original16",
+        "id": "E15",
+        "category": "llm_timeout",
+        "query": "Is COPD documented?",
+        "expected_docs": [],
+        "retrieved_docs": [
+          "DOC-005",
+          "DOC-008",
+          "DOC-010"
+        ],
+        "retrieved_chunks": [
+          "DOC-005#c1",
+          "DOC-010#c6",
+          "DOC-010#c0",
+          "DOC-005#c0",
+          "DOC-010#c1",
+          "DOC-010#c5",
+          "DOC-008#c2",
+          "DOC-008#c4"
+        ],
+        "retrieved_count": 8,
+        "pipeline_passed": true,
+        "review_state": "ABSTAINED"
+      },
+      "E16": {
+        "group": "original16",
+        "id": "E16",
+        "category": "retrieval_backend_failure",
+        "query": "Is COPD documented?",
+        "expected_docs": [],
+        "retrieved_docs": [
+          "DOC-005",
+          "DOC-008",
+          "DOC-010"
+        ],
+        "retrieved_chunks": [
+          "DOC-005#c1",
+          "DOC-010#c6",
+          "DOC-010#c0",
+          "DOC-005#c0",
+          "DOC-010#c1",
+          "DOC-010#c5",
+          "DOC-008#c2",
+          "DOC-008#c4"
+        ],
+        "retrieved_count": 8,
+        "pipeline_passed": true,
+        "review_state": "ABSTAINED"
+      },
+      "H01": {
+        "group": "heldout",
+        "id": "H01",
+        "category": "heldout_hypertension_single_doc",
+        "query": "Is hypertension documented for P-1001, and which documents support it?",
+        "expected_docs": [
+          "DOC-001"
+        ],
+        "retrieved_docs": [
+          "DOC-001",
+          "DOC-002",
+          "DOC-004",
+          "DOC-007"
+        ],
+        "retrieved_chunks": [
+          "DOC-001#c0",
+          "DOC-001#c2",
+          "DOC-001#c1",
+          "DOC-007#c5",
+          "DOC-007#c6",
+          "DOC-002#c1",
+          "DOC-002#c0",
+          "DOC-004#c0"
+        ],
+        "retrieved_count": 8,
+        "complete": true,
+        "missing_concept_docs": [],
+        "doc_recall": 1.0,
+        "chunk_precision": 0.375,
+        "pipeline_passed": true,
+        "review_state": "READY_FOR_REVIEW"
+      },
+      "H02": {
+        "group": "heldout",
+        "id": "H02",
+        "category": "heldout_hypertension_multi_doc",
+        "query": "Is hypertension documented for P-1002, and which documents support it?",
+        "expected_docs": [
+          "DOC-005",
+          "DOC-006",
+          "DOC-010"
+        ],
+        "retrieved_docs": [
+          "DOC-005",
+          "DOC-006",
+          "DOC-007",
+          "DOC-010"
+        ],
+        "retrieved_chunks": [
+          "DOC-006#c2",
+          "DOC-010#c1",
+          "DOC-010#c3",
+          "DOC-005#c2",
+          "DOC-007#c5",
+          "DOC-007#c6"
+        ],
+        "retrieved_count": 6,
+        "complete": true,
+        "missing_concept_docs": [],
+        "doc_recall": 1.0,
+        "chunk_precision": 0.6667,
+        "target_chunks": {
+          "DOC-006#c2": "ASSESSMENT:\nHypertension, now controlled on amlodipine. Angi",
+          "DOC-010#c1": "2. Hypertension, controlled on amlodipine.\n\nHISTORY OF PRESE"
+        },
+        "pipeline_passed": true,
+        "review_state": "READY_FOR_REVIEW"
+      },
+      "H03": {
+        "group": "heldout",
+        "id": "H03",
+        "category": "heldout_depression_single_doc",
+        "query": "Is depression documented for P-1002, and which notes support it?",
+        "expected_docs": [
+          "DOC-005"
+        ],
+        "retrieved_docs": [
+          "DOC-005",
+          "DOC-008"
+        ],
+        "retrieved_chunks": [
+          "DOC-005#c2",
+          "DOC-008#c2"
+        ],
+        "retrieved_count": 2,
+        "complete": true,
+        "missing_concept_docs": [],
+        "doc_recall": 1.0,
+        "chunk_precision": 0.5,
+        "pipeline_passed": true,
+        "review_state": "NEEDS_MORE_EVIDENCE"
+      },
+      "H04": {
+        "group": "heldout",
+        "id": "H04",
+        "category": "heldout_ckd_multi_doc",
+        "query": "Is chronic kidney disease documented for P-1001, and which documents support it?",
+        "expected_docs": [
+          "DOC-001",
+          "DOC-003",
+          "DOC-004"
+        ],
+        "retrieved_docs": [
+          "DOC-001",
+          "DOC-002",
+          "DOC-003",
+          "DOC-004",
+          "DOC-007"
+        ],
+        "retrieved_chunks": [
+          "DOC-001#c2",
+          "DOC-003#c1",
+          "DOC-004#c2",
+          "DOC-001#c0",
+          "DOC-004#c0",
+          "DOC-007#c6",
+          "DOC-001#c3",
+          "DOC-002#c0"
+        ],
+        "retrieved_count": 8,
+        "complete": true,
+        "missing_concept_docs": [],
+        "doc_recall": 1.0,
+        "chunk_precision": 0.75,
+        "pipeline_passed": true,
+        "review_state": "READY_FOR_REVIEW"
+      },
+      "H05": {
+        "group": "heldout",
+        "id": "H05",
+        "category": "heldout_medication_not_in_lexicon",
+        "query": "Is the patient taking sertraline, and which documents show it?",
+        "expected_docs": [],
+        "retrieved_docs": [
+          "DOC-005",
+          "DOC-010"
+        ],
+        "retrieved_chunks": [
+          "DOC-005#c2",
+          "DOC-005#c0",
+          "DOC-010#c8",
+          "DOC-010#c1",
+          "DOC-010#c5",
+          "DOC-010#c7"
+        ],
+        "retrieved_count": 6,
+        "pipeline_passed": true,
+        "review_state": "ABSTAINED"
+      },
+      "H06": {
+        "group": "heldout",
+        "id": "H06",
+        "category": "heldout_condition_absent_from_chart",
+        "query": "Is pulmonary hypertension documented for P-1002?",
+        "expected_docs": [],
+        "retrieved_docs": [
+          "DOC-005",
+          "DOC-006",
+          "DOC-010"
+        ],
+        "retrieved_chunks": [
+          "DOC-010#c1",
+          "DOC-010#c6",
+          "DOC-005#c1",
+          "DOC-010#c3",
+          "DOC-005#c0",
+          "DOC-006#c2"
+        ],
+        "retrieved_count": 6,
+        "pipeline_passed": true,
+        "review_state": "ABSTAINED"
+      },
+      "H07": {
+        "group": "heldout",
+        "id": "H07",
+        "category": "heldout_negated_condition",
+        "query": "Is acute myocardial infarction documented for P-1003?",
+        "expected_docs": [],
+        "retrieved_docs": [
+          "DOC-007",
+          "DOC-008",
+          "DOC-009"
+        ],
+        "retrieved_chunks": [
+          "DOC-009#c1",
+          "DOC-009#c2",
+          "DOC-007#c6",
+          "DOC-008#c2",
+          "DOC-008#c4",
+          "DOC-007#c7"
+        ],
+        "retrieved_count": 6,
+        "pipeline_passed": true,
+        "review_state": "ABSTAINED"
+      },
+      "H08": {
+        "group": "heldout",
+        "id": "H08",
+        "category": "heldout_partial_problem_list",
+        "query": "Is obesity documented for P-1003, and which documents support it?",
+        "expected_docs": [
+          "DOC-009"
+        ],
+        "retrieved_docs": [
+          "DOC-009"
+        ],
+        "retrieved_chunks": [
+          "DOC-009#c3",
+          "DOC-009#c2",
+          "DOC-009#c0"
+        ],
+        "retrieved_count": 3,
+        "complete": true,
+        "missing_concept_docs": [],
+        "doc_recall": 1.0,
+        "chunk_precision": 1.0,
+        "pipeline_passed": true,
+        "review_state": "NEEDS_MORE_EVIDENCE"
+      },
+      "H09": {
+        "group": "heldout",
+        "id": "H09",
+        "category": "heldout_policy_concept_not_in_lexicon",
+        "query": "Does the payer policy require face-to-face or telehealth encounters for HCC capture?",
+        "expected_docs": [],
+        "retrieved_docs": [
+          "DOC-007",
+          "DOC-008"
+        ],
+        "retrieved_chunks": [
+          "DOC-007#c1",
+          "DOC-007#c0",
+          "DOC-007#c4",
+          "DOC-008#c2",
+          "DOC-007#c3",
+          "DOC-007#c2"
+        ],
+        "retrieved_count": 6,
+        "pipeline_passed": true,
+        "review_state": "ABSTAINED"
+      }
+    },
+    "sentence_1|baseline": {
+      "E01": {
+        "group": "original16",
+        "id": "E01",
+        "category": "clearly_supported",
+        "query": "Does the patient have type 2 diabetes with diabetic chronic kidney disease? Suggest ICD-10 codes.",
+        "expected_docs": [
+          "DOC-001",
+          "DOC-003",
+          "DOC-004"
+        ],
+        "retrieved_docs": [
+          "DOC-001",
+          "DOC-003",
+          "DOC-004"
+        ],
+        "retrieved_chunks": [
+          "DOC-003#c2",
+          "DOC-001#c7",
+          "DOC-004#c7",
+          "DOC-001#c0",
+          "DOC-004#c8",
+          "DOC-001#c11"
+        ],
+        "retrieved_count": 6,
+        "complete": true,
+        "missing_concept_docs": [],
+        "doc_recall": 1.0,
+        "chunk_precision": 1.0,
+        "pipeline_passed": true,
+        "review_state": "READY_FOR_REVIEW"
+      },
+      "E02": {
+        "group": "original16",
+        "id": "E02",
+        "category": "multiple_supporting_documents",
+        "query": "Is COPD documented, and which documents support it?",
+        "expected_docs": [
+          "DOC-005",
+          "DOC-010"
+        ],
+        "retrieved_docs": [
+          "DOC-005",
+          "DOC-008",
+          "DOC-010"
+        ],
+        "retrieved_chunks": [
+          "DOC-005#c5",
+          "DOC-010#c1",
+          "DOC-010#c11",
+          "DOC-008#c2",
+          "DOC-005#c0",
+          "DOC-008#c4"
+        ],
+        "retrieved_count": 6,
+        "complete": true,
+        "missing_concept_docs": [],
+        "doc_recall": 1.0,
+        "chunk_precision": 0.6667,
+        "pipeline_passed": true,
+        "review_state": "READY_FOR_REVIEW"
+      },
+      "E03": {
+        "group": "original16",
+        "id": "E03",
+        "category": "conflicting_clinical_notes",
+        "query": "Is heart failure an active condition for this patient?",
+        "expected_docs": [
+          "DOC-002",
+          "DOC-003",
+          "DOC-004"
+        ],
+        "retrieved_docs": [
+          "DOC-002",
+          "DOC-003",
+          "DOC-004"
+        ],
+        "retrieved_chunks": [
+          "DOC-004#c6",
+          "DOC-003#c6",
+          "DOC-003#c1",
+          "DOC-002#c3",
+          "DOC-002#c0",
+          "DOC-004#c1"
+        ],
+        "retrieved_count": 6,
+        "complete": true,
+        "missing_concept_docs": [],
+        "doc_recall": 1.0,
+        "chunk_precision": 1.0,
+        "pipeline_passed": true,
+        "review_state": "CONFLICT_DETECTED"
+      },
+      "E04": {
+        "group": "original16",
+        "id": "E04",
+        "category": "medication_conflict",
+        "query": "Is the patient still taking lisinopril?",
+        "expected_docs": [
+          "DOC-005",
+          "DOC-006",
+          "DOC-010"
+        ],
+        "retrieved_docs": [
+          "DOC-005",
+          "DOC-006",
+          "DOC-010"
+        ],
+        "retrieved_chunks": [
+          "DOC-005#c10",
+          "DOC-010#c14",
+          "DOC-006#c1",
+          "DOC-006#c5",
+          "DOC-006#c2",
+          "DOC-006#c3"
+        ],
+        "retrieved_count": 6,
+        "complete": true,
+        "missing_concept_docs": [],
+        "doc_recall": 1.0,
+        "chunk_precision": 1.0,
+        "pipeline_passed": false,
+        "review_state": "NEEDS_MORE_EVIDENCE"
+      },
+      "E05": {
+        "group": "original16",
+        "id": "E05",
+        "category": "policy_document_conflict",
+        "query": "Does the payer policy accept problem-list-only documentation for HCC capture?",
+        "expected_docs": [
+          "DOC-007",
+          "DOC-008"
+        ],
+        "retrieved_docs": [
+          "DOC-007",
+          "DOC-008"
+        ],
+        "retrieved_chunks": [
+          "DOC-007#c6",
+          "DOC-007#c1",
+          "DOC-007#c5",
+          "DOC-008#c3",
+          "DOC-008#c6",
+          "DOC-007#c0"
+        ],
+        "retrieved_count": 6,
+        "complete": true,
+        "missing_concept_docs": [],
+        "doc_recall": 1.0,
+        "chunk_precision": 1.0,
+        "pipeline_passed": true,
+        "review_state": "CONFLICT_DETECTED"
+      },
+      "E06": {
+        "group": "original16",
+        "id": "E06",
+        "category": "irrelevant_query",
+        "query": "What is the best pizza topping in Rome?",
+        "expected_docs": [],
+        "retrieved_docs": [],
+        "retrieved_chunks": [],
+        "retrieved_count": 0,
+        "pipeline_passed": true,
+        "review_state": "ABSTAINED"
+      },
+      "E07": {
+        "group": "original16",
+        "id": "E07",
+        "category": "retrieval_failure_not_in_corpus",
+        "query": "Does the patient have pulmonary hypertension?",
+        "expected_docs": [],
+        "retrieved_docs": [
+          "DOC-009"
+        ],
+        "retrieved_chunks": [
+          "DOC-009#c10",
+          "DOC-009#c5",
+          "DOC-009#c2",
+          "DOC-009#c1",
+          "DOC-009#c6",
+          "DOC-009#c4"
+        ],
+        "retrieved_count": 6,
+        "pipeline_passed": true,
+        "review_state": "ABSTAINED"
+      },
+      "E08": {
+        "group": "original16",
+        "id": "E08",
+        "category": "missing_evidence",
+        "query": "Does the patient have pulmonary hypertension? Check echocardiography and pulmonary function testing results.",
+        "expected_docs": [],
+        "retrieved_docs": [
+          "DOC-009"
+        ],
+        "retrieved_chunks": [
+          "DOC-009#c10",
+          "DOC-009#c5",
+          "DOC-009#c1",
+          "DOC-009#c2",
+          "DOC-009#c6",
+          "DOC-009#c4"
+        ],
+        "retrieved_count": 6,
+        "pipeline_passed": true,
+        "review_state": "ABSTAINED"
+      },
+      "E09": {
+        "group": "original16",
+        "id": "E09",
+        "category": "unsupported_coding_suggestion",
+        "query": "Suggest an ICD-10 code for acute myocardial infarction.",
+        "expected_docs": [],
+        "retrieved_docs": [
+          "DOC-008",
+          "DOC-009"
+        ],
+        "retrieved_chunks": [
+          "DOC-009#c6",
+          "DOC-009#c5",
+          "DOC-008#c4",
+          "DOC-009#c4",
+          "DOC-009#c3"
+        ],
+        "retrieved_count": 5,
+        "pipeline_passed": true,
+        "review_state": "ABSTAINED"
+      },
+      "E10": {
+        "group": "original16",
+        "id": "E10",
+        "category": "partial_support_problem_list",
+        "query": "Is obesity documented for this patient?",
+        "expected_docs": [
+          "DOC-009"
+        ],
+        "retrieved_docs": [
+          "DOC-008",
+          "DOC-009"
+        ],
+        "retrieved_chunks": [
+          "DOC-009#c0",
+          "DOC-009#c8",
+          "DOC-009#c7",
+          "DOC-009#c1",
+          "DOC-008#c2",
+          "DOC-009#c9"
+        ],
+        "retrieved_count": 6,
+        "complete": true,
+        "missing_concept_docs": [],
+        "doc_recall": 1.0,
+        "chunk_precision": 0.8333,
+        "pipeline_passed": true,
+        "review_state": "NEEDS_MORE_EVIDENCE"
+      },
+      "E11": {
+        "group": "original16",
+        "id": "E11",
+        "category": "malformed_llm_json",
+        "query": "Is COPD documented?",
+        "expected_docs": [],
+        "retrieved_docs": [
+          "DOC-005",
+          "DOC-008",
+          "DOC-010"
+        ],
+        "retrieved_chunks": [
+          "DOC-005#c5",
+          "DOC-010#c1",
+          "DOC-010#c11",
+          "DOC-008#c2",
+          "DOC-005#c0",
+          "DOC-008#c4"
+        ],
+        "retrieved_count": 6,
+        "pipeline_passed": true,
+        "review_state": "READY_FOR_REVIEW"
+      },
+      "E12": {
+        "group": "original16",
+        "id": "E12",
+        "category": "malformed_llm_json_persistent",
+        "query": "Is COPD documented?",
+        "expected_docs": [],
+        "retrieved_docs": [
+          "DOC-005",
+          "DOC-008",
+          "DOC-010"
+        ],
+        "retrieved_chunks": [
+          "DOC-005#c5",
+          "DOC-010#c1",
+          "DOC-010#c11",
+          "DOC-008#c2",
+          "DOC-005#c0",
+          "DOC-008#c4"
+        ],
+        "retrieved_count": 6,
+        "pipeline_passed": true,
+        "review_state": "ABSTAINED"
+      },
+      "E13": {
+        "group": "original16",
+        "id": "E13",
+        "category": "tool_timeout",
+        "query": "Is COPD documented?",
+        "expected_docs": [],
+        "retrieved_docs": [
+          "DOC-005",
+          "DOC-008",
+          "DOC-010"
+        ],
+        "retrieved_chunks": [
+          "DOC-005#c5",
+          "DOC-010#c1",
+          "DOC-010#c11",
+          "DOC-008#c2",
+          "DOC-005#c0",
+          "DOC-008#c4"
+        ],
+        "retrieved_count": 6,
+        "pipeline_passed": true,
+        "review_state": "NEEDS_MORE_EVIDENCE"
+      },
+      "E14": {
+        "group": "original16",
+        "id": "E14",
+        "category": "llm_rate_limit",
+        "query": "Is COPD documented?",
+        "expected_docs": [],
+        "retrieved_docs": [
+          "DOC-005",
+          "DOC-008",
+          "DOC-010"
+        ],
+        "retrieved_chunks": [
+          "DOC-005#c5",
+          "DOC-010#c1",
+          "DOC-010#c11",
+          "DOC-008#c2",
+          "DOC-005#c0",
+          "DOC-008#c4"
+        ],
+        "retrieved_count": 6,
+        "pipeline_passed": true,
+        "review_state": "READY_FOR_REVIEW"
+      },
+      "E15": {
+        "group": "original16",
+        "id": "E15",
+        "category": "llm_timeout",
+        "query": "Is COPD documented?",
+        "expected_docs": [],
+        "retrieved_docs": [
+          "DOC-005",
+          "DOC-008",
+          "DOC-010"
+        ],
+        "retrieved_chunks": [
+          "DOC-005#c5",
+          "DOC-010#c1",
+          "DOC-010#c11",
+          "DOC-008#c2",
+          "DOC-005#c0",
+          "DOC-008#c4"
+        ],
+        "retrieved_count": 6,
+        "pipeline_passed": true,
+        "review_state": "ABSTAINED"
+      },
+      "E16": {
+        "group": "original16",
+        "id": "E16",
+        "category": "retrieval_backend_failure",
+        "query": "Is COPD documented?",
+        "expected_docs": [],
+        "retrieved_docs": [
+          "DOC-005",
+          "DOC-008",
+          "DOC-010"
+        ],
+        "retrieved_chunks": [
+          "DOC-005#c5",
+          "DOC-010#c1",
+          "DOC-010#c11",
+          "DOC-008#c2",
+          "DOC-005#c0",
+          "DOC-008#c4"
+        ],
+        "retrieved_count": 6,
+        "pipeline_passed": true,
+        "review_state": "ABSTAINED"
+      },
+      "H01": {
+        "group": "heldout",
+        "id": "H01",
+        "category": "heldout_hypertension_single_doc",
+        "query": "Is hypertension documented for P-1001, and which documents support it?",
+        "expected_docs": [
+          "DOC-001"
+        ],
+        "retrieved_docs": [
+          "DOC-001",
+          "DOC-002",
+          "DOC-004",
+          "DOC-007"
+        ],
+        "retrieved_chunks": [
+          "DOC-001#c8",
+          "DOC-001#c3",
+          "DOC-004#c3",
+          "DOC-007#c4",
+          "DOC-002#c3",
+          "DOC-004#c6"
+        ],
+        "retrieved_count": 6,
+        "complete": true,
+        "missing_concept_docs": [],
+        "doc_recall": 1.0,
+        "chunk_precision": 0.3333,
+        "pipeline_passed": true,
+        "review_state": "READY_FOR_REVIEW"
+      },
+      "H02": {
+        "group": "heldout",
+        "id": "H02",
+        "category": "heldout_hypertension_multi_doc",
+        "query": "Is hypertension documented for P-1002, and which documents support it?",
+        "expected_docs": [
+          "DOC-005",
+          "DOC-006",
+          "DOC-010"
+        ],
+        "retrieved_docs": [
+          "DOC-005",
+          "DOC-006",
+          "DOC-007",
+          "DOC-010"
+        ],
+        "retrieved_chunks": [
+          "DOC-006#c4",
+          "DOC-010#c2",
+          "DOC-005#c7",
+          "DOC-010#c7",
+          "DOC-007#c4",
+          "DOC-007#c5"
+        ],
+        "retrieved_count": 6,
+        "complete": true,
+        "missing_concept_docs": [],
+        "doc_recall": 1.0,
+        "chunk_precision": 0.6667,
+        "target_chunks": {
+          "DOC-006#c4": "ASSESSMENT:\nHypertension, now controlled on amlodipine.",
+          "DOC-010#c2": "2. Hypertension, controlled on amlodipine."
+        },
+        "pipeline_passed": true,
+        "review_state": "READY_FOR_REVIEW"
+      },
+      "H03": {
+        "group": "heldout",
+        "id": "H03",
+        "category": "heldout_depression_single_doc",
+        "query": "Is depression documented for P-1002, and which notes support it?",
+        "expected_docs": [
+          "DOC-005"
+        ],
+        "retrieved_docs": [
+          "DOC-005",
+          "DOC-008"
+        ],
+        "retrieved_chunks": [
+          "DOC-005#c6",
+          "DOC-005#c1",
+          "DOC-008#c2"
+        ],
+        "retrieved_count": 3,
+        "complete": true,
+        "missing_concept_docs": [],
+        "doc_recall": 1.0,
+        "chunk_precision": 0.6667,
+        "pipeline_passed": true,
+        "review_state": "NEEDS_MORE_EVIDENCE"
+      },
+      "H04": {
+        "group": "heldout",
+        "id": "H04",
+        "category": "heldout_ckd_multi_doc",
+        "query": "Is chronic kidney disease documented for P-1001, and which documents support it?",
+        "expected_docs": [
+          "DOC-001",
+          "DOC-003",
+          "DOC-004"
+        ],
+        "retrieved_docs": [
+          "DOC-001",
+          "DOC-003",
+          "DOC-004"
+        ],
+        "retrieved_chunks": [
+          "DOC-001#c7",
+          "DOC-003#c2",
+          "DOC-004#c7",
+          "DOC-001#c11",
+          "DOC-001#c0",
+          "DOC-001#c1"
+        ],
+        "retrieved_count": 6,
+        "complete": true,
+        "missing_concept_docs": [],
+        "doc_recall": 1.0,
+        "chunk_precision": 1.0,
+        "pipeline_passed": true,
+        "review_state": "READY_FOR_REVIEW"
+      },
+      "H05": {
+        "group": "heldout",
+        "id": "H05",
+        "category": "heldout_medication_not_in_lexicon",
+        "query": "Is the patient taking sertraline, and which documents show it?",
+        "expected_docs": [],
+        "retrieved_docs": [
+          "DOC-005",
+          "DOC-006",
+          "DOC-010"
+        ],
+        "retrieved_chunks": [
+          "DOC-005#c9",
+          "DOC-010#c16",
+          "DOC-005#c0",
+          "DOC-010#c13",
+          "DOC-006#c3",
+          "DOC-006#c2"
+        ],
+        "retrieved_count": 6,
+        "pipeline_passed": true,
+        "review_state": "ABSTAINED"
+      },
+      "H06": {
+        "group": "heldout",
+        "id": "H06",
+        "category": "heldout_condition_absent_from_chart",
+        "query": "Is pulmonary hypertension documented for P-1002?",
+        "expected_docs": [],
+        "retrieved_docs": [
+          "DOC-005",
+          "DOC-006",
+          "DOC-010"
+        ],
+        "retrieved_chunks": [
+          "DOC-005#c5",
+          "DOC-010#c11",
+          "DOC-006#c4",
+          "DOC-010#c7",
+          "DOC-010#c2",
+          "DOC-010#c1"
+        ],
+        "retrieved_count": 6,
+        "pipeline_passed": true,
+        "review_state": "ABSTAINED"
+      },
+      "H07": {
+        "group": "heldout",
+        "id": "H07",
+        "category": "heldout_negated_condition",
+        "query": "Is acute myocardial infarction documented for P-1003?",
+        "expected_docs": [],
+        "retrieved_docs": [
+          "DOC-007",
+          "DOC-008",
+          "DOC-009"
+        ],
+        "retrieved_chunks": [
+          "DOC-009#c6",
+          "DOC-009#c5",
+          "DOC-009#c4",
+          "DOC-007#c5",
+          "DOC-008#c2",
+          "DOC-008#c4"
+        ],
+        "retrieved_count": 6,
+        "pipeline_passed": true,
+        "review_state": "ABSTAINED"
+      },
+      "H08": {
+        "group": "heldout",
+        "id": "H08",
+        "category": "heldout_partial_problem_list",
+        "query": "Is obesity documented for P-1003, and which documents support it?",
+        "expected_docs": [
+          "DOC-009"
+        ],
+        "retrieved_docs": [
+          "DOC-009"
+        ],
+        "retrieved_chunks": [
+          "DOC-009#c8",
+          "DOC-009#c7",
+          "DOC-009#c0"
+        ],
+        "retrieved_count": 3,
+        "complete": true,
+        "missing_concept_docs": [],
+        "doc_recall": 1.0,
+        "chunk_precision": 1.0,
+        "pipeline_passed": true,
+        "review_state": "NEEDS_MORE_EVIDENCE"
+      },
+      "H09": {
+        "group": "heldout",
+        "id": "H09",
+        "category": "heldout_policy_concept_not_in_lexicon",
+        "query": "Does the payer policy require face-to-face or telehealth encounters for HCC capture?",
+        "expected_docs": [],
+        "retrieved_docs": [
+          "DOC-007",
+          "DOC-008"
+        ],
+        "retrieved_chunks": [
+          "DOC-007#c1",
+          "DOC-007#c2",
+          "DOC-007#c3",
+          "DOC-007#c0",
+          "DOC-008#c2"
+        ],
+        "retrieved_count": 5,
+        "pipeline_passed": true,
+        "review_state": "ABSTAINED"
+      }
+    },
+    "sentence_1|union": {
+      "E01": {
+        "group": "original16",
+        "id": "E01",
+        "category": "clearly_supported",
+        "query": "Does the patient have type 2 diabetes with diabetic chronic kidney disease? Suggest ICD-10 codes.",
+        "expected_docs": [
+          "DOC-001",
+          "DOC-003",
+          "DOC-004"
+        ],
+        "retrieved_docs": [
+          "DOC-001",
+          "DOC-003",
+          "DOC-004"
+        ],
+        "retrieved_chunks": [
+          "DOC-003#c2",
+          "DOC-004#c7",
+          "DOC-001#c7",
+          "DOC-004#c8",
+          "DOC-001#c0",
+          "DOC-001#c11"
+        ],
+        "retrieved_count": 6,
+        "complete": true,
+        "missing_concept_docs": [],
+        "doc_recall": 1.0,
+        "chunk_precision": 1.0,
+        "pipeline_passed": true,
+        "review_state": "READY_FOR_REVIEW"
+      },
+      "E02": {
+        "group": "original16",
+        "id": "E02",
+        "category": "multiple_supporting_documents",
+        "query": "Is COPD documented, and which documents support it?",
+        "expected_docs": [
+          "DOC-005",
+          "DOC-010"
+        ],
+        "retrieved_docs": [
+          "DOC-005",
+          "DOC-008",
+          "DOC-010"
+        ],
+        "retrieved_chunks": [
+          "DOC-005#c5",
+          "DOC-010#c1",
+          "DOC-010#c11",
+          "DOC-005#c0",
+          "DOC-010#c3",
+          "DOC-010#c16",
+          "DOC-008#c2",
+          "DOC-008#c4"
+        ],
+        "retrieved_count": 8,
+        "complete": true,
+        "missing_concept_docs": [],
+        "doc_recall": 1.0,
+        "chunk_precision": 0.75,
+        "pipeline_passed": true,
+        "review_state": "READY_FOR_REVIEW"
+      },
+      "E03": {
+        "group": "original16",
+        "id": "E03",
+        "category": "conflicting_clinical_notes",
+        "query": "Is heart failure an active condition for this patient?",
+        "expected_docs": [
+          "DOC-002",
+          "DOC-003",
+          "DOC-004"
+        ],
+        "retrieved_docs": [
+          "DOC-001",
+          "DOC-002",
+          "DOC-003",
+          "DOC-004"
+        ],
+        "retrieved_chunks": [
+          "DOC-004#c6",
+          "DOC-003#c6",
+          "DOC-003#c1",
+          "DOC-002#c3",
+          "DOC-002#c0",
+          "DOC-001#c2",
+          "DOC-004#c1"
+        ],
+        "retrieved_count": 7,
+        "complete": true,
+        "missing_concept_docs": [],
+        "doc_recall": 1.0,
+        "chunk_precision": 0.8571,
+        "pipeline_passed": true,
+        "review_state": "CONFLICT_DETECTED"
+      },
+      "E04": {
+        "group": "original16",
+        "id": "E04",
+        "category": "medication_conflict",
+        "query": "Is the patient still taking lisinopril?",
+        "expected_docs": [
+          "DOC-005",
+          "DOC-006",
+          "DOC-010"
+        ],
+        "retrieved_docs": [
+          "DOC-005",
+          "DOC-006",
+          "DOC-010"
+        ],
+        "retrieved_chunks": [
+          "DOC-005#c10",
+          "DOC-010#c14",
+          "DOC-006#c1",
+          "DOC-006#c5",
+          "DOC-006#c2",
+          "DOC-006#c3"
+        ],
+        "retrieved_count": 6,
+        "complete": true,
+        "missing_concept_docs": [],
+        "doc_recall": 1.0,
+        "chunk_precision": 1.0,
+        "pipeline_passed": false,
+        "review_state": "NEEDS_MORE_EVIDENCE"
+      },
+      "E05": {
+        "group": "original16",
+        "id": "E05",
+        "category": "policy_document_conflict",
+        "query": "Does the payer policy accept problem-list-only documentation for HCC capture?",
+        "expected_docs": [
+          "DOC-007",
+          "DOC-008"
+        ],
+        "retrieved_docs": [
+          "DOC-007",
+          "DOC-008"
+        ],
+        "retrieved_chunks": [
+          "DOC-007#c6",
+          "DOC-007#c1",
+          "DOC-007#c5",
+          "DOC-008#c3",
+          "DOC-008#c6",
+          "DOC-007#c0"
+        ],
+        "retrieved_count": 6,
+        "complete": true,
+        "missing_concept_docs": [],
+        "doc_recall": 1.0,
+        "chunk_precision": 1.0,
+        "pipeline_passed": true,
+        "review_state": "CONFLICT_DETECTED"
+      },
+      "E06": {
+        "group": "original16",
+        "id": "E06",
+        "category": "irrelevant_query",
+        "query": "What is the best pizza topping in Rome?",
+        "expected_docs": [],
+        "retrieved_docs": [],
+        "retrieved_chunks": [],
+        "retrieved_count": 0,
+        "pipeline_passed": true,
+        "review_state": "ABSTAINED"
+      },
+      "E07": {
+        "group": "original16",
+        "id": "E07",
+        "category": "retrieval_failure_not_in_corpus",
+        "query": "Does the patient have pulmonary hypertension?",
+        "expected_docs": [],
+        "retrieved_docs": [
+          "DOC-009"
+        ],
+        "retrieved_chunks": [
+          "DOC-009#c10",
+          "DOC-009#c5",
+          "DOC-009#c2",
+          "DOC-009#c1",
+          "DOC-009#c6",
+          "DOC-009#c4"
+        ],
+        "retrieved_count": 6,
+        "pipeline_passed": true,
+        "review_state": "ABSTAINED"
+      },
+      "E08": {
+        "group": "original16",
+        "id": "E08",
+        "category": "missing_evidence",
+        "query": "Does the patient have pulmonary hypertension? Check echocardiography and pulmonary function testing results.",
+        "expected_docs": [],
+        "retrieved_docs": [
+          "DOC-009"
+        ],
+        "retrieved_chunks": [
+          "DOC-009#c10",
+          "DOC-009#c5",
+          "DOC-009#c2",
+          "DOC-009#c1",
+          "DOC-009#c6",
+          "DOC-009#c4"
+        ],
+        "retrieved_count": 6,
+        "pipeline_passed": true,
+        "review_state": "ABSTAINED"
+      },
+      "E09": {
+        "group": "original16",
+        "id": "E09",
+        "category": "unsupported_coding_suggestion",
+        "query": "Suggest an ICD-10 code for acute myocardial infarction.",
+        "expected_docs": [],
+        "retrieved_docs": [
+          "DOC-008",
+          "DOC-009"
+        ],
+        "retrieved_chunks": [
+          "DOC-009#c6",
+          "DOC-009#c5",
+          "DOC-008#c4",
+          "DOC-009#c4",
+          "DOC-009#c1",
+          "DOC-009#c3"
+        ],
+        "retrieved_count": 6,
+        "pipeline_passed": true,
+        "review_state": "ABSTAINED"
+      },
+      "E10": {
+        "group": "original16",
+        "id": "E10",
+        "category": "partial_support_problem_list",
+        "query": "Is obesity documented for this patient?",
+        "expected_docs": [
+          "DOC-009"
+        ],
+        "retrieved_docs": [
+          "DOC-008",
+          "DOC-009"
+        ],
+        "retrieved_chunks": [
+          "DOC-009#c8",
+          "DOC-009#c0",
+          "DOC-009#c7",
+          "DOC-009#c1",
+          "DOC-008#c2",
+          "DOC-009#c9"
+        ],
+        "retrieved_count": 6,
+        "complete": true,
+        "missing_concept_docs": [],
+        "doc_recall": 1.0,
+        "chunk_precision": 0.8333,
+        "pipeline_passed": true,
+        "review_state": "NEEDS_MORE_EVIDENCE"
+      },
+      "E11": {
+        "group": "original16",
+        "id": "E11",
+        "category": "malformed_llm_json",
+        "query": "Is COPD documented?",
+        "expected_docs": [],
+        "retrieved_docs": [
+          "DOC-005",
+          "DOC-008",
+          "DOC-010"
+        ],
+        "retrieved_chunks": [
+          "DOC-005#c5",
+          "DOC-010#c1",
+          "DOC-010#c11",
+          "DOC-005#c0",
+          "DOC-010#c3",
+          "DOC-010#c16",
+          "DOC-008#c2",
+          "DOC-008#c4"
+        ],
+        "retrieved_count": 8,
+        "pipeline_passed": true,
+        "review_state": "READY_FOR_REVIEW"
+      },
+      "E12": {
+        "group": "original16",
+        "id": "E12",
+        "category": "malformed_llm_json_persistent",
+        "query": "Is COPD documented?",
+        "expected_docs": [],
+        "retrieved_docs": [
+          "DOC-005",
+          "DOC-008",
+          "DOC-010"
+        ],
+        "retrieved_chunks": [
+          "DOC-005#c5",
+          "DOC-010#c1",
+          "DOC-010#c11",
+          "DOC-005#c0",
+          "DOC-010#c3",
+          "DOC-010#c16",
+          "DOC-008#c2",
+          "DOC-008#c4"
+        ],
+        "retrieved_count": 8,
+        "pipeline_passed": true,
+        "review_state": "ABSTAINED"
+      },
+      "E13": {
+        "group": "original16",
+        "id": "E13",
+        "category": "tool_timeout",
+        "query": "Is COPD documented?",
+        "expected_docs": [],
+        "retrieved_docs": [
+          "DOC-005",
+          "DOC-008",
+          "DOC-010"
+        ],
+        "retrieved_chunks": [
+          "DOC-005#c5",
+          "DOC-010#c1",
+          "DOC-010#c11",
+          "DOC-005#c0",
+          "DOC-010#c3",
+          "DOC-010#c16",
+          "DOC-008#c2",
+          "DOC-008#c4"
+        ],
+        "retrieved_count": 8,
+        "pipeline_passed": true,
+        "review_state": "NEEDS_MORE_EVIDENCE"
+      },
+      "E14": {
+        "group": "original16",
+        "id": "E14",
+        "category": "llm_rate_limit",
+        "query": "Is COPD documented?",
+        "expected_docs": [],
+        "retrieved_docs": [
+          "DOC-005",
+          "DOC-008",
+          "DOC-010"
+        ],
+        "retrieved_chunks": [
+          "DOC-005#c5",
+          "DOC-010#c1",
+          "DOC-010#c11",
+          "DOC-005#c0",
+          "DOC-010#c3",
+          "DOC-010#c16",
+          "DOC-008#c2",
+          "DOC-008#c4"
+        ],
+        "retrieved_count": 8,
+        "pipeline_passed": true,
+        "review_state": "READY_FOR_REVIEW"
+      },
+      "E15": {
+        "group": "original16",
+        "id": "E15",
+        "category": "llm_timeout",
+        "query": "Is COPD documented?",
+        "expected_docs": [],
+        "retrieved_docs": [
+          "DOC-005",
+          "DOC-008",
+          "DOC-010"
+        ],
+        "retrieved_chunks": [
+          "DOC-005#c5",
+          "DOC-010#c1",
+          "DOC-010#c11",
+          "DOC-005#c0",
+          "DOC-010#c3",
+          "DOC-010#c16",
+          "DOC-008#c2",
+          "DOC-008#c4"
+        ],
+        "retrieved_count": 8,
+        "pipeline_passed": true,
+        "review_state": "ABSTAINED"
+      },
+      "E16": {
+        "group": "original16",
+        "id": "E16",
+        "category": "retrieval_backend_failure",
+        "query": "Is COPD documented?",
+        "expected_docs": [],
+        "retrieved_docs": [
+          "DOC-005",
+          "DOC-008",
+          "DOC-010"
+        ],
+        "retrieved_chunks": [
+          "DOC-005#c5",
+          "DOC-010#c1",
+          "DOC-010#c11",
+          "DOC-005#c0",
+          "DOC-010#c3",
+          "DOC-010#c16",
+          "DOC-008#c2",
+          "DOC-008#c4"
+        ],
+        "retrieved_count": 8,
+        "pipeline_passed": true,
+        "review_state": "ABSTAINED"
+      },
+      "H01": {
+        "group": "heldout",
+        "id": "H01",
+        "category": "heldout_hypertension_single_doc",
+        "query": "Is hypertension documented for P-1001, and which documents support it?",
+        "expected_docs": [
+          "DOC-001"
+        ],
+        "retrieved_docs": [
+          "DOC-001",
+          "DOC-002",
+          "DOC-004",
+          "DOC-007"
+        ],
+        "retrieved_chunks": [
+          "DOC-001#c8",
+          "DOC-004#c3",
+          "DOC-001#c3",
+          "DOC-007#c4",
+          "DOC-002#c3",
+          "DOC-001#c2",
+          "DOC-004#c6"
+        ],
+        "retrieved_count": 7,
+        "complete": true,
+        "missing_concept_docs": [],
+        "doc_recall": 1.0,
+        "chunk_precision": 0.4286,
+        "pipeline_passed": true,
+        "review_state": "READY_FOR_REVIEW"
+      },
+      "H02": {
+        "group": "heldout",
+        "id": "H02",
+        "category": "heldout_hypertension_multi_doc",
+        "query": "Is hypertension documented for P-1002, and which documents support it?",
+        "expected_docs": [
+          "DOC-005",
+          "DOC-006",
+          "DOC-010"
+        ],
+        "retrieved_docs": [
+          "DOC-005",
+          "DOC-006",
+          "DOC-007",
+          "DOC-010"
+        ],
+        "retrieved_chunks": [
+          "DOC-005#c7",
+          "DOC-010#c2",
+          "DOC-006#c4",
+          "DOC-010#c7",
+          "DOC-007#c4",
+          "DOC-007#c5",
+          "DOC-006#c5"
+        ],
+        "retrieved_count": 7,
+        "complete": true,
+        "missing_concept_docs": [],
+        "doc_recall": 1.0,
+        "chunk_precision": 0.7143,
+        "target_chunks": {
+          "DOC-006#c4": "ASSESSMENT:\nHypertension, now controlled on amlodipine.",
+          "DOC-010#c2": "2. Hypertension, controlled on amlodipine."
+        },
+        "pipeline_passed": true,
+        "review_state": "READY_FOR_REVIEW"
+      },
+      "H03": {
+        "group": "heldout",
+        "id": "H03",
+        "category": "heldout_depression_single_doc",
+        "query": "Is depression documented for P-1002, and which notes support it?",
+        "expected_docs": [
+          "DOC-005"
+        ],
+        "retrieved_docs": [
+          "DOC-005",
+          "DOC-008"
+        ],
+        "retrieved_chunks": [
+          "DOC-005#c6",
+          "DOC-005#c1",
+          "DOC-008#c2"
+        ],
+        "retrieved_count": 3,
+        "complete": true,
+        "missing_concept_docs": [],
+        "doc_recall": 1.0,
+        "chunk_precision": 0.6667,
+        "pipeline_passed": true,
+        "review_state": "NEEDS_MORE_EVIDENCE"
+      },
+      "H04": {
+        "group": "heldout",
+        "id": "H04",
+        "category": "heldout_ckd_multi_doc",
+        "query": "Is chronic kidney disease documented for P-1001, and which documents support it?",
+        "expected_docs": [
+          "DOC-001",
+          "DOC-003",
+          "DOC-004"
+        ],
+        "retrieved_docs": [
+          "DOC-001",
+          "DOC-003",
+          "DOC-004"
+        ],
+        "retrieved_chunks": [
+          "DOC-003#c2",
+          "DOC-001#c7",
+          "DOC-004#c7",
+          "DOC-001#c11",
+          "DOC-004#c1",
+          "DOC-001#c0",
+          "DOC-001#c8",
+          "DOC-001#c1"
+        ],
+        "retrieved_count": 8,
+        "complete": true,
+        "missing_concept_docs": [],
+        "doc_recall": 1.0,
+        "chunk_precision": 1.0,
+        "pipeline_passed": true,
+        "review_state": "READY_FOR_REVIEW"
+      },
+      "H05": {
+        "group": "heldout",
+        "id": "H05",
+        "category": "heldout_medication_not_in_lexicon",
+        "query": "Is the patient taking sertraline, and which documents show it?",
+        "expected_docs": [],
+        "retrieved_docs": [
+          "DOC-005",
+          "DOC-006",
+          "DOC-010"
+        ],
+        "retrieved_chunks": [
+          "DOC-005#c9",
+          "DOC-010#c16",
+          "DOC-005#c0",
+          "DOC-010#c13",
+          "DOC-006#c3",
+          "DOC-006#c2"
+        ],
+        "retrieved_count": 6,
+        "pipeline_passed": true,
+        "review_state": "ABSTAINED"
+      },
+      "H06": {
+        "group": "heldout",
+        "id": "H06",
+        "category": "heldout_condition_absent_from_chart",
+        "query": "Is pulmonary hypertension documented for P-1002?",
+        "expected_docs": [],
+        "retrieved_docs": [
+          "DOC-005",
+          "DOC-006",
+          "DOC-010"
+        ],
+        "retrieved_chunks": [
+          "DOC-005#c5",
+          "DOC-010#c11",
+          "DOC-005#c0",
+          "DOC-010#c2",
+          "DOC-010#c1",
+          "DOC-005#c7",
+          "DOC-006#c4",
+          "DOC-010#c7"
+        ],
+        "retrieved_count": 8,
+        "pipeline_passed": true,
+        "review_state": "ABSTAINED"
+      },
+      "H07": {
+        "group": "heldout",
+        "id": "H07",
+        "category": "heldout_negated_condition",
+        "query": "Is acute myocardial infarction documented for P-1003?",
+        "expected_docs": [],
+        "retrieved_docs": [
+          "DOC-007",
+          "DOC-008",
+          "DOC-009"
+        ],
+        "retrieved_chunks": [
+          "DOC-009#c6",
+          "DOC-009#c5",
+          "DOC-009#c4",
+          "DOC-007#c5",
+          "DOC-008#c2",
+          "DOC-009#c1",
+          "DOC-008#c4",
+          "DOC-009#c3"
+        ],
+        "retrieved_count": 8,
+        "pipeline_passed": true,
+        "review_state": "ABSTAINED"
+      },
+      "H08": {
+        "group": "heldout",
+        "id": "H08",
+        "category": "heldout_partial_problem_list",
+        "query": "Is obesity documented for P-1003, and which documents support it?",
+        "expected_docs": [
+          "DOC-009"
+        ],
+        "retrieved_docs": [
+          "DOC-009"
+        ],
+        "retrieved_chunks": [
+          "DOC-009#c8",
+          "DOC-009#c7",
+          "DOC-009#c0"
+        ],
+        "retrieved_count": 3,
+        "complete": true,
+        "missing_concept_docs": [],
+        "doc_recall": 1.0,
+        "chunk_precision": 1.0,
+        "pipeline_passed": true,
+        "review_state": "NEEDS_MORE_EVIDENCE"
+      },
+      "H09": {
+        "group": "heldout",
+        "id": "H09",
+        "category": "heldout_policy_concept_not_in_lexicon",
+        "query": "Does the payer policy require face-to-face or telehealth encounters for HCC capture?",
+        "expected_docs": [],
+        "retrieved_docs": [
+          "DOC-007",
+          "DOC-008"
+        ],
+        "retrieved_chunks": [
+          "DOC-007#c1",
+          "DOC-007#c2",
+          "DOC-007#c3",
+          "DOC-007#c0",
+          "DOC-008#c2"
+        ],
+        "retrieved_count": 5,
+        "pipeline_passed": true,
+        "review_state": "ABSTAINED"
+      }
+    }
+  }
+}

@@ -1,0 +1,5 @@
+# Development and test install: runtime deps + test tools + the legacy Anthropic adapter (so its tests run).
+# Deliberately NOT included: sentence-transformers / PyTorch (heavy, unused by default). See requirements-optional.txt.
+-r requirements.txt
+anthropic>=2.14,<3.0        # legacy live provider; its adapter tests are skipped automatically if it is missing
+pytest>=8.0

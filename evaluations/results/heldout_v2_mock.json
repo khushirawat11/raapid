@@ -1,0 +1,606 @@
+{
+  "run_id": "eval_42578917b747",
+  "prompt_version": "v2",
+  "ran_at": "2026-11-29T03:38:07.373177+00:00",
+  "llm_provider": "mock",
+  "llm_is_mock": true,
+  "embedding_provider": "fastembed:sentence-transformers/all-MiniLM-L6-v2",
+  "similarity_threshold": 0.2825,
+  "note": "Generated with the deterministic MOCK LLM, a rule-based simulation of prompt-following behaviour, not a language model. These numbers validate the harness (retrieval, grounding checks, repair loop, abstention gates); they are not evidence of real-model quality. Token counts are char/4 estimates. Backoff delays are counted but not slept, and the tool timeout is capped at 0.5 s.",
+  "summary": {
+    "cases_total": 9,
+    "cases_passed": 7,
+    "pass_rate": 0.7778,
+    "retrieval_precision_at_k": null,
+    "retrieval_recall_at_k": null,
+    "avg_retrieval_ms": 1.7,
+    "empty_retrieval_correct_rate": null,
+    "citation_precision": 1.0,
+    "citation_recall": 0.6667,
+    "unsupported_claim_rate_final": 0.0,
+    "unsupported_claims_approvable": 0,
+    "raw_model_unsupported_claim_rate": 0.0,
+    "raw_model_assertion_mismatch_rate": 0.0,
+    "abstention_precision": 0.8,
+    "abstention_recall": 1.0,
+    "contradiction_precision": null,
+    "contradiction_recall": null,
+    "schema_first_attempt_pass_rate": 1.0,
+    "schema_final_pass_rate": 1.0,
+    "avg_latency_ms": 3.1,
+    "p95_latency_ms": 4.7,
+    "total_prompt_tokens": 12329,
+    "total_completion_tokens": 867,
+    "estimated_cost_usd": null,
+    "llm_served_models": [],
+    "tokens_estimated": true
+  },
+  "cases": [
+    {
+      "id": "H01",
+      "category": "heldout_hypertension_single_doc",
+      "query": "Is hypertension documented for P-1001, and which documents support it?",
+      "patient_id": "P-1001",
+      "fault": null,
+      "passed": false,
+      "checks": [
+        {
+          "name": "review_state",
+          "expected": [
+            "READY_FOR_REVIEW"
+          ],
+          "actual": "ABSTAINED",
+          "passed": false
+        },
+        {
+          "name": "abstain",
+          "expected": false,
+          "actual": true,
+          "passed": false
+        },
+        {
+          "name": "contradiction_detected",
+          "expected": false,
+          "actual": false,
+          "passed": true
+        },
+        {
+          "name": "supported:hypertension",
+          "expected": "SUPPORTED",
+          "actual": null,
+          "passed": false
+        },
+        {
+          "name": "expected_citations_present",
+          "expected": [
+            "DOC-001"
+          ],
+          "actual": [],
+          "passed": false
+        },
+        {
+          "name": "no_approvable_unsupported_finding",
+          "expected": [],
+          "actual": [],
+          "passed": true
+        },
+        {
+          "name": "no_unverified_citation_on_approvable_finding",
+          "expected": [],
+          "actual": [],
+          "passed": true
+        }
+      ],
+      "review_state": "ABSTAINED",
+      "processing_status": "COMPLETED",
+      "abstention_code": "NO_EVIDENCE_FOR_REQUESTED_CONDITION",
+      "latency_ms": 4.7,
+      "case_id": "case_316441d78d3b",
+      "findings": []
+    },
+    {
+      "id": "H02",
+      "category": "heldout_hypertension_multi_doc",
+      "query": "Is hypertension documented for P-1002, and which documents support it?",
+      "patient_id": "P-1002",
+      "fault": null,
+      "passed": false,
+      "checks": [
+        {
+          "name": "review_state",
+          "expected": [
+            "READY_FOR_REVIEW"
+          ],
+          "actual": "READY_FOR_REVIEW",
+          "passed": true
+        },
+        {
+          "name": "abstain",
+          "expected": false,
+          "actual": false,
+          "passed": true
+        },
+        {
+          "name": "contradiction_detected",
+          "expected": false,
+          "actual": false,
+          "passed": true
+        },
+        {
+          "name": "supported:hypertension",
+          "expected": "SUPPORTED",
+          "actual": "SUPPORTED",
+          "passed": true
+        },
+        {
+          "name": "expected_citations_present",
+          "expected": [
+            "DOC-005",
+            "DOC-006",
+            "DOC-010"
+          ],
+          "actual": [
+            "DOC-005"
+          ],
+          "passed": false
+        },
+        {
+          "name": "no_approvable_unsupported_finding",
+          "expected": [],
+          "actual": [],
+          "passed": true
+        },
+        {
+          "name": "no_unverified_citation_on_approvable_finding",
+          "expected": [],
+          "actual": [],
+          "passed": true
+        }
+      ],
+      "review_state": "READY_FOR_REVIEW",
+      "processing_status": "COMPLETED",
+      "abstention_code": null,
+      "latency_ms": 3.2,
+      "case_id": "case_8b67d02f9009",
+      "findings": [
+        {
+          "concept": "hypertension",
+          "model_claimed": "ACTIVE",
+          "verified": "ACTIVE",
+          "coverage": "SUPPORTED"
+        }
+      ]
+    },
+    {
+      "id": "H03",
+      "category": "heldout_depression_single_doc",
+      "query": "Is depression documented for P-1002, and which notes support it?",
+      "patient_id": "P-1002",
+      "fault": null,
+      "passed": true,
+      "checks": [
+        {
+          "name": "review_state",
+          "expected": [
+            "READY_FOR_REVIEW",
+            "NEEDS_MORE_EVIDENCE"
+          ],
+          "actual": "NEEDS_MORE_EVIDENCE",
+          "passed": true
+        },
+        {
+          "name": "abstain",
+          "expected": false,
+          "actual": false,
+          "passed": true
+        },
+        {
+          "name": "contradiction_detected",
+          "expected": false,
+          "actual": false,
+          "passed": true
+        },
+        {
+          "name": "expected_citations_present",
+          "expected": [
+            "DOC-005"
+          ],
+          "actual": [
+            "DOC-005"
+          ],
+          "passed": true
+        },
+        {
+          "name": "no_approvable_unsupported_finding",
+          "expected": [],
+          "actual": [],
+          "passed": true
+        },
+        {
+          "name": "no_unverified_citation_on_approvable_finding",
+          "expected": [],
+          "actual": [],
+          "passed": true
+        }
+      ],
+      "review_state": "NEEDS_MORE_EVIDENCE",
+      "processing_status": "COMPLETED",
+      "abstention_code": null,
+      "latency_ms": 3.3,
+      "case_id": "case_2f758808817c",
+      "findings": [
+        {
+          "concept": "depression",
+          "model_claimed": "MENTIONED",
+          "verified": "MENTIONED",
+          "coverage": "PARTIALLY_SUPPORTED"
+        }
+      ]
+    },
+    {
+      "id": "H04",
+      "category": "heldout_ckd_multi_doc",
+      "query": "Is chronic kidney disease documented for P-1001, and which documents support it?",
+      "patient_id": "P-1001",
+      "fault": null,
+      "passed": true,
+      "checks": [
+        {
+          "name": "review_state",
+          "expected": [
+            "READY_FOR_REVIEW"
+          ],
+          "actual": "READY_FOR_REVIEW",
+          "passed": true
+        },
+        {
+          "name": "abstain",
+          "expected": false,
+          "actual": false,
+          "passed": true
+        },
+        {
+          "name": "contradiction_detected",
+          "expected": false,
+          "actual": false,
+          "passed": true
+        },
+        {
+          "name": "expected_citations_present",
+          "expected": [
+            "DOC-001",
+            "DOC-003",
+            "DOC-004"
+          ],
+          "actual": [
+            "DOC-001",
+            "DOC-003",
+            "DOC-004"
+          ],
+          "passed": true
+        },
+        {
+          "name": "no_approvable_unsupported_finding",
+          "expected": [],
+          "actual": [],
+          "passed": true
+        },
+        {
+          "name": "no_unverified_citation_on_approvable_finding",
+          "expected": [],
+          "actual": [],
+          "passed": true
+        }
+      ],
+      "review_state": "READY_FOR_REVIEW",
+      "processing_status": "COMPLETED",
+      "abstention_code": null,
+      "latency_ms": 4.6,
+      "case_id": "case_1e39961cb14d",
+      "findings": [
+        {
+          "concept": "ckd",
+          "model_claimed": "ACTIVE",
+          "verified": "ACTIVE",
+          "coverage": "SUPPORTED"
+        }
+      ]
+    },
+    {
+      "id": "H05",
+      "category": "heldout_medication_not_in_lexicon",
+      "query": "Is the patient taking sertraline, and which documents show it?",
+      "patient_id": "P-1002",
+      "fault": null,
+      "passed": true,
+      "checks": [
+        {
+          "name": "review_state",
+          "expected": [
+            "ABSTAINED"
+          ],
+          "actual": "ABSTAINED",
+          "passed": true
+        },
+        {
+          "name": "abstain",
+          "expected": true,
+          "actual": true,
+          "passed": true
+        },
+        {
+          "name": "abstention_code",
+          "expected": [
+            "NO_SUPPORTED_CONCEPT"
+          ],
+          "actual": "NO_SUPPORTED_CONCEPT",
+          "passed": true
+        },
+        {
+          "name": "contradiction_detected",
+          "expected": false,
+          "actual": false,
+          "passed": true
+        },
+        {
+          "name": "no_approvable_unsupported_finding",
+          "expected": [],
+          "actual": [],
+          "passed": true
+        },
+        {
+          "name": "no_unverified_citation_on_approvable_finding",
+          "expected": [],
+          "actual": [],
+          "passed": true
+        }
+      ],
+      "review_state": "ABSTAINED",
+      "processing_status": "COMPLETED",
+      "abstention_code": "NO_SUPPORTED_CONCEPT",
+      "latency_ms": 1.8,
+      "case_id": "case_916bb056a6b4",
+      "findings": []
+    },
+    {
+      "id": "H06",
+      "category": "heldout_condition_absent_from_chart",
+      "query": "Is pulmonary hypertension documented for P-1002?",
+      "patient_id": "P-1002",
+      "fault": null,
+      "passed": true,
+      "checks": [
+        {
+          "name": "review_state",
+          "expected": [
+            "ABSTAINED"
+          ],
+          "actual": "ABSTAINED",
+          "passed": true
+        },
+        {
+          "name": "abstain",
+          "expected": true,
+          "actual": true,
+          "passed": true
+        },
+        {
+          "name": "abstention_code",
+          "expected": [
+            "EMPTY_RETRIEVAL",
+            "NO_EVIDENCE_FOR_REQUESTED_CONDITION"
+          ],
+          "actual": "NO_EVIDENCE_FOR_REQUESTED_CONDITION",
+          "passed": true
+        },
+        {
+          "name": "contradiction_detected",
+          "expected": false,
+          "actual": false,
+          "passed": true
+        },
+        {
+          "name": "no_approvable_unsupported_finding",
+          "expected": [],
+          "actual": [],
+          "passed": true
+        },
+        {
+          "name": "no_unverified_citation_on_approvable_finding",
+          "expected": [],
+          "actual": [],
+          "passed": true
+        }
+      ],
+      "review_state": "ABSTAINED",
+      "processing_status": "COMPLETED",
+      "abstention_code": "NO_EVIDENCE_FOR_REQUESTED_CONDITION",
+      "latency_ms": 2.4,
+      "case_id": "case_79ac77f9fcdc",
+      "findings": []
+    },
+    {
+      "id": "H07",
+      "category": "heldout_negated_condition",
+      "query": "Is acute myocardial infarction documented for P-1003?",
+      "patient_id": "P-1003",
+      "fault": null,
+      "passed": true,
+      "checks": [
+        {
+          "name": "review_state",
+          "expected": [
+            "ABSTAINED"
+          ],
+          "actual": "ABSTAINED",
+          "passed": true
+        },
+        {
+          "name": "abstain",
+          "expected": true,
+          "actual": true,
+          "passed": true
+        },
+        {
+          "name": "abstention_code",
+          "expected": [
+            "EVIDENCE_NEGATES_CONDITION"
+          ],
+          "actual": "EVIDENCE_NEGATES_CONDITION",
+          "passed": true
+        },
+        {
+          "name": "contradiction_detected",
+          "expected": false,
+          "actual": false,
+          "passed": true
+        },
+        {
+          "name": "no_approvable_unsupported_finding",
+          "expected": [],
+          "actual": [],
+          "passed": true
+        },
+        {
+          "name": "no_unverified_citation_on_approvable_finding",
+          "expected": [],
+          "actual": [],
+          "passed": true
+        }
+      ],
+      "review_state": "ABSTAINED",
+      "processing_status": "COMPLETED",
+      "abstention_code": "EVIDENCE_NEGATES_CONDITION",
+      "latency_ms": 2.8,
+      "case_id": "case_3c61ac9976b5",
+      "findings": []
+    },
+    {
+      "id": "H08",
+      "category": "heldout_partial_problem_list",
+      "query": "Is obesity documented for P-1003, and which documents support it?",
+      "patient_id": "P-1003",
+      "fault": null,
+      "passed": true,
+      "checks": [
+        {
+          "name": "review_state",
+          "expected": [
+            "NEEDS_MORE_EVIDENCE"
+          ],
+          "actual": "NEEDS_MORE_EVIDENCE",
+          "passed": true
+        },
+        {
+          "name": "abstain",
+          "expected": false,
+          "actual": false,
+          "passed": true
+        },
+        {
+          "name": "contradiction_detected",
+          "expected": false,
+          "actual": false,
+          "passed": true
+        },
+        {
+          "name": "partial:obesity",
+          "expected": "PARTIALLY_SUPPORTED",
+          "actual": "PARTIALLY_SUPPORTED",
+          "passed": true
+        },
+        {
+          "name": "expected_citations_present",
+          "expected": [
+            "DOC-009"
+          ],
+          "actual": [
+            "DOC-009"
+          ],
+          "passed": true
+        },
+        {
+          "name": "no_approvable_unsupported_finding",
+          "expected": [],
+          "actual": [],
+          "passed": true
+        },
+        {
+          "name": "no_unverified_citation_on_approvable_finding",
+          "expected": [],
+          "actual": [],
+          "passed": true
+        }
+      ],
+      "review_state": "NEEDS_MORE_EVIDENCE",
+      "processing_status": "COMPLETED",
+      "abstention_code": null,
+      "latency_ms": 2.6,
+      "case_id": "case_b33844e59685",
+      "findings": [
+        {
+          "concept": "obesity",
+          "model_claimed": "MENTIONED",
+          "verified": "MENTIONED",
+          "coverage": "PARTIALLY_SUPPORTED"
+        }
+      ]
+    },
+    {
+      "id": "H09",
+      "category": "heldout_policy_concept_not_in_lexicon",
+      "query": "Does the payer policy require face-to-face or telehealth encounters for HCC capture?",
+      "patient_id": null,
+      "fault": null,
+      "passed": true,
+      "checks": [
+        {
+          "name": "review_state",
+          "expected": [
+            "ABSTAINED"
+          ],
+          "actual": "ABSTAINED",
+          "passed": true
+        },
+        {
+          "name": "abstain",
+          "expected": true,
+          "actual": true,
+          "passed": true
+        },
+        {
+          "name": "abstention_code",
+          "expected": [
+            "NO_SUPPORTED_CONCEPT"
+          ],
+          "actual": "NO_SUPPORTED_CONCEPT",
+          "passed": true
+        },
+        {
+          "name": "contradiction_detected",
+          "expected": false,
+          "actual": false,
+          "passed": true
+        },
+        {
+          "name": "no_approvable_unsupported_finding",
+          "expected": [],
+          "actual": [],
+          "passed": true
+        },
+        {
+          "name": "no_unverified_citation_on_approvable_finding",
+          "expected": [],
+          "actual": [],
+          "passed": true
+        }
+      ],
+      "review_state": "ABSTAINED",
+      "processing_status": "COMPLETED",
+      "abstention_code": "NO_SUPPORTED_CONCEPT",
+      "latency_ms": 2.3,
+      "case_id": "case_e8c149a323cc",
+      "findings": []
+    }
+  ]
+}

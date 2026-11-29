@@ -1,0 +1,29 @@
+{
+  "_notice": "Threshold-calibration set. Disjoint from evaluations/test_cases/cases.json and from the synonym probe set. 'in_corpus' queries are answerable from the corpus; 'off_corpus' are not (including plausible medical questions about conditions absent from the selected patient's chart).",
+  "in_corpus": [
+    {"query": "kidney function decline in a diabetic patient", "patient_id": "P-1001"},
+    {"query": "reduced ejection fraction cardiomyopathy follow up", "patient_id": "P-1001"},
+    {"query": "inpatient diuresis for fluid overload", "patient_id": "P-1001"},
+    {"query": "smoker with chronic airway disease and wheeze", "patient_id": "P-1002"},
+    {"query": "antidepressant medication for low mood", "patient_id": "P-1002"},
+    {"query": "swelling of lips after a blood pressure medicine", "patient_id": "P-1002"},
+    {"query": "troponin results after chest discomfort", "patient_id": "P-1003"},
+    {"query": "unintentional weight loss work-up", "patient_id": "P-1003"},
+    {"query": "which clinicians may author documentation for risk adjustment", "patient_id": null},
+    {"query": "outpatient coding of probable or suspected diagnoses", "patient_id": null},
+    {"query": "steroids and antibiotics for a breathing flare", "patient_id": "P-1002"},
+    {"query": "body mass index and weight status", "patient_id": "P-1003"}
+  ],
+  "off_corpus": [
+    {"query": "history of stroke or transient ischemic attack", "patient_id": "P-1001"},
+    {"query": "rheumatoid arthritis joint pain treatment", "patient_id": "P-1002"},
+    {"query": "prenatal visit during pregnancy", "patient_id": "P-1003"},
+    {"query": "recipe for chocolate cake", "patient_id": null},
+    {"query": "stock market forecast for next year", "patient_id": null},
+    {"query": "hip fracture surgery recovery", "patient_id": "P-1001"},
+    {"query": "seizure disorder on anticonvulsants", "patient_id": "P-1003"},
+    {"query": "migraine headache prevention", "patient_id": "P-1002"},
+    {"query": "skin rash with dermatology biopsy", "patient_id": "P-1001"},
+    {"query": "who won the football world cup", "patient_id": null}
+  ]
+}

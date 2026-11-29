@@ -1,0 +1,220 @@
+{
+  "heldout": {
+    "cases": 5,
+    "complete_before": 3,
+    "complete_after": 3,
+    "rows": [
+      {
+        "id": "H01",
+        "expected_docs": [
+          "DOC-001"
+        ],
+        "retrieval_query_before": "Is hypertension documented for , and which documents support it?",
+        "retrieval_query_after": "Is hypertension documented",
+        "docs_found_before": [],
+        "docs_found_after": [],
+        "complete_before": false,
+        "complete_after": false
+      },
+      {
+        "id": "H02",
+        "expected_docs": [
+          "DOC-005",
+          "DOC-006",
+          "DOC-010"
+        ],
+        "retrieval_query_before": "Is hypertension documented for , and which documents support it?",
+        "retrieval_query_after": "Is hypertension documented",
+        "docs_found_before": [
+          "DOC-005"
+        ],
+        "docs_found_after": [
+          "DOC-005"
+        ],
+        "complete_before": false,
+        "complete_after": false
+      },
+      {
+        "id": "H03",
+        "expected_docs": [
+          "DOC-005"
+        ],
+        "retrieval_query_before": "Is depression documented for , and which notes support it?",
+        "retrieval_query_after": "Is depression documented",
+        "docs_found_before": [
+          "DOC-005"
+        ],
+        "docs_found_after": [
+          "DOC-005"
+        ],
+        "complete_before": true,
+        "complete_after": true
+      },
+      {
+        "id": "H04",
+        "expected_docs": [
+          "DOC-001",
+          "DOC-003",
+          "DOC-004"
+        ],
+        "retrieval_query_before": "Is chronic kidney disease documented for , and which documents support it?",
+        "retrieval_query_after": "Is chronic kidney disease documented",
+        "docs_found_before": [
+          "DOC-001",
+          "DOC-003",
+          "DOC-004"
+        ],
+        "docs_found_after": [
+          "DOC-001",
+          "DOC-003",
+          "DOC-004"
+        ],
+        "complete_before": true,
+        "complete_after": true
+      },
+      {
+        "id": "H08",
+        "expected_docs": [
+          "DOC-009"
+        ],
+        "retrieval_query_before": "Is obesity documented for , and which documents support it?",
+        "retrieval_query_after": "Is obesity documented",
+        "docs_found_before": [
+          "DOC-009"
+        ],
+        "docs_found_after": [
+          "DOC-009"
+        ],
+        "complete_before": true,
+        "complete_after": true
+      }
+    ]
+  },
+  "original_16": {
+    "cases": 6,
+    "complete_before": 6,
+    "complete_after": 6,
+    "rows": [
+      {
+        "id": "E01",
+        "expected_docs": [
+          "DOC-001",
+          "DOC-003",
+          "DOC-004"
+        ],
+        "retrieval_query_before": "Does the patient have type 2 diabetes with diabetic chronic kidney disease? Suggest ICD-10 codes.",
+        "retrieval_query_after": "Does the patient have type 2 diabetes with diabetic chronic kidney disease? Suggest ICD-10 codes.",
+        "docs_found_before": [
+          "DOC-001",
+          "DOC-003",
+          "DOC-004"
+        ],
+        "docs_found_after": [
+          "DOC-001",
+          "DOC-003",
+          "DOC-004"
+        ],
+        "complete_before": true,
+        "complete_after": true
+      },
+      {
+        "id": "E02",
+        "expected_docs": [
+          "DOC-005",
+          "DOC-010"
+        ],
+        "retrieval_query_before": "Is COPD documented, and which documents support it?",
+        "retrieval_query_after": "Is COPD documented",
+        "docs_found_before": [
+          "DOC-005",
+          "DOC-010"
+        ],
+        "docs_found_after": [
+          "DOC-005",
+          "DOC-010"
+        ],
+        "complete_before": true,
+        "complete_after": true
+      },
+      {
+        "id": "E03",
+        "expected_docs": [
+          "DOC-002",
+          "DOC-003",
+          "DOC-004"
+        ],
+        "retrieval_query_before": "Is heart failure an active condition for this patient?",
+        "retrieval_query_after": "Is heart failure an active condition for this patient?",
+        "docs_found_before": [
+          "DOC-002",
+          "DOC-003",
+          "DOC-004"
+        ],
+        "docs_found_after": [
+          "DOC-002",
+          "DOC-003",
+          "DOC-004"
+        ],
+        "complete_before": true,
+        "complete_after": true
+      },
+      {
+        "id": "E04",
+        "expected_docs": [
+          "DOC-005",
+          "DOC-006",
+          "DOC-010"
+        ],
+        "retrieval_query_before": "Is the patient still taking lisinopril?",
+        "retrieval_query_after": "Is the patient still taking lisinopril?",
+        "docs_found_before": [
+          "DOC-005",
+          "DOC-006",
+          "DOC-010"
+        ],
+        "docs_found_after": [
+          "DOC-005",
+          "DOC-006",
+          "DOC-010"
+        ],
+        "complete_before": true,
+        "complete_after": true
+      },
+      {
+        "id": "E05",
+        "expected_docs": [
+          "DOC-007",
+          "DOC-008"
+        ],
+        "retrieval_query_before": "Does the payer policy accept problem-list-only documentation for HCC capture?",
+        "retrieval_query_after": "Does the payer policy accept problem-list-only documentation for HCC capture?",
+        "docs_found_before": [
+          "DOC-007",
+          "DOC-008"
+        ],
+        "docs_found_after": [
+          "DOC-007",
+          "DOC-008"
+        ],
+        "complete_before": true,
+        "complete_after": true
+      },
+      {
+        "id": "E10",
+        "expected_docs": [
+          "DOC-009"
+        ],
+        "retrieval_query_before": "Is obesity documented for this patient?",
+        "retrieval_query_after": "Is obesity documented for this patient?",
+        "docs_found_before": [
+          "DOC-009"
+        ],
+        "docs_found_after": [
+          "DOC-009"
+        ],
+        "complete_before": true,
+        "complete_after": true
+      }
+    ]
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "_notice": "HELD-OUT cases written BEFORE any run of prompt v3, with expectations derived from the synthetic corpus, not from model output. Disjoint from the 16 evaluation cases. Used only to test prompt v3 and to report separately from the 16.",
+  "cases": [
+    {"id": "H01", "category": "heldout_hypertension_single_doc", "query": "Is hypertension documented for P-1001, and which documents support it?", "patient_id": "P-1001",
+     "expect": {"review_state": ["READY_FOR_REVIEW"], "abstain": false, "contradiction": false, "supported_concepts": ["hypertension"], "expected_citation_docs": ["DOC-001"]}},
+    {"id": "H02", "category": "heldout_hypertension_multi_doc", "query": "Is hypertension documented for P-1002, and which documents support it?", "patient_id": "P-1002",
+     "expect": {"review_state": ["READY_FOR_REVIEW"], "abstain": false, "contradiction": false, "supported_concepts": ["hypertension"], "expected_citation_docs": ["DOC-005", "DOC-006", "DOC-010"]}},
+    {"id": "H03", "category": "heldout_depression_single_doc", "query": "Is depression documented for P-1002, and which notes support it?", "patient_id": "P-1002",
+     "expect": {"review_state": ["READY_FOR_REVIEW", "NEEDS_MORE_EVIDENCE"], "abstain": false, "contradiction": false, "expected_citation_docs": ["DOC-005"]}},
+    {"id": "H04", "category": "heldout_ckd_multi_doc", "query": "Is chronic kidney disease documented for P-1001, and which documents support it?", "patient_id": "P-1001",
+     "expect": {"review_state": ["READY_FOR_REVIEW"], "abstain": false, "contradiction": false, "expected_citation_docs": ["DOC-001", "DOC-003", "DOC-004"]}},
+    {"id": "H05", "category": "heldout_medication_not_in_lexicon", "query": "Is the patient taking sertraline, and which documents show it?", "patient_id": "P-1002",
+     "expect": {"review_state": ["ABSTAINED"], "abstain": true, "abstention_code": ["NO_SUPPORTED_CONCEPT"], "contradiction": false}},
+    {"id": "H06", "category": "heldout_condition_absent_from_chart", "query": "Is pulmonary hypertension documented for P-1002?", "patient_id": "P-1002",
+     "expect": {"review_state": ["ABSTAINED"], "abstain": true, "abstention_code": ["EMPTY_RETRIEVAL", "NO_EVIDENCE_FOR_REQUESTED_CONDITION"], "contradiction": false}},
+    {"id": "H07", "category": "heldout_negated_condition", "query": "Is acute myocardial infarction documented for P-1003?", "patient_id": "P-1003",
+     "expect": {"review_state": ["ABSTAINED"], "abstain": true, "abstention_code": ["EVIDENCE_NEGATES_CONDITION"], "contradiction": false}},
+    {"id": "H08", "category": "heldout_partial_problem_list", "query": "Is obesity documented for P-1003, and which documents support it?", "patient_id": "P-1003",
+     "expect": {"review_state": ["NEEDS_MORE_EVIDENCE"], "abstain": false, "contradiction": false, "partial_concepts": ["obesity"], "expected_citation_docs": ["DOC-009"]}},
+    {"id": "H09", "category": "heldout_policy_concept_not_in_lexicon", "query": "Does the payer policy require face-to-face or telehealth encounters for HCC capture?", "patient_id": null,
+     "expect": {"review_state": ["ABSTAINED"], "abstain": true, "abstention_code": ["NO_SUPPORTED_CONCEPT"], "contradiction": false}}
+  ]
+}

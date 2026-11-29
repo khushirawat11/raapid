@@ -1,0 +1,19 @@
+---
+doc_id: DOC-007
+doc_type: payer_policy
+patient_id:
+date: 2025-01-01
+title: Synthetic payer policy PP-RA-2025 (excerpt)
+facility: Synthetic Health Plan
+---
+SYNTHETIC PAYER POLICY PP-RA-2025 (EXCERPT):
+This excerpt is synthetic and was written for a software prototype. It is not a real payer policy.
+
+SECTION 2 - ELIGIBLE ENCOUNTERS:
+Diagnoses submitted for risk adjustment must come from a face-to-face encounter or an audio-video telehealth encounter with a service date between 2025-01-01 and 2025-12-31. Encounters that are audio-only or consist only of laboratory or radiology services are not eligible.
+
+SECTION 3 - ACCEPTABLE PROVIDER TYPES:
+Documentation must be authored by a physician, nurse practitioner or physician assistant. Documentation authored by a registered nurse or medical assistant is not eligible.
+
+SECTION 4 - PROBLEM LIST DOCUMENTATION:
+A diagnosis recorded on the active problem list is acceptable for risk adjustment capture when the entry is dated within the service year and marked active.
